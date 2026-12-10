@@ -66,11 +66,34 @@
     chipS.setAttribute("aria-label", `Ofensiva: ${plural(streak, "dia seguido", "dias seguidos")}`);
     $("#chip-xp").innerHTML = `${ICON.bolt}<b>${t.total}</b><span>XP</span>`;
     $("#chip-xp").setAttribute("aria-label", `${t.total} XP no total`);
+    updateSyncChip();
+    updateAccountButton();
     const due = dailyQueue().queue.length;
     const b = $("#badge-due");
     b.hidden = due === 0;
     b.textContent = due;
     $$(".tabs a").forEach(a => a.setAttribute("aria-current", a.dataset.route === route ? "page" : "false"));
+  }
+
+  const CLOUD_SVG = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.1 9.6 4.2 4.2 0 0 0 7 18z"/></svg>';
+  const SYNC_TEXT = {
+    loading: ["Entrando...", "Carregando seu progresso da conta"],
+    saving: ["Salvando...", "Salvando seu progresso na conta"],
+    saved: ["Salvo", "Progresso salvo na sua conta"],
+    error: ["Offline", "Não deu para salvar na conta agora. O progresso está guardado neste navegador e será enviado de novo."],
+  };
+  function updateSyncChip() {
+    const chip = $("#chip-sync");
+    if (!chip) return;
+    const c = LH.cloud;
+    const st = c && c.canSave() ? c.sync : "local";
+    if (st === "local") { chip.hidden = true; return; }
+    const [txt, title] = SYNC_TEXT[st] || SYNC_TEXT.saved;
+    chip.hidden = false;
+    chip.className = "chip chip-sync sync-" + st;
+    chip.innerHTML = `${CLOUD_SVG}<span>${txt}</span>`;
+    chip.title = title;
+    chip.setAttribute("aria-label", title);
   }
 
   // ---------------- Roteamento ----------------
@@ -983,38 +1006,42 @@
   globalInput.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); if (currentRoute() !== "busca") location.hash = "#busca"; } });
 
   // ---------------- Ranking ----------------
+  let boardTimer = null, lastBoardTry = 0;
   function renderRanking() {
     const period = state.rankingPeriod;
     const cloud = LH.cloud;
-    const shared = cloud && cloud.isShared();
-    const rows = shared ? cloud.leaderboard(period) : xp.leaderboard(period);
+    const server = cloud && cloud.hasServer();
+    const signed = cloud && cloud.isSignedIn();
+    // baixa o ranking (e atualiza a cada 30 s enquanto a tela estiver aberta)
+    if (server && !cloud.board[period] && cloud.boardState !== "loading" && Date.now() - lastBoardTry > 5000) { lastBoardTry = Date.now(); cloud.loadBoard(period); }
+    clearInterval(boardTimer);
+    if (server) boardTimer = setInterval(() => { if (currentRoute() === "ranking" && document.visibilityState === "visible") cloud.loadBoard(state.rankingPeriod); else clearInterval(boardTimer); }, 30000);
+
+    const rows = server ? cloud.leaderboard(period) : xp.leaderboard(period);
     const me = rows.find(r => r.me);
     const top = rows.slice(0, 3);
     const youLabel = r => (r.me && r.name !== "Você" ? " (você)" : "");
-    const avatar = r => r.avatarUrl
-      ? `<img class="avatar" src="${esc(r.avatarUrl)}" alt="">`
-      : `<span class="avatar" style="background:${r.avatarColor}">${esc(initials(r.name))}</span>`;
+    const avatar = r => `<span class="avatar" style="background:${esc(r.avatarColor || "#4F6556")}">${esc(initials(r.name))}</span>`;
     const place = (r, cls) => r ? `<div class="place ${cls}">${cls === "p1" ? `<span class="crown" aria-hidden="true">${CROWN}</span>` : ""}${avatar(r)}<span class="name">${esc(r.name)}${youLabel(r)}</span><span class="score">${r.score} XP</span><div class="step">${r.rank}</div></div>` : `<div class="place ${cls}"><div class="step step-empty"></div></div>`;
     const row = r => `<div class="board-row ${r.me ? "is-me" : ""}">
       <span class="pos">${r.rank}º</span>${avatar(r)}
-      <span class="who"><b>${esc(r.name)}${youLabel(r)}</b><small><span class="mini-fire">${ICON.flame}${r.streak}</span>${r.example ? '<span class="tag-ex">exemplo</span>' : ""}</small></span>
+      <span class="who"><b>${esc(r.name)}${youLabel(r)}</b><small><span class="mini-fire">${ICON.flame}${r.streak}</span></small></span>
       <span class="pts">${ICON.bolt}${r.score}</span></div>`;
     const R = xp.RULES;
     let banner;
-    if (shared) {
-      banner = cloud.readOnly
-        ? `<p class="note">Você está vendo o ranking da turma, mas este link não deixa você entrar nele. Peça acesso de colaborador a quem compartilhou.</p>`
-        : rows.length <= 1
-          ? `<p class="note"><b>Ranking da turma ligado.</b> Por enquanto só você por aqui: quando seus colegas abrirem este mesmo link e estudarem, eles aparecem na lista.</p>`
-          : `<p class="live"><span class="dot"></span>Ranking da turma ao vivo · ${plural(rows.length, "aluno", "alunos")}</p>`;
-    } else if (cloud && cloud.mode === "loading") banner = `<p class="note">Carregando o ranking da turma...</p>`;
-    else banner = `<p class="note">Modo exemplo: os colegas abaixo são fictícios. Abra o app pelo link publicado para ver o ranking real da turma.</p>`;
+    if (!server) banner = `<p class="note">Este endereço não tem servidor, então o progresso fica só neste navegador e o ranking mostra só você. Abra o languageHub pelo link oficial para criar sua conta e entrar no ranking da turma.</p>`;
+    else if (cloud.boardState === "loading" && !rows.length) banner = `<p class="note">Carregando o ranking...</p>`;
+    else if (cloud.boardState === "error" && !rows.length) banner = `<p class="note">Não deu para carregar o ranking agora. Confira a internet e tente de novo daqui a pouco.</p>`;
+    else if (!signed) banner = `<div class="note note-row"><span><b>Você está sem conta.</b> Entre ou crie uma conta para salvar seu progresso e aparecer aqui.</span><button class="btn btn-ink" type="button" data-auth="open">Entrar ou criar conta</button></div>`;
+    else if (rows.length <= 1) banner = `<p class="note"><b>Ranking ligado.</b> Por enquanto só você por aqui: quando os colegas criarem conta e estudarem, eles aparecem na lista.</p>`;
+    else banner = `<p class="live"><span class="dot"></span>Ranking ao vivo · ${plural(rows.length, "aluno", "alunos")}</p>`;
     const rest = rows.slice(3).filter(r => !r.me);
+    const showName = !server;
     view.innerHTML = `
       <div class="section-title"><h1>Ranking</h1>
         <div class="seg" role="group" aria-label="Período"><button data-p="week" aria-pressed="${period === "week"}">Semanal</button><button data-p="all" aria-pressed="${period === "all"}">Geral</button></div></div>
       ${banner}
-      <div class="box"><div class="podium">${place(top[1], "p2")}${place(top[0], "p1")}${place(top[2], "p3")}</div></div>
+      ${rows.length ? `<div class="box"><div class="podium">${place(top[1], "p2")}${place(top[0], "p1")}${place(top[2], "p3")}</div></div>` : ""}
       ${rest.length ? `<div class="box">${rest.map(row).join("")}</div>` : ""}
       ${me && me.rank > 3 ? `<div class="box pinned" aria-label="Sua posição">${row(me)}</div>` : ""}
       <div class="box rules">
@@ -1028,13 +1055,17 @@
           <tr><td>Bônus de precisão: ${Math.round(R.accuracyMin * 100)}% ou mais numa rodada de 3+ questões</td><td>+${R.accuracyBonus}</td></tr>
           <tr><td>Ofensiva diária: +10% por dia seguido, até</td><td>×${R.streakMaxMult.toFixed(1).replace(".", ",")}</td></tr>
         </table>
-        <p class="muted" style="font-size:.82rem">O Semanal conta desde segunda-feira.${shared ? " Cada aluno grava só o próprio placar; os nomes vêm da conta de cada um." : ""}</p>
+        <p class="muted" style="font-size:.82rem">O Semanal conta desde segunda-feira.${server ? " O placar é calculado pelo servidor a partir do seu histórico de XP." : ""}</p>
       </div>
-      ${shared ? "" : `<div class="box rules">
+      ${showName ? `<div class="box rules">
         <h2>Seu nome no ranking</h2>
         <form class="name-edit" id="name-form"><input id="nome-aluno" maxlength="24" value="${esc(store.load().user.name)}" aria-label="Seu nome"><button class="btn btn-ink" type="submit">Salvar</button></form>
-      </div>`}`;
-    view.onclick = e => { const p = e.target.closest("[data-p]"); if (p) { state.rankingPeriod = p.dataset.p; renderRanking(); } };
+      </div>` : ""}`;
+    view.onclick = e => {
+      const p = e.target.closest("[data-p]");
+      if (p) { state.rankingPeriod = p.dataset.p; renderRanking(); }
+      if (e.target.closest("[data-auth='open']")) showAuth("login");
+    };
     const form = $("#name-form");
     if (form) form.addEventListener("submit", e => {
       e.preventDefault();
@@ -1047,6 +1078,182 @@
     });
   }
   const CROWN = '<svg viewBox="0 0 32 20"><path d="M3 17 L5 5 L11 11 L16 3 L21 11 L27 5 L29 17 Z"/></svg>';
+
+
+  // ---------------- Conta: entrar, criar conta, sair ----------------
+  const EYE = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
+  const EYE_OFF = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 5.1A10.6 10.6 0 0 1 12 5c6.4 0 10 7 10 7a17.7 17.7 0 0 1-3.2 4.1M6.6 6.6C3.9 8.4 2 12 2 12s3.6 7 10 7a9.8 9.8 0 0 0 5.4-1.6M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>';
+  let authMode = "login";
+
+  function updateAccountButton() {
+    const btn = $("#btn-account");
+    if (!btn) return;
+    const c = LH.cloud;
+    if (!c || !c.hasServer()) { btn.hidden = true; return; }
+    btn.hidden = false;
+    if (c.isSignedIn()) {
+      btn.classList.add("is-in");
+      btn.innerHTML = `<span class="acc-initials">${esc(initials(c.user.name))}</span>`;
+      btn.title = `Conta de ${c.user.name}`;
+      btn.setAttribute("aria-label", `Sua conta: ${c.user.name}`);
+    } else {
+      btn.classList.remove("is-in");
+      btn.innerHTML = `${ICON.user}<span class="acc-label">Entrar</span>`;
+      btn.title = "Entrar ou criar conta";
+      btn.setAttribute("aria-label", "Entrar ou criar conta");
+    }
+  }
+
+  function syncText() {
+    return { saved: "Tudo salvo na sua conta.", saving: "Salvando...", loading: "Carregando seu progresso...", error: "Sem conexão agora: o progresso está guardado neste navegador e vai ser enviado assim que der." }[LH.cloud.sync] || "";
+  }
+
+  function closeAuth() {
+    const ov = $("#auth");
+    if (ov) ov.remove();
+    const p = store.load().prefs;
+    if (!p.authPrompted) { p.authPrompted = true; store.save(); }
+    if (!store.load().prefs.tutorialDone && !$("#tutorial")) showTutorial(0);
+  }
+
+  function authOverlay() {
+    let ov = $("#auth");
+    if (ov) return ov;
+    ov = document.createElement("div");
+    ov.id = "auth";
+    ov.className = "overlay";
+    ov.setAttribute("role", "dialog");
+    ov.setAttribute("aria-modal", "true");
+    ov.setAttribute("aria-labelledby", "auth-title");
+    document.body.appendChild(ov);
+    ov.addEventListener("click", e => {
+      if (e.target === ov) return closeAuth();
+      const t = e.target.closest("[data-auth]");
+      if (!t) return;
+      const a = t.dataset.auth;
+      if (a === "close") closeAuth();
+      if (a === "login" || a === "register") showAuth(a);
+      if (a === "eye") {
+        const input = $("#auth-pass");
+        const show = input.type === "password";
+        input.type = show ? "text" : "password";
+        t.innerHTML = show ? EYE_OFF : EYE;
+        t.setAttribute("aria-label", show ? "Ocultar senha" : "Mostrar senha");
+        t.setAttribute("aria-pressed", String(show));
+        input.focus();
+      }
+      if (a === "logout") doLogout(t);
+      if (a === "rename") doRename(t);
+    });
+    return ov;
+  }
+
+  function showAuth(mode) {
+    const c = LH.cloud;
+    if (!c || !c.hasServer()) return toast("Abra o languageHub pelo link oficial para usar uma conta.");
+    authMode = c.isSignedIn() ? "account" : (mode || "login");
+    const ov = authOverlay();
+    if (authMode === "account") {
+      const u = c.user;
+      ov.innerHTML = `<div class="tut box auth enter">
+        <span class="tape" aria-hidden="true"></span>
+        <span class="label">Sua conta</span>
+        <div class="acc-head"><span class="avatar" aria-hidden="true">${esc(initials(u.name))}</span><div><h2 id="auth-title">${esc(u.name)}</h2><p class="muted">${esc(u.email)}</p></div></div>
+        <p class="muted" id="acc-sync">${syncText()}</p>
+        <form class="auth-form" id="rename-form" novalidate>
+          <label class="field"><span>Nome no ranking</span><input id="auth-name" maxlength="24" autocomplete="nickname" value="${esc(u.name)}" required></label>
+          <p class="auth-error" id="auth-error" role="alert" hidden></p>
+          <button class="btn" type="submit" data-auth="rename">Salvar nome</button>
+        </form>
+        <div class="tut-actions">
+          <button class="link-btn" type="button" data-auth="logout">Sair da conta</button>
+          <button class="btn btn-ink" type="button" data-auth="close">Fechar</button>
+        </div>
+      </div>`;
+      $("#rename-form").addEventListener("submit", e => { e.preventDefault(); doRename($("[data-auth='rename']")); });
+      return;
+    }
+    const reg = authMode === "register";
+    ov.innerHTML = `<div class="tut box auth enter">
+      <span class="tape" aria-hidden="true"></span>
+      <div class="seg auth-tabs" role="group" aria-label="Entrar ou criar conta">
+        <button type="button" data-auth="login" aria-pressed="${!reg}">Entrar</button>
+        <button type="button" data-auth="register" aria-pressed="${reg}">Criar conta</button>
+      </div>
+      <h2 id="auth-title">${reg ? "Crie sua conta" : "Entre na sua conta"}</h2>
+      <p class="muted">${reg ? "Seu progresso fica salvo e você aparece no ranking da turma. Dá para continuar de qualquer aparelho." : "Seu progresso volta do jeito que você deixou, em qualquer aparelho."}</p>
+      <form class="auth-form" id="auth-form" novalidate>
+        ${reg ? `<label class="field"><span>Nome (aparece no ranking)</span><input id="auth-name" maxlength="24" autocomplete="nickname" required></label>` : ""}
+        <label class="field"><span>E-mail</span><input id="auth-email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="120" required></label>
+        <label class="field"><span>Senha${reg ? " (mínimo 8 caracteres)" : ""}</span>
+          <span class="pass-wrap"><input id="auth-pass" type="password" autocomplete="${reg ? "new-password" : "current-password"}" minlength="${reg ? 8 : 1}" maxlength="72" required>
+          <button class="eye-btn" type="button" data-auth="eye" aria-label="Mostrar senha" aria-pressed="false" title="Mostrar ou ocultar a senha">${EYE}</button></span>
+        </label>
+        <p class="auth-error" id="auth-error" role="alert" hidden></p>
+        <button class="btn btn-ink auth-submit" type="submit">${reg ? "Criar conta" : "Entrar"}</button>
+      </form>
+      <div class="tut-actions auth-foot">
+        <button class="link-btn" type="button" data-auth="${reg ? "login" : "register"}">${reg ? "Já tenho conta" : "Ainda não tenho conta"}</button>
+        <button class="link-btn" type="button" data-auth="close">Continuar sem conta</button>
+      </div>
+      <p class="muted auth-small">Esqueceu a senha? Fale com a equipe do languageHub para redefinir.</p>
+    </div>`;
+    $("#auth-form").addEventListener("submit", submitAuth);
+    const first = reg ? $("#auth-name") : $("#auth-email");
+    setTimeout(() => first && first.focus(), 30);
+  }
+
+  function authError(msg) {
+    const el = $("#auth-error");
+    if (!el) return;
+    el.textContent = msg || "";
+    el.hidden = !msg;
+  }
+
+  async function submitAuth(e) {
+    e.preventDefault();
+    const reg = authMode === "register";
+    const name = reg ? $("#auth-name").value.trim() : "";
+    const email = $("#auth-email").value.trim();
+    const pass = $("#auth-pass").value;
+    if (reg && (name.length < 2 || name.length > 24)) return authError("O nome precisa ter de 2 a 24 letras.");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return authError("Digite um e-mail válido.");
+    if (!pass) return authError("Digite a senha.");
+    if (reg && pass.length < 8) return authError("A senha precisa ter pelo menos 8 caracteres.");
+    const btn = $(".auth-submit");
+    btn.disabled = true;
+    btn.textContent = reg ? "Criando..." : "Entrando...";
+    authError("");
+    try {
+      if (reg) await LH.cloud.register(name, email, pass);
+      else await LH.cloud.login(email, pass);
+      closeAuth();
+      toast(reg ? `Conta criada! Bem-vindo, ${LH.cloud.user.name}` : `Oi de novo, ${LH.cloud.user.name}!`);
+    } catch (err) {
+      authError(err.message);
+      btn.disabled = false;
+      btn.textContent = reg ? "Criar conta" : "Entrar";
+    }
+  }
+
+  async function doRename(btn) {
+    const v = $("#auth-name").value.trim();
+    if (v.length < 2 || v.length > 24) return authError("O nome precisa ter de 2 a 24 letras.");
+    btn.disabled = true;
+    try { await LH.cloud.rename(v); toast("Nome salvo"); showAuth(); }
+    catch (err) { authError(err.message); btn.disabled = false; }
+  }
+
+  async function doLogout(btn) {
+    btn.disabled = true;
+    btn.textContent = "Saindo...";
+    await LH.cloud.logout();
+    const ov = $("#auth");
+    if (ov) ov.remove();
+    toast("Você saiu da conta. O progresso continua salvo nela.");
+  }
+
+  $("#btn-account").addEventListener("click", () => showAuth());
 
   // ---------------- Tutorial do primeiro acesso ----------------
   const TUTORIAL = [
@@ -1105,6 +1312,7 @@
 
   // ---------------- Atalhos de teclado ----------------
   document.addEventListener("keydown", e => {
+    if ($("#auth")) { if (e.key === "Escape") closeAuth(); return; }
     if ($("#tutorial")) { if (e.key === "Escape") closeTutorial(); return; }
     if (currentRoute() !== "estudo" || !state.session) return;
     if (e.target.matches("input, textarea")) return;
@@ -1127,17 +1335,28 @@
   // ---------------- Inicialização ----------------
   view.innerHTML = `<p class="empty">Abrindo o caderno...</p>`;
   if (window.speechSynthesis) { try { window.speechSynthesis.getVoices(); } catch (e) {} }
-  fetch("data/content.json?v=7", { cache: "no-cache" })
+  fetch("data/content.json?v=9", { cache: "no-cache" })
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(content => {
       state.content = content;
       state.index = search.buildIndex(content);
       render();
-      if (!store.load().prefs.tutorialDone) showTutorial(0);
-      if (LH.cloud) {
-        LH.cloud.subscribe(() => { if (currentRoute() === "ranking") renderRanking(); });
-        LH.cloud.init();
-      }
+      if (!LH.cloud) { if (!store.load().prefs.tutorialDone) showTutorial(0); return; }
+      LH.cloud.subscribe(() => {
+        updateSyncChip();
+        updateAccountButton();
+        if (currentRoute() === "ranking") renderRanking();
+        const syncEl = $("#acc-sync");
+        if (syncEl) syncEl.textContent = syncText();
+      });
+      // progresso da conta chegou (ou saiu da conta): redesenha sem atrapalhar uma sessão em andamento
+      LH.cloud.onProgress(() => { if (currentRoute() !== "estudo") render(); else updateChrome(""); });
+      LH.cloud.init().then(() => {
+        const c = LH.cloud;
+        // primeira visita com servidor e sem conta: oferece entrar antes do tutorial
+        if (c.status === "guest" && !store.load().prefs.authPrompted) showAuth("register");
+        else if (!store.load().prefs.tutorialDone) showTutorial(0);
+      });
     })
     .catch(() => { view.innerHTML = `<p class="empty">Não foi possível carregar os conteúdos. Recarregue a página.</p>`; });
 })(window.LH);

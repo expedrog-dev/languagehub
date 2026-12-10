@@ -4,12 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>languageHub</title>
+<meta name="claude:search" content="Caderno digital de inglês para revisão de vestibular e ENEM, com flashcards de repetição espaçada, quizzes de texto, áudio e vídeo, diagnóstico de pontos fracos, ofensiva e XP. O visual imita um caderno verde-claro com fitas coloridas por tema. Cada aluno cria uma conta com e-mail e senha para salvar o progresso e aparecer no ranking da turma, num estilo parecido com o Duolingo.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect x=%226%22 y=%224%22 width=%2252%22 height=%2256%22 rx=%228%22 fill=%22%236BBF59%22 stroke=%22%232A302B%22 stroke-width=%224%22/%3E%3Cpath d=%22M18 4v56%22 stroke=%22%23E07A70%22 stroke-width=%223%22/%3E%3Ctext x=%2238%22 y=%2243%22 font-family=%22Arial%22 font-weight=%22800%22 font-size=%2226%22 text-anchor=%22middle%22 fill=%22%232A302B%22%3EH%3C/text%3E%3C/svg%3E">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Patrick+Hand+SC&family=Nunito:wght@400;500;600;700;800;900&display=swap">
-<link rel="stylesheet" href="css/styles.css?v=7">
+<link rel="stylesheet" href="css/styles.css?v=9">
 </head>
 <body>
 <div class="desk">
@@ -22,8 +23,10 @@
     <div class="stats" aria-live="polite">
       <span class="chip" id="chip-streak" title="Ofensiva diária"></span>
       <span class="chip" id="chip-xp" title="XP total"></span>
+      <span class="chip chip-sync" id="chip-sync" hidden></span>
     </div>
     <div class="tools">
+      <button class="tool tool-account" id="btn-account" type="button" hidden></button>
       <button class="tool" id="btn-help" type="button" title="Como funciona" aria-label="Como funciona">?</button>
     </div>
   </header>
@@ -55,12 +58,12 @@
 
 <div class="toasts" id="toasts" aria-live="polite"></div>
 
-<script src="js/store.js?v=7"></script>
-<script src="js/srs.js?v=7"></script>
-<script src="js/xp.js?v=7"></script>
-<script src="js/search.js?v=7"></script>
-<script src="js/ui.js?v=7"></script>
-<script src="js/cloud.js?v=7"></script>
-<script src="js/app.js?v=7"></script>
+<script src="js/store.js?v=9"></script>
+<script src="js/srs.js?v=9"></script>
+<script src="js/xp.js?v=9"></script>
+<script src="js/search.js?v=9"></script>
+<script src="js/ui.js?v=9"></script>
+<script src="js/cloud.js?v=9"></script>
+<script src="js/app.js?v=9"></script>
 </body>
 </html>

@@ -23,8 +23,7 @@
     const streak = LH.store.touchStreak();
     const xp = Math.round(base * multiplier(streak));
     data.xpLog.push({ t: Date.now(), xp, reason });
-    LH.store.save();
-    if (LH.cloud) LH.cloud.schedulePush();
+    LH.store.save(); // a nuvem escuta o save e envia sozinha
     return xp;
   }
 
@@ -51,26 +50,14 @@
     return { total, week };
   }
 
-  // Alunos de exemplo do protótipo (marcados como exemplo no ranking)
-  const EXAMPLES = [
-    { userId: "ex-1", name: "Ana Clara", avatarColor: "#C2410C", xpWeek: 640, xpTotal: 4120, streak: 9 },
-    { userId: "ex-2", name: "Lucas M.", avatarColor: "#1D4ED8", xpWeek: 515, xpTotal: 3890, streak: 4 },
-    { userId: "ex-3", name: "Beatriz S.", avatarColor: "#7C3AED", xpWeek: 470, xpTotal: 5210, streak: 12 },
-    { userId: "ex-4", name: "Rafael T.", avatarColor: "#047857", xpWeek: 330, xpTotal: 2240, streak: 3 },
-    { userId: "ex-5", name: "Júlia P.", avatarColor: "#B45309", xpWeek: 280, xpTotal: 1980, streak: 2 },
-    { userId: "ex-6", name: "Gabriel R.", avatarColor: "#BE123C", xpWeek: 190, xpTotal: 2760, streak: 1 },
-    { userId: "ex-7", name: "Marina L.", avatarColor: "#0369A1", xpWeek: 120, xpTotal: 940, streak: 1 },
-    { userId: "ex-8", name: "Thiago F.", avatarColor: "#4D7C0F", xpWeek: 60, xpTotal: 610, streak: 0 },
-  ].map(e => Object.assign({ example: true }, e));
-
+  // Ranking só com o próprio aluno (quando o app roda fora do link publicado ou sem login)
   function leaderboard(period) {
     const data = LH.store.load();
     const t = totals();
-    const me = { userId: "me", name: data.user.name, avatarColor: data.user.avatarColor, xpWeek: t.week, xpTotal: t.total, streak: LH.store.currentStreak(), me: true };
-    const key = period === "week" ? "xpWeek" : "xpTotal";
-    const rows = EXAMPLES.concat([me]).sort((a, b) => b[key] - a[key] || (a.me ? -1 : b.me ? 1 : 0));
-    rows.forEach((r, i) => { r.rank = i + 1; r.score = r[key]; });
-    return rows;
+    const me = { userId: data.user.id || "me", name: data.user.name, avatarColor: data.user.avatarColor, xpWeek: t.week, xpTotal: t.total, streak: LH.store.currentStreak(), me: true };
+    me.rank = 1;
+    me.score = period === "week" ? me.xpWeek : me.xpTotal;
+    return [me];
   }
 
   LH.xp = { RULES, multiplier, award, totals, leaderboard, weekStart, byDay };

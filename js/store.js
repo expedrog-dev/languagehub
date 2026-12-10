@@ -1,7 +1,10 @@
-// store.js — progresso persistente do aluno (localStorage, com fallback em memória)
+// store.js — progresso do aluno.
+// Sempre guarda uma cópia no navegador (localStorage, com fallback em memória).
+// Quando o aluno está logado no link publicado, cloud.js também salva tudo na conta dele.
 (function (LH) {
   const KEY = "languagehub:v1";
   const DAY = 86400000;
+  const ARCHIVE_AFTER_DAYS = 90; // XP mais antigo que isso vira um total por dia (deixa o documento leve)
 
   function today(d = new Date()) {
     const y = d.getFullYear(), m = String(d.getMonth() + 1).padStart(2, "0"), dd = String(d.getDate()).padStart(2, "0");
@@ -10,25 +13,45 @@
 
   function blank() {
     return {
-      user: { id: "me", name: "Você", avatarColor: "#2E6A45", createdAt: Date.now() },
+      user: { id: null, name: "Você", avatarColor: "#2E6A45", createdAt: Date.now() },
       srs: {},          // { [flashcardId]: SrsState }
       quizStats: {},    // { [quizId]: QuizStat }
       xpLog: [],        // [ XpEvent ]
       streak: { count: 0, lastDay: null },
       daily: { day: null, correct: 0 }, // acertos do dia (marquinhas de ACERTOS HOJE)
       prefs: { lastRankingPeriod: "week", tutorialDone: false, font: "hand" },
+      updatedAt: 0,
+    };
+  }
+
+  // Garante o formato certo mesmo com dados antigos ou incompletos
+  function normalize(raw) {
+    const b = blank();
+    const d = raw && typeof raw === "object" ? raw : {};
+    const obj = v => (v && typeof v === "object" && !Array.isArray(v) ? v : {});
+    return {
+      user: Object.assign(b.user, obj(d.user)),
+      srs: obj(d.srs),
+      quizStats: obj(d.quizStats),
+      xpLog: Array.isArray(d.xpLog) ? d.xpLog.filter(e => e && Number.isFinite(e.t) && Number.isFinite(e.xp)) : [],
+      streak: Object.assign(b.streak, obj(d.streak)),
+      daily: Object.assign(b.daily, obj(d.daily)),
+      prefs: Object.assign(b.prefs, obj(d.prefs)),
+      updatedAt: Number.isFinite(d.updatedAt) ? d.updatedAt : 0,
     };
   }
 
   let mem = null;
   let canPersist = true;
+  const listeners = new Set();
 
   function load() {
     if (mem) return mem;
     try {
       const raw = localStorage.getItem(KEY);
-      if (raw) { const parsed = JSON.parse(raw); mem = Object.assign(blank(), parsed); mem.prefs = Object.assign(blank().prefs, parsed.prefs || {}); }
-      else mem = blank();
+      mem = normalize(raw ? JSON.parse(raw) : null);
+      // dados antigos usavam id "me": tratamos como progresso sem dono
+      if (mem.user.id === "me") mem.user.id = null;
     } catch (e) {
       canPersist = false;
       mem = blank();
@@ -36,12 +59,79 @@
     return mem;
   }
 
-  function save() {
+  function writeLocal() {
     if (!canPersist) return;
     try { localStorage.setItem(KEY, JSON.stringify(mem)); } catch (e) { canPersist = false; }
   }
 
-  // Ofensiva: conta dias seguidos com pelo menos uma atividade
+  // Salva no navegador e avisa quem estiver ouvindo (a nuvem)
+  function save() {
+    load().updatedAt = Date.now();
+    writeLocal();
+    listeners.forEach(fn => { try { fn(); } catch (e) {} });
+  }
+  const onSave = fn => { listeners.add(fn); return () => listeners.delete(fn); };
+
+  // Troca o progresso inteiro (usado ao entrar na conta), sem disparar envio
+  function replace(data) {
+    mem = normalize(data);
+    writeLocal();
+  }
+
+  // ---------- Junção de dois progressos (navegador + conta) ----------
+  const dayKey = t => today(new Date(t));
+
+  function compactXp(log, now = Date.now()) {
+    const limit = now - ARCHIVE_AFTER_DAYS * DAY;
+    const keep = [], byDay = {};
+    for (const e of log) {
+      if (e.t >= limit) { keep.push(e); continue; }
+      const k = dayKey(e.t);
+      if (!byDay[k]) byDay[k] = { t: new Date(k + "T12:00:00").getTime(), xp: 0, reason: "archive" };
+      byDay[k].xp += e.xp;
+    }
+    return Object.values(byDay).concat(keep).sort((a, b) => a.t - b.t);
+  }
+
+  function mergeXp(a, b) {
+    const seen = new Map();
+    for (const e of a.concat(b)) {
+      const k = e.reason === "archive" ? "archive|" + dayKey(e.t) : `${e.t}|${e.xp}|${e.reason}`;
+      const prev = seen.get(k);
+      if (!prev || (e.reason === "archive" && e.xp > prev.xp)) seen.set(k, e);
+    }
+    return Array.from(seen.values()).sort((x, y) => x.t - y.t);
+  }
+
+  function merge(localRaw, cloudRaw) {
+    const L = normalize(localRaw), C = normalize(cloudRaw);
+    const out = normalize(C);
+    // cartões: vale a revisão mais recente
+    for (const [id, s] of Object.entries(L.srs)) {
+      const c = C.srs[id];
+      if (!c || (s.lastReview || 0) > (c.lastReview || 0)) out.srs[id] = s;
+    }
+    // quizzes: vale o que tem mais tentativas
+    for (const [id, s] of Object.entries(L.quizStats)) {
+      const c = C.quizStats[id];
+      if (!c || (s.attempts || 0) > (c.attempts || 0)) out.quizStats[id] = s;
+    }
+    out.xpLog = compactXp(mergeXp(compactXp(L.xpLog), compactXp(C.xpLog)));
+    // ofensiva: o último dia mais recente ganha
+    const ls = L.streak, cs = C.streak;
+    if ((ls.lastDay || "") > (cs.lastDay || "")) out.streak = ls;
+    else if (ls.lastDay === cs.lastDay) out.streak = { lastDay: cs.lastDay, count: Math.max(ls.count || 0, cs.count || 0) };
+    // acertos do dia
+    const ld = L.daily, cd = C.daily;
+    if ((ld.day || "") > (cd.day || "")) out.daily = ld;
+    else if (ld.day === cd.day) out.daily = { day: cd.day, correct: Math.max(ld.correct || 0, cd.correct || 0) };
+    out.prefs.tutorialDone = !!(L.prefs.tutorialDone || C.prefs.tutorialDone);
+    out.user.createdAt = Math.min(L.user.createdAt || Date.now(), C.user.createdAt || Date.now());
+    out.updatedAt = Math.max(L.updatedAt, C.updatedAt);
+    return out;
+  }
+
+  // ---------- Ofensiva e marquinhas ----------
   function touchStreak() {
     const s = load().streak;
     const t = today();
@@ -73,9 +163,15 @@
   }
 
   function reset() {
+    const owner = load().user.id;
     mem = blank();
+    mem.user.id = owner;
     save();
   }
 
-  LH.store = { load, save, touchStreak, currentStreak, correctToday, addCorrectToday, reset, today, DAY, get persistent() { return canPersist; } };
+  LH.store = {
+    load, save, onSave, replace, merge, compactXp, normalize,
+    touchStreak, currentStreak, correctToday, addCorrectToday, reset, today, DAY,
+    get persistent() { return canPersist; },
+  };
 })(window.LH = window.LH || {});

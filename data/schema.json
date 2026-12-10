@@ -1,7 +1,7 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
  "title": "languageHub – modelo de dados",
- "description": "content.json guarda o conteúdo (temas, flashcards, quizzes). O progresso do aluno fica no localStorage (chave languagehub:v1) com o formato de UserProgress. O ranking usa LeaderboardEntry.",
+ "description": "content.json guarda o conteúdo (temas, flashcards, quizzes). O progresso do aluno fica no navegador (localStorage, chave languagehub:v1) e, com login, no MongoDB Atlas: coleção progress ({ _id: userId, data: UserProgress }). O ranking usa a coleção leaderboard (LeaderboardEntry), calculada pelo servidor a partir do xpLog. As contas ficam em users (e-mail, nome e hash da senha).",
  "$defs": {
   "Content": {
    "type": "object",
@@ -316,8 +316,10 @@
       "quiz-correct",
       "quiz-wrong",
       "speed",
-      "accuracy"
-     ]
+      "accuracy",
+      "archive"
+     ],
+     "description": "archive = soma de um dia com mais de 90 dias (compactação)"
     }
    }
   },
@@ -335,7 +337,11 @@
      "type": "object",
      "properties": {
       "id": {
-       "type": "string"
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "id da conta Claude dona do progresso; null = sem login"
       },
       "name": {
        "type": "string"
@@ -408,14 +414,23 @@
         "hand",
         "reading"
        ]
+      },
+      "authPrompted": {
+       "type": "boolean",
+       "description": "Já mostrou a tela de criar conta na primeira visita"
       }
      }
+    },
+    "updatedAt": {
+     "type": "integer",
+     "description": "Último salvamento (ms)"
     }
-   }
+   },
+   "description": "Campo data do documento progress/<userId> no MongoDB e cópia no localStorage"
   },
   "LeaderboardEntry": {
    "type": "object",
-   "description": "Documento leaderboard/<userId> no banco compartilhado do app. Guarda só o id; o nome é resolvido na hora pela conta de cada aluno.",
+   "description": "Documento leaderboard/<userId> no MongoDB. Guarda só o id; o nome vem da coleção users na hora de montar o ranking.",
    "required": [
     "xpTotal",
     "xpWeek",

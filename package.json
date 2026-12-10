@@ -1,0 +1,15 @@
+{
+  "name": "languagehub",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Caderno de inglês para revisão de vestibular, com login e progresso salvo (Vercel + MongoDB Atlas).",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "mongodb": "^6.10.0"
+  }
+}

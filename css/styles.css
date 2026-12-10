@@ -498,7 +498,6 @@ img.avatar { object-fit: cover; background: var(--paper); }
 .board-row.is-me { background: color-mix(in srgb, var(--green) 22%, transparent); }
 .pinned { position: sticky; bottom: calc(var(--tabs-h) + 10px + env(safe-area-inset-bottom, 0px)); z-index: 5; box-shadow: var(--shadow); overflow: hidden; }
 @media (min-width: 900px) { .pinned { bottom: 16px; } }
-.tag-ex { font-size: .64rem; font-weight: 800; color: var(--ink-soft); border: 1px solid var(--rule); border-radius: 6px; padding: 0 5px; }
 .rules { padding: 16px; display: flex; flex-direction: column; gap: 8px; }
 .rules table { width: 100%; border-collapse: collapse; font-size: .88rem; }
 .rules td { padding: 7px 0; border-top: 1px dashed var(--rule); }
@@ -568,3 +567,42 @@ img.avatar { object-fit: cover; background: var(--paper); }
 .vid-state { position: absolute; left: 0; right: 0; top: 0; bottom: 52px; display: grid; place-items: center; align-content: center; gap: 6px; padding: 16px; text-align: center; color: #EEF3E9; font-weight: 800; background: rgba(13, 18, 15, .55); z-index: 2; }
 .vid-state .link-btn { color: #EEF3E9; }
 @media (max-width: 600px) { .vid-state { bottom: 96px; } .big-play { top: calc(50% - 48px); width: 64px; height: 64px; } }
+
+/* Status da conta (salvo na nuvem) */
+.chip-sync[hidden] { display: none; }
+.chip-sync { color: var(--ink-soft); font-size: .85rem; }
+.chip-sync svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+.chip-sync.sync-saved svg { color: #2E6A45; }
+.chip-sync.sync-error { color: #B42318; }
+.chip-sync.sync-saving svg, .chip-sync.sync-loading svg { animation: sync-pulse 1s ease-in-out infinite alternate; }
+@keyframes sync-pulse { from { opacity: .35; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .chip-sync svg { animation: none !important; } }
+
+/* Conta: botão no topo e janela de entrar/criar conta */
+.tool-account[hidden] { display: none; }
+.tool-account { width: auto; min-width: 38px; padding: 0 12px 0 9px; border-radius: 999px; display: inline-flex; gap: 6px; font-size: .9rem; font-weight: 800; }
+.tool-account svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; }
+.tool-account.is-in { padding: 0; width: 38px; background: var(--green-soft); }
+.acc-initials { font-size: .85rem; font-weight: 900; }
+@media (max-width: 600px) { .tool-account .acc-label { display: none; } .tool-account { padding: 0; width: 38px; justify-content: center; } }
+.auth { gap: 14px; }
+.auth h2 { font-size: 1.4rem; }
+.auth-tabs { align-self: center; }
+.auth-form { display: flex; flex-direction: column; gap: 12px; }
+.field { display: flex; flex-direction: column; gap: 5px; font-weight: 800; font-size: .88rem; }
+.field input { height: 46px; padding: 0 12px; border: 2px solid var(--ink); border-radius: 12px; background: #fff; font: inherit; font-size: 16px; font-weight: 600; color: var(--ink); width: 100%; }
+.field input:focus-visible { outline: 3px solid var(--green); outline-offset: 1px; }
+.pass-wrap { position: relative; display: block; }
+.pass-wrap input { padding-right: 52px; }
+.eye-btn { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); width: 44px; height: 40px; display: grid; place-items: center; border: 0; background: none; color: var(--ink-soft); border-radius: 10px; cursor: pointer; }
+.eye-btn:hover { color: var(--ink); background: var(--paper); }
+.eye-btn:focus-visible { outline: 3px solid var(--green); }
+.eye-btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.auth-error { margin: 0; padding: 8px 12px; border-radius: 10px; background: #FDE8E6; color: #9B2C20; font-weight: 700; font-size: .9rem; }
+.auth-error[hidden] { display: none; }
+.auth-submit { min-height: 48px; }
+.auth-foot { flex-wrap: wrap; }
+.auth-small { font-size: .78rem; margin: 0; }
+.acc-head { display: flex; align-items: center; gap: 12px; }
+.acc-head .avatar { width: 48px; height: 48px; font-size: 1.1rem; background: var(--green); }
+.acc-head p { margin: 0; }
