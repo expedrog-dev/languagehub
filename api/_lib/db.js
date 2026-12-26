@@ -4,6 +4,7 @@
 //   users        { _id, email (único), name, passHash, createdAt, lastLoginAt }
 //   progress     { _id: userId, data: UserProgress, updatedAt }
 //   leaderboard  { _id: userId, xpTotal, xpWeek, weekStart, streak, updatedAt }
+//   widgetTokens { _id: userId, hash (sha256 da chave), createdAt }
 //   loginAttempts{ _id: email, count, firstAt }   (expira sozinho, trava força bruta)
 import { MongoClient } from "mongodb";
 
@@ -34,6 +35,7 @@ export async function getDb() {
       db.collection("users").createIndex({ email: 1 }, { unique: true }),
       db.collection("leaderboard").createIndex({ xpTotal: -1 }),
       db.collection("leaderboard").createIndex({ weekStart: -1, xpWeek: -1 }),
+      db.collection("widgetTokens").createIndex({ hash: 1 }),
       db.collection("loginAttempts").createIndex({ firstAt: 1 }, { expireAfterSeconds: 15 * 60 }),
     ]).catch(err => { indexesReady = globalThis.__lhIndexes = null; throw err; });
   }

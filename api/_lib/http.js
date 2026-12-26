@@ -3,7 +3,7 @@ import crypto from "node:crypto";
 
 export const COOKIE = "lh_session";
 const SESSION_DAYS = 30;
-const MAX_BODY = 300 * 1024; // 300 KB
+const MAX_BODY = 700 * 1024; // 700 KB
 
 export function send(res, status, body) {
   res.statusCode = status;

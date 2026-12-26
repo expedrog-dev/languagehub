@@ -19,9 +19,19 @@
       xpLog: [],        // [ XpEvent ]
       streak: { count: 0, lastDay: null },
       daily: { day: null, correct: 0 }, // acertos do dia (marquinhas de ACERTOS HOJE)
-      prefs: { lastRankingPeriod: "week", tutorialDone: false, font: "hand" },
+      prefs: { lastRankingPeriod: "week", tutorialDone: false, font: "hand", lang: "en" },
+      exams: [],        // provas de proficiência feitas, da mais antiga para a mais nova
       updatedAt: 0,
     };
+  }
+
+  // Guarda as últimas provas; a lista de itens usados só interessa na mais recente de cada língua
+  const MAX_EXAMS = 60;
+  function trimExams(list) {
+    const sorted = list.slice().sort((a, b) => a.t - b.t).slice(-MAX_EXAMS);
+    const last = {};
+    sorted.forEach(e => { last[e.lang] = e.id; });
+    return sorted.map(e => { if (!e.used || last[e.lang] === e.id) return e; const { used, ...rest } = e; return rest; });
   }
 
   // Garante o formato certo mesmo com dados antigos ou incompletos
@@ -37,6 +47,7 @@
       streak: Object.assign(b.streak, obj(d.streak)),
       daily: Object.assign(b.daily, obj(d.daily)),
       prefs: Object.assign(b.prefs, obj(d.prefs)),
+      exams: trimExams(Array.isArray(d.exams) ? d.exams.filter(e => e && e.id && e.lang && Number.isFinite(e.t)) : []),
       updatedAt: Number.isFinite(d.updatedAt) ? d.updatedAt : 0,
     };
   }
@@ -126,6 +137,8 @@
     if ((ld.day || "") > (cd.day || "")) out.daily = ld;
     else if (ld.day === cd.day) out.daily = { day: cd.day, correct: Math.max(ld.correct || 0, cd.correct || 0) };
     out.prefs.tutorialDone = !!(L.prefs.tutorialDone || C.prefs.tutorialDone);
+    if (L.updatedAt > C.updatedAt && L.prefs.lang) out.prefs.lang = L.prefs.lang;
+    out.exams = trimExams(Array.from(new Map(L.exams.concat(C.exams).map(e => [e.id, e])).values()));
     out.user.createdAt = Math.min(L.user.createdAt || Date.now(), C.user.createdAt || Date.now());
     out.updatedAt = Math.max(L.updatedAt, C.updatedAt);
     return out;
@@ -162,6 +175,13 @@
     return data.daily.correct;
   }
 
+  function addExam(exam) {
+    const data = load();
+    data.exams = trimExams(data.exams.concat(exam));
+    save();
+  }
+  const examsOf = lang => load().exams.filter(e => e.lang === lang);
+
   function reset() {
     const owner = load().user.id;
     mem = blank();
@@ -171,7 +191,7 @@
 
   LH.store = {
     load, save, onSave, replace, merge, compactXp, normalize,
-    touchStreak, currentStreak, correctToday, addCorrectToday, reset, today, DAY,
+    touchStreak, currentStreak, correctToday, addCorrectToday, addExam, examsOf, reset, today, DAY,
     get persistent() { return canPersist; },
   };
 })(window.LH = window.LH || {});

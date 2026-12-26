@@ -1,0 +1,5759 @@
+{
+ "version": 1,
+ "themes": [
+  {
+   "id": "es-saludos",
+   "name": "Saludos y presentaciones",
+   "summary": "Cumprimentar, se apresentar e se despedir. Tú (informal) e usted (formal).",
+   "kind": "grammar",
+   "group": "primeiros",
+   "level": "A1",
+   "icon": "bubble",
+   "accent": "#E8665B"
+  },
+  {
+   "id": "es-pronunciacion",
+   "name": "Alfabeto y pronunciación",
+   "summary": "Os sons que mudam do português: j, ll, ñ, z, r/rr, ch e as tônicas com acento.",
+   "kind": "grammar",
+   "group": "primeiros",
+   "level": "A1",
+   "icon": "quote",
+   "accent": "#F5814A"
+  },
+  {
+   "id": "es-numeros-hora",
+   "name": "Números, hora y fechas",
+   "summary": "Contar, dizer as horas (son las dos y media), dias, meses e datas.",
+   "kind": "grammar",
+   "group": "primeiros",
+   "level": "A1",
+   "icon": "clock",
+   "accent": "#8E6BD6"
+  },
+  {
+   "id": "es-presente",
+   "name": "Presente de indicativo",
+   "summary": "Regulares em -ar, -er, -ir e irregulares que mudam a raiz (quiero, puedo, pido).",
+   "kind": "grammar",
+   "group": "tempos",
+   "level": "A1",
+   "icon": "clock",
+   "accent": "#D0619F"
+  },
+  {
+   "id": "es-preterito-perfecto",
+   "name": "Pretérito perfecto",
+   "summary": "He hablado, has comido: passado ligado ao presente (hoy, esta semana, ya, todavía no).",
+   "kind": "grammar",
+   "group": "tempos",
+   "level": "A2",
+   "icon": "checkCircle",
+   "accent": "#23A6C9"
+  },
+  {
+   "id": "es-preterito-indefinido",
+   "name": "Pretérito indefinido",
+   "summary": "Hablé, comí, fui: ações terminadas (ayer, el año pasado) e irregulares.",
+   "kind": "grammar",
+   "group": "tempos",
+   "level": "A2",
+   "icon": "history",
+   "accent": "#4C8FE0"
+  },
+  {
+   "id": "es-preterito-imperfecto",
+   "name": "Pretérito imperfecto",
+   "summary": "Hablaba, era, iba: hábitos e descrições no passado, e o contraste com o indefinido.",
+   "kind": "grammar",
+   "group": "tempos",
+   "level": "A2",
+   "icon": "rewind",
+   "accent": "#F0AE1E"
+  },
+  {
+   "id": "es-futuro-condicional",
+   "name": "Futuro y condicional",
+   "summary": "Ir a + infinitivo, hablaré e hablaría: planos, previsões, hipóteses e pedidos educados.",
+   "kind": "grammar",
+   "group": "tempos",
+   "level": "B1",
+   "icon": "forward",
+   "accent": "#3E9BD6"
+  },
+  {
+   "id": "es-imperativo",
+   "name": "Imperativo",
+   "summary": "Dar ordens e conselhos: habla, no hables, ponte, dímelo.",
+   "kind": "grammar",
+   "group": "tempos",
+   "level": "B1",
+   "icon": "bubble",
+   "accent": "#B5A81E"
+  },
+  {
+   "id": "es-subjuntivo-presente",
+   "name": "Subjuntivo presente",
+   "summary": "Quiero que vengas, ojalá, es importante que, cuando + futuro.",
+   "kind": "grammar",
+   "group": "tempos",
+   "level": "B1",
+   "icon": "key",
+   "accent": "#EF7F62"
+  },
+  {
+   "id": "es-subjuntivo-imperfecto",
+   "name": "Subjuntivo imperfecto y condicionales",
+   "summary": "Si tuviera tiempo, viajaría. Si hubiera sabido... hipóteses e desejos.",
+   "kind": "grammar",
+   "group": "tempos",
+   "level": "B2",
+   "icon": "branch",
+   "accent": "#4CAF7A"
+  },
+  {
+   "id": "es-articulos-genero",
+   "name": "Artículos y género",
+   "summary": "El, la, lo, los, las; el agua, la leche, el viaje: gêneros que mudam em relação ao português.",
+   "kind": "grammar",
+   "group": "gramatica",
+   "level": "A1",
+   "icon": "stack",
+   "accent": "#E05A87"
+  },
+  {
+   "id": "es-ser-estar-haber",
+   "name": "Ser, estar y haber",
+   "summary": "Característica, estado, lugar e existência: es, está, hay.",
+   "kind": "grammar",
+   "group": "gramatica",
+   "level": "A1",
+   "icon": "swap",
+   "accent": "#F2C230"
+  },
+  {
+   "id": "es-gustar",
+   "name": "Gustar y verbos parecidos",
+   "summary": "Me gusta, me gustan, me encanta, me duele: o verbo concorda com aquilo de que se gosta.",
+   "kind": "grammar",
+   "group": "gramatica",
+   "level": "A2",
+   "icon": "checkCircle",
+   "accent": "#2FB5A3"
+  },
+  {
+   "id": "es-pronombres",
+   "name": "Pronombres de objeto",
+   "summary": "Lo, la, le, se lo: complemento direto, indireto e a posição na frase.",
+   "kind": "grammar",
+   "group": "gramatica",
+   "level": "A2",
+   "icon": "user",
+   "accent": "#9C7BE0"
+  },
+  {
+   "id": "es-por-para",
+   "name": "Por y para",
+   "summary": "Causa, meio e troca com por; objetivo, destino e prazo com para.",
+   "kind": "grammar",
+   "group": "gramatica",
+   "level": "A2",
+   "icon": "link2",
+   "accent": "#E8875A"
+  },
+  {
+   "id": "es-comparativos",
+   "name": "Comparativos y superlativos",
+   "summary": "Más que, menos que, tan como, mejor, peor, el más... de.",
+   "kind": "grammar",
+   "group": "gramatica",
+   "level": "A2",
+   "icon": "scale",
+   "accent": "#3BA3E3"
+  },
+  {
+   "id": "es-preposiciones",
+   "name": "Preposiciones y regencias",
+   "summary": "A de pessoa (veo a María), en, de, con e verbos com preposição diferente do português.",
+   "kind": "grammar",
+   "group": "gramatica",
+   "level": "B1",
+   "icon": "pin",
+   "accent": "#6BBF59"
+  },
+  {
+   "id": "es-conectores",
+   "name": "Conectores",
+   "summary": "Sin embargo, aunque, por lo tanto, además, en cambio: ligar ideias.",
+   "kind": "grammar",
+   "group": "gramatica",
+   "level": "B1",
+   "icon": "chain",
+   "accent": "#EB6A6A"
+  },
+  {
+   "id": "es-falsos-amigos",
+   "name": "Falsos amigos",
+   "summary": "Exquisito, apellido, embarazada, vaso: palavras que parecem português e enganam.",
+   "kind": "grammar",
+   "group": "vocabulario",
+   "level": "A2",
+   "icon": "mask",
+   "accent": "#8DB33A"
+  },
+  {
+   "id": "es-familia-casa",
+   "name": "Familia y casa",
+   "summary": "Parentes, cômodos, móveis e rotina de casa.",
+   "kind": "grammar",
+   "group": "vocabulario",
+   "level": "A1",
+   "icon": "user",
+   "accent": "#B66BD6"
+  },
+  {
+   "id": "es-comida-restaurante",
+   "name": "Comida y restaurante",
+   "summary": "Alimentos, cardápio, pedir a conta e fazer pedidos.",
+   "kind": "grammar",
+   "group": "vocabulario",
+   "level": "A1",
+   "icon": "plus",
+   "accent": "#EFA51F"
+  },
+  {
+   "id": "es-viajes-ciudad",
+   "name": "Viajes y ciudad",
+   "summary": "Transporte, hotel, aeroporto, direções e lugares da cidade.",
+   "kind": "grammar",
+   "group": "vocabulario",
+   "level": "A2",
+   "icon": "pin",
+   "accent": "#F5B731"
+  },
+  {
+   "id": "es-trabajo-estudios",
+   "name": "Trabajo y estudios",
+   "summary": "Profissões, escola, universidade, entrevista e computador.",
+   "kind": "grammar",
+   "group": "vocabulario",
+   "level": "B1",
+   "icon": "pen",
+   "accent": "#2FAE9B"
+  },
+  {
+   "id": "es-expresiones",
+   "name": "Expresiones idiomáticas",
+   "summary": "Tomar el pelo, estar en las nubes, meter la pata: sentido figurado.",
+   "kind": "grammar",
+   "group": "vocabulario",
+   "level": "B2",
+   "icon": "puzzle",
+   "accent": "#E8665B"
+  },
+  {
+   "id": "es-lectura",
+   "name": "Comprensión de lectura",
+   "summary": "Textos curtos no estilo do ENEM e do vestibular: ideia central, inferência e referência.",
+   "kind": "grammar",
+   "group": "leitura",
+   "level": "B1",
+   "icon": "book",
+   "accent": "#F5814A"
+  },
+  {
+   "id": "es-escucha-cotidiana",
+   "name": "Escucha: situaciones cotidianas",
+   "summary": "Ouça diálogos e avisos curtos do dia a dia e responda.",
+   "kind": "audio",
+   "group": "midia",
+   "level": "A2",
+   "icon": "headphones",
+   "accent": "#8E6BD6"
+  },
+  {
+   "id": "es-escucha-avanzada",
+   "name": "Escucha: noticias y opiniones",
+   "summary": "Ouça notícias, opiniões e relatos mais longos.",
+   "kind": "audio",
+   "group": "midia",
+   "level": "B1",
+   "icon": "headphones",
+   "accent": "#D0619F"
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "es-saludos-c1",
+   "themeId": "es-saludos",
+   "front": "Traduza (informal): Como você se chama?",
+   "back": "¿Cómo te llamas? (te + verbo na forma de tú)",
+   "typeAnswer": [
+    "¿Cómo te llamas?",
+    "¿Cuál es tu nombre?"
+   ],
+   "skill": "es-saludos-a"
+  },
+  {
+   "id": "es-saludos-c2",
+   "themeId": "es-saludos",
+   "front": "Traduza (formal): Como o senhor se chama?",
+   "back": "¿Cómo se llama usted? (se + 3ª pessoa)",
+   "typeAnswer": [
+    "¿Cómo se llama usted?",
+    "¿Cómo se llama?",
+    "¿Cuál es su nombre?"
+   ],
+   "skill": "es-saludos-a"
+  },
+  {
+   "id": "es-saludos-c3",
+   "themeId": "es-saludos",
+   "front": "Complete: Hola, Ana, ¿cómo ____?",
+   "back": "estás (amiga: tú)",
+   "typeAnswer": [
+    "estás"
+   ],
+   "skill": "es-saludos-a"
+  },
+  {
+   "id": "es-saludos-c4",
+   "themeId": "es-saludos",
+   "front": "Traduza: Muito prazer.",
+   "back": "Mucho gusto (também: encantado / encantada)",
+   "typeAnswer": [
+    "Mucho gusto",
+    "Encantado",
+    "Encantada",
+    "Un placer"
+   ],
+   "skill": "es-saludos-b"
+  },
+  {
+   "id": "es-saludos-c5",
+   "themeId": "es-saludos",
+   "front": "Complete: Me ____ Lucía.",
+   "back": "llamo (verbo llamarse)",
+   "typeAnswer": [
+    "llamo"
+   ],
+   "skill": "es-saludos-b"
+  },
+  {
+   "id": "es-saludos-c6",
+   "themeId": "es-saludos",
+   "front": "Traduza: Até amanhã!",
+   "back": "Hasta mañana (hasta = até)",
+   "typeAnswer": [
+    "Hasta mañana"
+   ],
+   "skill": "es-saludos-b"
+  },
+  {
+   "id": "es-pronunciacion-c1",
+   "themeId": "es-pronunciacion",
+   "front": "Como se lê o j de \"jamón\"?",
+   "back": "Som raspado na garganta, parecido com o rr de \"carro\" no Rio (nunca como o j do português)",
+   "skill": "es-pronunciacion-a"
+  },
+  {
+   "id": "es-pronunciacion-c2",
+   "themeId": "es-pronunciacion",
+   "front": "Como se lê o ñ de \"niño\"?",
+   "back": "nh, como em \"ninho\" (niño = menino)",
+   "skill": "es-pronunciacion-a"
+  },
+  {
+   "id": "es-pronunciacion-c3",
+   "themeId": "es-pronunciacion",
+   "front": "Como se lê o h de \"hola\"?",
+   "back": "Não se lê: o h é mudo (diz-se \"ola\")",
+   "skill": "es-pronunciacion-a"
+  },
+  {
+   "id": "es-pronunciacion-c4",
+   "themeId": "es-pronunciacion",
+   "front": "Como se lê o z de \"zapato\"?",
+   "back": "Na América Latina, som de s; em boa parte da Espanha, língua entre os dentes (nunca como o z de \"zebra\")",
+   "skill": "es-pronunciacion-a"
+  },
+  {
+   "id": "es-pronunciacion-c5",
+   "themeId": "es-pronunciacion",
+   "front": "Como se lê o ch de \"leche\"?",
+   "back": "tch, como em \"tchau\" (não é o ch de \"chuva\")",
+   "skill": "es-pronunciacion-a"
+  },
+  {
+   "id": "es-pronunciacion-c6",
+   "themeId": "es-pronunciacion",
+   "front": "Onde fica a tônica em \"examen\"?",
+   "back": "Na penúltima: e-XA-men (termina em n, sem acento. No plural: exámenes)",
+   "skill": "es-pronunciacion-b"
+  },
+  {
+   "id": "es-numeros-hora-c1",
+   "themeId": "es-numeros-hora",
+   "front": "Traduza: Que horas são?",
+   "back": "¿Qué hora es? (no singular: hora)",
+   "typeAnswer": [
+    "¿Qué hora es?"
+   ],
+   "skill": "es-numeros-hora-a"
+  },
+  {
+   "id": "es-numeros-hora-c2",
+   "themeId": "es-numeros-hora",
+   "front": "Traduza: É uma hora.",
+   "back": "Es la una (só a uma hora usa es la)",
+   "typeAnswer": [
+    "Es la una"
+   ],
+   "skill": "es-numeros-hora-a"
+  },
+  {
+   "id": "es-numeros-hora-c3",
+   "themeId": "es-numeros-hora",
+   "front": "Traduza: São três e meia.",
+   "back": "Son las tres y media (media no feminino)",
+   "typeAnswer": [
+    "Son las tres y media"
+   ],
+   "skill": "es-numeros-hora-a"
+  },
+  {
+   "id": "es-numeros-hora-c4",
+   "themeId": "es-numeros-hora",
+   "front": "Escreva por extenso: 15",
+   "back": "quince (11 once, 12 doce, 13 trece, 14 catorce, 15 quince)",
+   "typeAnswer": [
+    "quince"
+   ],
+   "skill": "es-numeros-hora-b"
+  },
+  {
+   "id": "es-numeros-hora-c5",
+   "themeId": "es-numeros-hora",
+   "front": "Escreva por extenso: 500",
+   "back": "quinientos (irregular, como 700 setecientos e 900 novecientos)",
+   "typeAnswer": [
+    "quinientos"
+   ],
+   "skill": "es-numeros-hora-b"
+  },
+  {
+   "id": "es-numeros-hora-c6",
+   "themeId": "es-numeros-hora",
+   "front": "Traduza: quarta-feira",
+   "back": "miércoles (lunes, martes, miércoles, jueves, viernes)",
+   "typeAnswer": [
+    "miércoles"
+   ],
+   "skill": "es-numeros-hora-b"
+  },
+  {
+   "id": "es-presente-c1",
+   "themeId": "es-presente",
+   "front": "Conjugue: yo / hablar",
+   "back": "hablo (-ar: -o)",
+   "typeAnswer": [
+    "hablo"
+   ],
+   "skill": "es-presente-a"
+  },
+  {
+   "id": "es-presente-c2",
+   "themeId": "es-presente",
+   "front": "Conjugue: nosotros / vivir",
+   "back": "vivimos (-ir: -imos)",
+   "typeAnswer": [
+    "vivimos"
+   ],
+   "skill": "es-presente-a"
+  },
+  {
+   "id": "es-presente-c3",
+   "themeId": "es-presente",
+   "front": "Conjugue: ellos / comer",
+   "back": "comen (-er: -en)",
+   "typeAnswer": [
+    "comen"
+   ],
+   "skill": "es-presente-a"
+  },
+  {
+   "id": "es-presente-c4",
+   "themeId": "es-presente",
+   "front": "Conjugue: yo / querer",
+   "back": "quiero (e→ie)",
+   "typeAnswer": [
+    "quiero"
+   ],
+   "skill": "es-presente-b"
+  },
+  {
+   "id": "es-presente-c5",
+   "themeId": "es-presente",
+   "front": "Conjugue: tú / poder",
+   "back": "puedes (o→ue)",
+   "typeAnswer": [
+    "puedes"
+   ],
+   "skill": "es-presente-b"
+  },
+  {
+   "id": "es-presente-c6",
+   "themeId": "es-presente",
+   "front": "Conjugue: nosotros / pedir",
+   "back": "pedimos (nosotros mantém a raiz)",
+   "typeAnswer": [
+    "pedimos"
+   ],
+   "skill": "es-presente-b"
+  },
+  {
+   "id": "es-preterito-perfecto-c1",
+   "themeId": "es-preterito-perfecto",
+   "front": "Complete: Yo ____ hablado con ella hoy.",
+   "back": "he (haber, yo)",
+   "typeAnswer": [
+    "he"
+   ],
+   "skill": "es-preterito-perfecto-a"
+  },
+  {
+   "id": "es-preterito-perfecto-c2",
+   "themeId": "es-preterito-perfecto",
+   "front": "Complete: Nosotros ____ comido ya.",
+   "back": "hemos (haber, nosotros)",
+   "typeAnswer": [
+    "hemos"
+   ],
+   "skill": "es-preterito-perfecto-a"
+  },
+  {
+   "id": "es-preterito-perfecto-c3",
+   "themeId": "es-preterito-perfecto",
+   "front": "Particípio de vivir",
+   "back": "vivido (-er / -ir: -ido)",
+   "typeAnswer": [
+    "vivido"
+   ],
+   "skill": "es-preterito-perfecto-a"
+  },
+  {
+   "id": "es-preterito-perfecto-c4",
+   "themeId": "es-preterito-perfecto",
+   "front": "Particípio de hacer",
+   "back": "hecho (irregular)",
+   "typeAnswer": [
+    "hecho"
+   ],
+   "skill": "es-preterito-perfecto-b"
+  },
+  {
+   "id": "es-preterito-perfecto-c5",
+   "themeId": "es-preterito-perfecto",
+   "front": "Particípio de ver",
+   "back": "visto (irregular)",
+   "typeAnswer": [
+    "visto"
+   ],
+   "skill": "es-preterito-perfecto-b"
+  },
+  {
+   "id": "es-preterito-perfecto-c6",
+   "themeId": "es-preterito-perfecto",
+   "front": "Particípio de escribir",
+   "back": "escrito (irregular)",
+   "typeAnswer": [
+    "escrito"
+   ],
+   "skill": "es-preterito-perfecto-b"
+  },
+  {
+   "id": "es-preterito-indefinido-c1",
+   "themeId": "es-preterito-indefinido",
+   "front": "Conjugue: yo / hablar",
+   "back": "hablé (-ar: -é)",
+   "typeAnswer": [
+    "hablé"
+   ],
+   "skill": "es-preterito-indefinido-a"
+  },
+  {
+   "id": "es-preterito-indefinido-c2",
+   "themeId": "es-preterito-indefinido",
+   "front": "Conjugue: ella / comer",
+   "back": "comió (-er: -ió)",
+   "typeAnswer": [
+    "comió"
+   ],
+   "skill": "es-preterito-indefinido-a"
+  },
+  {
+   "id": "es-preterito-indefinido-c3",
+   "themeId": "es-preterito-indefinido",
+   "front": "Conjugue: ellos / trabajar",
+   "back": "trabajaron (-ar: -aron)",
+   "typeAnswer": [
+    "trabajaron"
+   ],
+   "skill": "es-preterito-indefinido-a"
+  },
+  {
+   "id": "es-preterito-indefinido-c4",
+   "themeId": "es-preterito-indefinido",
+   "front": "Conjugue: yo / hacer",
+   "back": "hice (ele: hizo)",
+   "typeAnswer": [
+    "hice"
+   ],
+   "skill": "es-preterito-indefinido-b"
+  },
+  {
+   "id": "es-preterito-indefinido-c5",
+   "themeId": "es-preterito-indefinido",
+   "front": "Conjugue: nosotros / ir",
+   "back": "fuimos (igual ao verbo ser)",
+   "typeAnswer": [
+    "fuimos"
+   ],
+   "skill": "es-preterito-indefinido-b"
+  },
+  {
+   "id": "es-preterito-indefinido-c6",
+   "themeId": "es-preterito-indefinido",
+   "front": "Conjugue: yo / tener",
+   "back": "tuve (raiz tuv-)",
+   "typeAnswer": [
+    "tuve"
+   ],
+   "skill": "es-preterito-indefinido-b"
+  },
+  {
+   "id": "es-preterito-imperfecto-c1",
+   "themeId": "es-preterito-imperfecto",
+   "front": "Conjugue: yo / jugar",
+   "back": "jugaba (-ar: -aba)",
+   "typeAnswer": [
+    "jugaba"
+   ],
+   "skill": "es-preterito-imperfecto-a"
+  },
+  {
+   "id": "es-preterito-imperfecto-c2",
+   "themeId": "es-preterito-imperfecto",
+   "front": "Conjugue: nosotros / comer",
+   "back": "comíamos (-er: -íamos)",
+   "typeAnswer": [
+    "comíamos"
+   ],
+   "skill": "es-preterito-imperfecto-a"
+  },
+  {
+   "id": "es-preterito-imperfecto-c3",
+   "themeId": "es-preterito-imperfecto",
+   "front": "Conjugue: ella / ser",
+   "back": "era (irregular)",
+   "typeAnswer": [
+    "era"
+   ],
+   "skill": "es-preterito-imperfecto-a"
+  },
+  {
+   "id": "es-preterito-imperfecto-c4",
+   "themeId": "es-preterito-imperfecto",
+   "front": "Conjugue: yo / ir",
+   "back": "iba (irregular)",
+   "typeAnswer": [
+    "iba"
+   ],
+   "skill": "es-preterito-imperfecto-a"
+  },
+  {
+   "id": "es-preterito-imperfecto-c5",
+   "themeId": "es-preterito-imperfecto",
+   "front": "Complete: De niño, siempre ____ (yo, leer) antes de dormir.",
+   "back": "leía (hábito no passado)",
+   "typeAnswer": [
+    "leía"
+   ],
+   "skill": "es-preterito-imperfecto-b"
+  },
+  {
+   "id": "es-preterito-imperfecto-c6",
+   "themeId": "es-preterito-imperfecto",
+   "front": "Complete: Dormía cuando ____ (sonar) el teléfono.",
+   "back": "sonó (ação pontual que interrompe)",
+   "typeAnswer": [
+    "sonó"
+   ],
+   "skill": "es-preterito-imperfecto-b"
+  },
+  {
+   "id": "es-futuro-condicional-c1",
+   "themeId": "es-futuro-condicional",
+   "front": "Complete: El próximo año ____ (viajar, yo) a España.",
+   "back": "viajaré (O futuro simples expressa planos ou intenções futuras em relação ao próprio sujeito)",
+   "typeAnswer": [
+    "viajaré"
+   ],
+   "skill": "es-futuro-condicional-a"
+  },
+  {
+   "id": "es-futuro-condicional-c2",
+   "themeId": "es-futuro-condicional",
+   "front": "Traduza: Eu vou comer com meus pais amanhã.",
+   "back": "Voy a comer con mis padres mañana (A estrutura ir a + infinitivo indica uma ação planejada para o futuro próximo)",
+   "typeAnswer": [
+    "Voy a comer con mis padres mañana"
+   ],
+   "skill": "es-futuro-condicional-a"
+  },
+  {
+   "id": "es-futuro-condicional-c3",
+   "themeId": "es-futuro-condicional",
+   "front": "Complete: Mañana ____ (hacer) sol en todo el país.",
+   "back": "hará (O futuro de hacer é irregular e aqui indica uma previsão meteorológica)",
+   "typeAnswer": [
+    "hará"
+   ],
+   "skill": "es-futuro-condicional-a"
+  },
+  {
+   "id": "es-futuro-condicional-c4",
+   "themeId": "es-futuro-condicional",
+   "front": "Complete: ¿____ (poder, usted) ayudarme con las maletas?",
+   "back": "Podría (O condicional simples do verbo poder é usado para pedir algo de forma muito educada)",
+   "typeAnswer": [
+    "Podría"
+   ],
+   "skill": "es-futuro-condicional-b"
+  },
+  {
+   "id": "es-futuro-condicional-c5",
+   "themeId": "es-futuro-condicional",
+   "front": "Traduza: Eu gostaria de um café, por favor.",
+   "back": "Me gustaría un café, por favor (O verbo gustar no condicional suaviza o pedido em estabelecimentos)",
+   "typeAnswer": [
+    "Me gustaría un café, por favor"
+   ],
+   "skill": "es-futuro-condicional-b"
+  },
+  {
+   "id": "es-futuro-condicional-c6",
+   "themeId": "es-futuro-condicional",
+   "front": "Complete: Si tuviera dinero, ____ (comprar) esa casa.",
+   "back": "compraría (O condicional expressa a consequência hipotética de uma condição no passado ou presente)",
+   "typeAnswer": [
+    "compraría"
+   ],
+   "skill": "es-futuro-condicional-b"
+  },
+  {
+   "id": "es-imperativo-c1",
+   "themeId": "es-imperativo",
+   "front": "Complete: Juan, ____ (comer, tú) todas las verduras.",
+   "back": "come (Para a segunda pessoa tú no afirmativo, usa-se a forma da terceira pessoa do presente do indicativo)",
+   "typeAnswer": [
+    "come"
+   ],
+   "skill": "es-imperativo-a"
+  },
+  {
+   "id": "es-imperativo-c2",
+   "themeId": "es-imperativo",
+   "front": "Complete: No ____ (beber, tú) mucha agua fría.",
+   "back": "bebas (O imperativo negativo para tú é idêntico à forma de tú no presente do subjuntivo)",
+   "typeAnswer": [
+    "bebas"
+   ],
+   "skill": "es-imperativo-a"
+  },
+  {
+   "id": "es-imperativo-c3",
+   "themeId": "es-imperativo",
+   "front": "Complete: Por favor, ____ (venir, usted) a mi oficina.",
+   "back": "venga (Para a forma usted, tanto no afirmativo quanto no negativo, usamos o presente do subjuntivo)",
+   "typeAnswer": [
+    "venga"
+   ],
+   "skill": "es-imperativo-a"
+  },
+  {
+   "id": "es-imperativo-c4",
+   "themeId": "es-imperativo",
+   "front": "Complete: ____ (cerrar, tú + la puerta).",
+   "back": "Ciérrala (No imperativo afirmativo, o objeto direto gruda no final do verbo e requer acento)",
+   "typeAnswer": [
+    "Ciérrala"
+   ],
+   "skill": "es-imperativo-b"
+  },
+  {
+   "id": "es-imperativo-c5",
+   "themeId": "es-imperativo",
+   "front": "Complete: No ____ (decir, tú + me) mentiras.",
+   "back": "me digas (No imperativo negativo, o pronome deve vir antes do verbo e separado dele)",
+   "typeAnswer": [
+    "me digas"
+   ],
+   "skill": "es-imperativo-b"
+  },
+  {
+   "id": "es-imperativo-c6",
+   "themeId": "es-imperativo",
+   "front": "Complete: ____ (levantarse, tú) temprano.",
+   "back": "Levántate (Em verbos reflexivos afirmativos, o pronome te se une ao final da forma imperativa)",
+   "typeAnswer": [
+    "Levántate"
+   ],
+   "skill": "es-imperativo-b"
+  },
+  {
+   "id": "es-subjuntivo-presente-c1",
+   "themeId": "es-subjuntivo-presente",
+   "front": "Complete: Espero que tú ____ (tener) mucha suerte.",
+   "back": "tengas (O verbo ter no subjuntivo é irregular e concorda com a segunda pessoa)",
+   "typeAnswer": [
+    "tengas"
+   ],
+   "skill": "es-subjuntivo-presente-a"
+  },
+  {
+   "id": "es-subjuntivo-presente-c2",
+   "themeId": "es-subjuntivo-presente",
+   "front": "Complete: ¡Ojalá ____ (llover) pronto!",
+   "back": "llueva (Ojalá sempre exige o uso do subjuntivo para expressar um forte desejo)",
+   "typeAnswer": [
+    "llueva"
+   ],
+   "skill": "es-subjuntivo-presente-a"
+  },
+  {
+   "id": "es-subjuntivo-presente-c3",
+   "themeId": "es-subjuntivo-presente",
+   "front": "Complete: Es importante que nosotros ____ (estudiar) hoy.",
+   "back": "estudiemos (Expressões impessoais de valorização exigem que o verbo seguinte esteja no subjuntivo)",
+   "typeAnswer": [
+    "estudiemos"
+   ],
+   "skill": "es-subjuntivo-presente-a"
+  },
+  {
+   "id": "es-subjuntivo-presente-c4",
+   "themeId": "es-subjuntivo-presente",
+   "front": "Complete: Te llamaré cuando ____ (llegar, yo) a casa.",
+   "back": "llegue (Quando a conjunção cuando introduz uma ação futura, o verbo deve ir ao subjuntivo)",
+   "typeAnswer": [
+    "llegue"
+   ],
+   "skill": "es-subjuntivo-presente-b"
+  },
+  {
+   "id": "es-subjuntivo-presente-c5",
+   "themeId": "es-subjuntivo-presente",
+   "front": "Complete: Cuando ____ (ser, tú) mayor, lo entenderás.",
+   "back": "seas (Referir-se a um estado futuro de alguém com cuando exige o uso do subjuntivo)",
+   "typeAnswer": [
+    "seas"
+   ],
+   "skill": "es-subjuntivo-presente-b"
+  },
+  {
+   "id": "es-subjuntivo-presente-c6",
+   "themeId": "es-subjuntivo-presente",
+   "front": "Complete: Compraremos el coche cuando ____ (tener, nosotros) el dinero.",
+   "back": "tengamos (O uso do subjuntivo após cuando indica que o fato ainda não ocorreu)",
+   "typeAnswer": [
+    "tengamos"
+   ],
+   "skill": "es-subjuntivo-presente-b"
+  },
+  {
+   "id": "es-subjuntivo-imperfecto-c1",
+   "themeId": "es-subjuntivo-imperfecto",
+   "front": "Complete: Si ____ (tener, yo) tiempo, iría al gimnasio.",
+   "back": "tuviera (A forma tuviera é o imperfeito do subjuntivo de tener, usado em orações condicionais de tipo 2)",
+   "typeAnswer": [
+    "tuviera",
+    "tuviese"
+   ],
+   "skill": "es-subjuntivo-imperfecto-a"
+  },
+  {
+   "id": "es-subjuntivo-imperfecto-c2",
+   "themeId": "es-subjuntivo-imperfecto",
+   "front": "Complete: Si ____ (ser, tú) más alto, jugarías al baloncesto.",
+   "back": "fueras (O verbo ser no subjuntivo imperfeito indica uma situação irreal no presente)",
+   "typeAnswer": [
+    "fueras",
+    "fueses"
+   ],
+   "skill": "es-subjuntivo-imperfecto-a"
+  },
+  {
+   "id": "es-subjuntivo-imperfecto-c3",
+   "themeId": "es-subjuntivo-imperfecto",
+   "front": "Complete: Viajaríamos más si ____ (poder, nosotros).",
+   "back": "pudiéramos (O subjuntivo imperfeito de poder mantém a raiz irregular pud-)",
+   "typeAnswer": [
+    "pudiéramos",
+    "pudiésemos"
+   ],
+   "skill": "es-subjuntivo-imperfecto-a"
+  },
+  {
+   "id": "es-subjuntivo-imperfecto-c4",
+   "themeId": "es-subjuntivo-imperfecto",
+   "front": "Complete: ____ (querer, yo) pedirle un favor, señor.",
+   "back": "Quisiera (Quisiera é uma forma cortês do imperfeito do subjuntivo para fazer solicitações formais)",
+   "typeAnswer": [
+    "Quisiera"
+   ],
+   "skill": "es-subjuntivo-imperfecto-b"
+  },
+  {
+   "id": "es-subjuntivo-imperfecto-c5",
+   "themeId": "es-subjuntivo-imperfecto",
+   "front": "Complete: ____ (deber, tú) comer más sano.",
+   "back": "Debieras (Usar o imperfeito do subjuntivo de deber suaviza o conselho, tornando-o menos autoritário)",
+   "typeAnswer": [
+    "Debieras",
+    "Debieses"
+   ],
+   "skill": "es-subjuntivo-imperfecto-b"
+  },
+  {
+   "id": "es-subjuntivo-imperfecto-c6",
+   "themeId": "es-subjuntivo-imperfecto",
+   "front": "Complete: ¡Ojalá ____ (estar, ellos) aquí ahora!",
+   "back": "estuvieran (Ojalá + imperfecto: desejo improvável no presente)",
+   "typeAnswer": [
+    "estuvieran",
+    "estuviesen"
+   ],
+   "skill": "es-subjuntivo-imperfecto-b"
+  },
+  {
+   "id": "es-articulos-genero-c1",
+   "themeId": "es-articulos-genero",
+   "front": "Complete: ____ viaje fue muy largo.",
+   "back": "El (Palavras terminadas em -aje, como viaje ou paisaje, são sempre masculinas em espanhol)",
+   "typeAnswer": [
+    "El"
+   ],
+   "skill": "es-articulos-genero-a"
+  },
+  {
+   "id": "es-articulos-genero-c2",
+   "themeId": "es-articulos-genero",
+   "front": "Complete: ____ leche está fría.",
+   "back": "La (Diferente do português, a palavra leche é feminina em espanhol)",
+   "typeAnswer": [
+    "La"
+   ],
+   "skill": "es-articulos-genero-a"
+  },
+  {
+   "id": "es-articulos-genero-c3",
+   "themeId": "es-articulos-genero",
+   "front": "Complete: ____ nariz de Pinocho es grande.",
+   "back": "La (A palavra nariz é feminina em espanhol, enquanto em português é masculina)",
+   "typeAnswer": [
+    "La"
+   ],
+   "skill": "es-articulos-genero-a"
+  },
+  {
+   "id": "es-articulos-genero-c4",
+   "themeId": "es-articulos-genero",
+   "front": "Complete: ____ agua de la fuente es potable.",
+   "back": "El (Usa-se o artigo masculino el para evitar a cacofonia com o 'a' tônico inicial de agua, que é feminina)",
+   "typeAnswer": [
+    "El"
+   ],
+   "skill": "es-articulos-genero-b"
+  },
+  {
+   "id": "es-articulos-genero-c5",
+   "themeId": "es-articulos-genero",
+   "front": "Complete: ____ mejor de la película fue el final.",
+   "back": "Lo (O artigo neutro lo é usado antes de adjetivos para transformá-los em conceitos abstratos)",
+   "typeAnswer": [
+    "Lo"
+   ],
+   "skill": "es-articulos-genero-b"
+  },
+  {
+   "id": "es-articulos-genero-c6",
+   "themeId": "es-articulos-genero",
+   "front": "Complete: ____ águila vuela muy alto.",
+   "back": "El (Águila é feminina, mas recebe el no singular pela regra da cacofonia do 'a' tônico)",
+   "typeAnswer": [
+    "El"
+   ],
+   "skill": "es-articulos-genero-b"
+  },
+  {
+   "id": "es-ser-estar-haber-c1",
+   "themeId": "es-ser-estar-haber",
+   "front": "Complete: En mi ciudad ____ muchos parques.",
+   "back": "hay (Haber, na forma impessoal hay, expressa a existência de elementos no espaço)",
+   "typeAnswer": [
+    "hay"
+   ],
+   "skill": "es-ser-estar-haber-a"
+  },
+  {
+   "id": "es-ser-estar-haber-c2",
+   "themeId": "es-ser-estar-haber",
+   "front": "Complete: Mi libro ____ encima de la mesa.",
+   "back": "está (Usa-se estar para localizar um objeto específico e conhecido pelo falante)",
+   "typeAnswer": [
+    "está"
+   ],
+   "skill": "es-ser-estar-haber-a"
+  },
+  {
+   "id": "es-ser-estar-haber-c3",
+   "themeId": "es-ser-estar-haber",
+   "front": "Complete: ¿Dónde ____ los baños en este cine?",
+   "back": "están (Estar no plural localiza elementos determinados, neste caso, os banheiros do local)",
+   "typeAnswer": [
+    "están"
+   ],
+   "skill": "es-ser-estar-haber-a"
+  },
+  {
+   "id": "es-ser-estar-haber-c4",
+   "themeId": "es-ser-estar-haber",
+   "front": "Complete: Yo ____ profesor de español.",
+   "back": "soy (O verbo ser define a profissão, que é parte da identidade ou papel fixo da pessoa)",
+   "typeAnswer": [
+    "soy"
+   ],
+   "skill": "es-ser-estar-haber-b"
+  },
+  {
+   "id": "es-ser-estar-haber-c5",
+   "themeId": "es-ser-estar-haber",
+   "front": "Complete: La sopa ____ muy caliente.",
+   "back": "está (Estar indica o estado térmico atual da comida, algo que pode mudar)",
+   "typeAnswer": [
+    "está"
+   ],
+   "skill": "es-ser-estar-haber-b"
+  },
+  {
+   "id": "es-ser-estar-haber-c6",
+   "themeId": "es-ser-estar-haber",
+   "front": "Complete: Mis padres ____ de Madrid.",
+   "back": "son (O verbo ser é usado para indicar a origem ou nacionalidade de alguém)",
+   "typeAnswer": [
+    "son"
+   ],
+   "skill": "es-ser-estar-haber-b"
+  },
+  {
+   "id": "es-gustar-c1",
+   "themeId": "es-gustar",
+   "front": "Complete: A mí me ____ (gustar) las manzanas.",
+   "back": "gustan (O verbo concorda com o sujeito plural 'las manzanas')",
+   "typeAnswer": [
+    "gustan"
+   ],
+   "skill": "es-gustar-a"
+  },
+  {
+   "id": "es-gustar-c2",
+   "themeId": "es-gustar",
+   "front": "Complete: A Juan le ____ (gustar) viajar por el mundo.",
+   "back": "gusta (Quando o objeto do gosto é um verbo no infinitivo, o verbo gustar fica sempre no singular)",
+   "typeAnswer": [
+    "gusta"
+   ],
+   "skill": "es-gustar-a"
+  },
+  {
+   "id": "es-gustar-c3",
+   "themeId": "es-gustar",
+   "front": "Complete: ¿A vosotros os ____ (gustar) esta canción?",
+   "back": "gusta (O verbo concorda com 'esta canción', que está no singular)",
+   "typeAnswer": [
+    "gusta"
+   ],
+   "skill": "es-gustar-a"
+  },
+  {
+   "id": "es-gustar-c4",
+   "themeId": "es-gustar",
+   "front": "Complete: A María le ____ (encantar) los gatos.",
+   "back": "encantan (Encantar segue a regra de concordância com o objeto plural 'los gatos')",
+   "typeAnswer": [
+    "encantan"
+   ],
+   "skill": "es-gustar-b"
+  },
+  {
+   "id": "es-gustar-c5",
+   "themeId": "es-gustar",
+   "front": "Complete: Me ____ (doler) mucho la cabeza.",
+   "back": "duele (Doler concorda com a parte do corpo que dói; no singular neste caso)",
+   "typeAnswer": [
+    "duele"
+   ],
+   "skill": "es-gustar-b"
+  },
+  {
+   "id": "es-gustar-c6",
+   "themeId": "es-gustar",
+   "front": "Complete: ¿Qué te ____ (parecer) mis zapatos nuevos?",
+   "back": "parecen (Parecer concorda com 'mis zapatos', pedindo a forma plural)",
+   "typeAnswer": [
+    "parecen"
+   ],
+   "skill": "es-gustar-b"
+  },
+  {
+   "id": "es-pronombres-c1",
+   "themeId": "es-pronombres",
+   "front": "Complete: Juan ____ compró un libro a su hermana.",
+   "back": "le (usa-se le como objeto indireto para terceira pessoa do singular)",
+   "typeAnswer": [
+    "le"
+   ],
+   "skill": "es-pronombres-a"
+  },
+  {
+   "id": "es-pronombres-c2",
+   "themeId": "es-pronombres",
+   "front": "Traduza: Eu o vejo todos os dias.",
+   "back": "Lo veo todos los días (o pronome lo substitui um objeto direto masculino)",
+   "typeAnswer": [
+    "Lo veo todos los días"
+   ],
+   "skill": "es-pronombres-a"
+  },
+  {
+   "id": "es-pronombres-c3",
+   "themeId": "es-pronombres",
+   "front": "Complete: ¿Quieres la revista? Estoy leyéndo____.",
+   "back": "la (em gerúndios, o pronome de objeto direto pode ser anexado ao final)",
+   "typeAnswer": [
+    "la"
+   ],
+   "skill": "es-pronombres-a"
+  },
+  {
+   "id": "es-pronombres-c4",
+   "themeId": "es-pronombres",
+   "front": "Complete: ¿Le diste el regalo a María? Sí, ____ ____ di.",
+   "back": "se lo (le torna-se se quando precede o pronome de objeto direto lo)",
+   "typeAnswer": [
+    "se lo"
+   ],
+   "skill": "es-pronombres-b"
+  },
+  {
+   "id": "es-pronombres-c5",
+   "themeId": "es-pronombres",
+   "front": "Complete: El secreto es mío, no quiero contár____.",
+   "back": "telo (combinação do indireto te com o direto lo anexados ao infinitivo)",
+   "typeAnswer": [
+    "telo"
+   ],
+   "skill": "es-pronombres-b"
+  },
+  {
+   "id": "es-pronombres-c6",
+   "themeId": "es-pronombres",
+   "front": "Traduza: Eu te dei as flores.",
+   "back": "Te las di (o pronome indireto te vem antes do direto las)",
+   "typeAnswer": [
+    "Te las di"
+   ],
+   "skill": "es-pronombres-b"
+  },
+  {
+   "id": "es-por-para-c1",
+   "themeId": "es-por-para",
+   "front": "Complete: Camino ____ el parque todas las mañanas.",
+   "back": "por (indica movimento através de um lugar)",
+   "typeAnswer": [
+    "por"
+   ],
+   "skill": "es-por-para-a"
+  },
+  {
+   "id": "es-por-para-c2",
+   "themeId": "es-por-para",
+   "front": "Complete: Te cambio mi lápiz ____ tu goma.",
+   "back": "por (indica troca ou substituição)",
+   "typeAnswer": [
+    "por"
+   ],
+   "skill": "es-por-para-a"
+  },
+  {
+   "id": "es-por-para-c3",
+   "themeId": "es-por-para",
+   "front": "Complete: Hablamos ____ teléfono ayer.",
+   "back": "por (indica o meio de comunicação utilizado)",
+   "typeAnswer": [
+    "por"
+   ],
+   "skill": "es-por-para-a"
+  },
+  {
+   "id": "es-por-para-c4",
+   "themeId": "es-por-para",
+   "front": "Complete: Estudio mucho ____ aprobar el examen.",
+   "back": "para (indica finalidade ou objetivo)",
+   "typeAnswer": [
+    "para"
+   ],
+   "skill": "es-por-para-b"
+  },
+  {
+   "id": "es-por-para-c5",
+   "themeId": "es-por-para",
+   "front": "Complete: Salimos ahora ____ Madrid.",
+   "back": "para (indica destino)",
+   "typeAnswer": [
+    "para"
+   ],
+   "skill": "es-por-para-b"
+  },
+  {
+   "id": "es-por-para-c6",
+   "themeId": "es-por-para",
+   "front": "Complete: Los deberes son ____ mañana.",
+   "back": "para (indica limite de tempo ou prazo)",
+   "typeAnswer": [
+    "para"
+   ],
+   "skill": "es-por-para-b"
+  },
+  {
+   "id": "es-comparativos-c1",
+   "themeId": "es-comparativos",
+   "front": "Complete: Mi hermano es ____ alto que yo.",
+   "back": "más (comparativo de superioridade)",
+   "typeAnswer": [
+    "más"
+   ],
+   "skill": "es-comparativos-a"
+  },
+  {
+   "id": "es-comparativos-c2",
+   "themeId": "es-comparativos",
+   "front": "Complete: Este libro es ____ interesante como el otro.",
+   "back": "tan (tan é usado antes de adjetivos em comparações de igualdade)",
+   "typeAnswer": [
+    "tan"
+   ],
+   "skill": "es-comparativos-a"
+  },
+  {
+   "id": "es-comparativos-c3",
+   "themeId": "es-comparativos",
+   "front": "Traduza: Ela trabalha tanto quanto eu.",
+   "back": "Ella trabaja tanto como yo (tanto como é usado para comparar ações)",
+   "typeAnswer": [
+    "Ella trabaja tanto como yo"
+   ],
+   "skill": "es-comparativos-a"
+  },
+  {
+   "id": "es-comparativos-c4",
+   "themeId": "es-comparativos",
+   "front": "Complete: Esta comida está ____ que la de ayer.",
+   "back": "mejor (comparativo irregular de bueno)",
+   "typeAnswer": [
+    "mejor"
+   ],
+   "skill": "es-comparativos-b"
+  },
+  {
+   "id": "es-comparativos-c5",
+   "themeId": "es-comparativos",
+   "front": "Complete: Juan es el ____ alto de la clase.",
+   "back": "más (formação do superlativo relativo)",
+   "typeAnswer": [
+    "más"
+   ],
+   "skill": "es-comparativos-b"
+  },
+  {
+   "id": "es-comparativos-c6",
+   "themeId": "es-comparativos",
+   "front": "Complete: Mi abuelo es ____ que mi padre.",
+   "back": "mayor (usado para comparar idades de pessoas)",
+   "typeAnswer": [
+    "mayor"
+   ],
+   "skill": "es-comparativos-b"
+  },
+  {
+   "id": "es-preposiciones-c1",
+   "themeId": "es-preposiciones",
+   "front": "Traduza: Eu vejo a Maria.",
+   "back": "Veo a María (usa-se 'a' antes de pessoa que é objeto direto)",
+   "typeAnswer": [
+    "Veo a María"
+   ],
+   "skill": "es-preposiciones-a"
+  },
+  {
+   "id": "es-preposiciones-c2",
+   "themeId": "es-preposiciones",
+   "front": "Complete: Pienso mucho ____ mi futuro.",
+   "back": "en (o verbo pensar rege a preposição en para indicar sobre o que se pensa)",
+   "typeAnswer": [
+    "en"
+   ],
+   "skill": "es-preposiciones-a"
+  },
+  {
+   "id": "es-preposiciones-c3",
+   "themeId": "es-preposiciones",
+   "front": "Complete: Me acuerdo ____ mis vacaciones.",
+   "back": "de (o verbo acordarse sempre exige a preposição de)",
+   "typeAnswer": [
+    "de"
+   ],
+   "skill": "es-preposiciones-a"
+  },
+  {
+   "id": "es-preposiciones-c4",
+   "themeId": "es-preposiciones",
+   "front": "Complete: El gato está ____ la silla. (em cima)",
+   "back": "en (usado para indicar localização dentro ou sobre um espaço)",
+   "typeAnswer": [
+    "en",
+    "sobre"
+   ],
+   "skill": "es-preposiciones-b"
+  },
+  {
+   "id": "es-preposiciones-c5",
+   "themeId": "es-preposiciones",
+   "front": "Complete: Vivo aquí ____ 2010.",
+   "back": "desde (indica o ponto de partida de um período de tempo)",
+   "typeAnswer": [
+    "desde"
+   ],
+   "skill": "es-preposiciones-b"
+  },
+  {
+   "id": "es-preposiciones-c6",
+   "themeId": "es-preposiciones",
+   "front": "Complete: Caminamos ____ el centro de la ciudad. (em direção a)",
+   "back": "hacia (indica direção)",
+   "typeAnswer": [
+    "hacia"
+   ],
+   "skill": "es-preposiciones-b"
+  },
+  {
+   "id": "es-conectores-c1",
+   "themeId": "es-conectores",
+   "front": "Complete: Me gusta el café, ____ prefiero el té.",
+   "back": "pero (conector básico de oposição)",
+   "typeAnswer": [
+    "pero",
+    "aunque"
+   ],
+   "skill": "es-conectores-a"
+  },
+  {
+   "id": "es-conectores-c2",
+   "themeId": "es-conectores",
+   "front": "Complete: No tengo hambre, ____ comeré un poco.",
+   "back": "sin embargo (indica um contraste ou ressalva)",
+   "typeAnswer": [
+    "sin embargo",
+    "pero",
+    "no obstante",
+    "aun así"
+   ],
+   "skill": "es-conectores-a"
+  },
+  {
+   "id": "es-conectores-c3",
+   "themeId": "es-conectores",
+   "front": "Complete: ____ llueva, iré al parque.",
+   "back": "Aunque (conector concessivo que significa embora)",
+   "typeAnswer": [
+    "Aunque"
+   ],
+   "skill": "es-conectores-a"
+  },
+  {
+   "id": "es-conectores-c4",
+   "themeId": "es-conectores",
+   "front": "Complete: No estudió nada, ____ suspendió el examen.",
+   "back": "por lo tanto (indica uma consequência lógica)",
+   "typeAnswer": [
+    "por lo tanto",
+    "así que",
+    "por eso",
+    "por tanto",
+    "por consiguiente"
+   ],
+   "skill": "es-conectores-b"
+  },
+  {
+   "id": "es-conectores-c5",
+   "themeId": "es-conectores",
+   "front": "Complete: Es inteligente, ____ es muy trabajador.",
+   "back": "además (conector de adição de ideias)",
+   "typeAnswer": [
+    "además",
+    "y además"
+   ],
+   "skill": "es-conectores-b"
+  },
+  {
+   "id": "es-conectores-c6",
+   "themeId": "es-conectores",
+   "front": "Complete: Estaba cansado, ____ se fue a dormir temprano.",
+   "back": "así que (conector conclusivo informal)",
+   "typeAnswer": [
+    "así que",
+    "por eso",
+    "por lo tanto"
+   ],
+   "skill": "es-conectores-b"
+  },
+  {
+   "id": "es-falsos-amigos-c1",
+   "themeId": "es-falsos-amigos",
+   "front": "Traduza: Por favor, me dê um copo de água.",
+   "back": "Por favor, dame un vaso de agua (vaso em espanhol significa copo)",
+   "typeAnswer": [
+    "Por favor, dame un vaso de agua"
+   ],
+   "skill": "es-falsos-amigos-a"
+  },
+  {
+   "id": "es-falsos-amigos-c2",
+   "themeId": "es-falsos-amigos",
+   "front": "Traduza: Esta carne está deliciosa.",
+   "back": "Esta carne está exquisita (exquisito significa delicioso, nada de estranho)",
+   "typeAnswer": [
+    "Esta carne está exquisita"
+   ],
+   "skill": "es-falsos-amigos-a"
+  },
+  {
+   "id": "es-falsos-amigos-c3",
+   "themeId": "es-falsos-amigos",
+   "front": "Complete: Tomamos el vino en una ____ de cristal.",
+   "back": "copa (copa em espanhol significa taça)",
+   "typeAnswer": [
+    "copa"
+   ],
+   "skill": "es-falsos-amigos-a"
+  },
+  {
+   "id": "es-falsos-amigos-c4",
+   "themeId": "es-falsos-amigos",
+   "front": "Traduza: Qual é o seu sobrenome?",
+   "back": "¿Cuál es tu apellido? (apellido significa sobrenome, apelido é apodo)",
+   "typeAnswer": [
+    "¿Cuál es tu apellido?"
+   ],
+   "skill": "es-falsos-amigos-b"
+  },
+  {
+   "id": "es-falsos-amigos-c5",
+   "themeId": "es-falsos-amigos",
+   "front": "Complete: Mi tía no puede beber alcohol porque está ____.",
+   "back": "embarazada (embarazada significa grávida em espanhol)",
+   "typeAnswer": [
+    "embarazada"
+   ],
+   "skill": "es-falsos-amigos-b"
+  },
+  {
+   "id": "es-falsos-amigos-c6",
+   "themeId": "es-falsos-amigos",
+   "front": "Traduza: o escritório",
+   "back": "la oficina (escritorio = escrivaninha; oficina mecânica = taller)",
+   "typeAnswer": [
+    "la oficina",
+    "oficina"
+   ],
+   "skill": "es-falsos-amigos-b"
+  },
+  {
+   "id": "es-familia-casa-c1",
+   "themeId": "es-familia-casa",
+   "front": "Traduza: Meus pais são espanhóis.",
+   "back": "Mis padres son españoles (padres significa pai e mãe juntos)",
+   "typeAnswer": [
+    "Mis padres son españoles"
+   ],
+   "skill": "es-familia-casa-a"
+  },
+  {
+   "id": "es-familia-casa-c2",
+   "themeId": "es-familia-casa",
+   "front": "Complete: El hijo de mi hermano es mi ____.",
+   "back": "sobrino (sobrino é o termo para o filho do irmão)",
+   "typeAnswer": [
+    "sobrino"
+   ],
+   "skill": "es-familia-casa-a"
+  },
+  {
+   "id": "es-familia-casa-c3",
+   "themeId": "es-familia-casa",
+   "front": "Complete: La madre de mi esposo es mi ____.",
+   "back": "suegra (suegra é a mãe do cônjuge)",
+   "typeAnswer": [
+    "suegra"
+   ],
+   "skill": "es-familia-casa-a"
+  },
+  {
+   "id": "es-familia-casa-c4",
+   "themeId": "es-familia-casa",
+   "front": "Complete: Preparamos la cena en la ____.",
+   "back": "cocina (cocina é o cômodo onde se prepara a comida)",
+   "typeAnswer": [
+    "cocina"
+   ],
+   "skill": "es-familia-casa-b"
+  },
+  {
+   "id": "es-familia-casa-c5",
+   "themeId": "es-familia-casa",
+   "front": "Complete: Duermo en una ____ muy cómoda.",
+   "back": "cama (cama é o móvel principal do quarto)",
+   "typeAnswer": [
+    "cama"
+   ],
+   "skill": "es-familia-casa-b"
+  },
+  {
+   "id": "es-familia-casa-c6",
+   "themeId": "es-familia-casa",
+   "front": "Complete: Hay un ____ grande en la sala para tres personas.",
+   "back": "sofá (sofá é o móvel de descanso na sala de estar)",
+   "typeAnswer": [
+    "sofá"
+   ],
+   "skill": "es-familia-casa-b"
+  },
+  {
+   "id": "es-comida-restaurante-c1",
+   "themeId": "es-comida-restaurante",
+   "front": "Traduza: o frango",
+   "back": "el pollo (ll)",
+   "typeAnswer": [
+    "el pollo",
+    "pollo"
+   ],
+   "skill": "es-comida-restaurante-a"
+  },
+  {
+   "id": "es-comida-restaurante-c2",
+   "themeId": "es-comida-restaurante",
+   "front": "Traduza: o café da manhã",
+   "back": "el desayuno (desayunar = tomar café da manhã)",
+   "typeAnswer": [
+    "el desayuno",
+    "desayuno"
+   ],
+   "skill": "es-comida-restaurante-a"
+  },
+  {
+   "id": "es-comida-restaurante-c3",
+   "themeId": "es-comida-restaurante",
+   "front": "Traduza: o garfo",
+   "back": "el tenedor (cuchillo = faca; cuchara = colher)",
+   "typeAnswer": [
+    "el tenedor",
+    "tenedor"
+   ],
+   "skill": "es-comida-restaurante-a"
+  },
+  {
+   "id": "es-comida-restaurante-c4",
+   "themeId": "es-comida-restaurante",
+   "front": "Traduza: A conta, por favor.",
+   "back": "La cuenta, por favor (cuenta)",
+   "typeAnswer": [
+    "La cuenta, por favor"
+   ],
+   "skill": "es-comida-restaurante-b"
+  },
+  {
+   "id": "es-comida-restaurante-c5",
+   "themeId": "es-comida-restaurante",
+   "front": "Traduza: a gorjeta",
+   "back": "la propina (falso amigo de \"propina\")",
+   "typeAnswer": [
+    "la propina",
+    "propina"
+   ],
+   "skill": "es-comida-restaurante-b"
+  },
+  {
+   "id": "es-comida-restaurante-c6",
+   "themeId": "es-comida-restaurante",
+   "front": "Complete: ¿Me ____ (trazer, usted) un vaso de agua, por favor?",
+   "back": "trae (verbo traer)",
+   "typeAnswer": [
+    "trae"
+   ],
+   "skill": "es-comida-restaurante-b"
+  },
+  {
+   "id": "es-viajes-ciudad-c1",
+   "themeId": "es-viajes-ciudad",
+   "front": "Traduza: à esquerda",
+   "back": "a la izquierda (derecha = direita)",
+   "typeAnswer": [
+    "a la izquierda"
+   ],
+   "skill": "es-viajes-ciudad-a"
+  },
+  {
+   "id": "es-viajes-ciudad-c2",
+   "themeId": "es-viajes-ciudad",
+   "front": "Complete: Siga todo ____ (em frente).",
+   "back": "recto (derecho é comum na América Latina; derecha = direita)",
+   "typeAnswer": [
+    "recto",
+    "derecho"
+   ],
+   "skill": "es-viajes-ciudad-a"
+  },
+  {
+   "id": "es-viajes-ciudad-c3",
+   "themeId": "es-viajes-ciudad",
+   "front": "Traduza: o ponto de ônibus",
+   "back": "la parada de autobús (parada)",
+   "typeAnswer": [
+    "la parada de autobús",
+    "la parada del autobús",
+    "parada de autobús"
+   ],
+   "skill": "es-viajes-ciudad-a"
+  },
+  {
+   "id": "es-viajes-ciudad-c4",
+   "themeId": "es-viajes-ciudad",
+   "front": "Traduza: a bagagem",
+   "back": "el equipaje (masculino em espanhol)",
+   "typeAnswer": [
+    "el equipaje",
+    "equipaje"
+   ],
+   "skill": "es-viajes-ciudad-b"
+  },
+  {
+   "id": "es-viajes-ciudad-c5",
+   "themeId": "es-viajes-ciudad",
+   "front": "Traduza: o quarto de hotel",
+   "back": "la habitación (habitación)",
+   "typeAnswer": [
+    "la habitación",
+    "habitación"
+   ],
+   "skill": "es-viajes-ciudad-b"
+  },
+  {
+   "id": "es-viajes-ciudad-c6",
+   "themeId": "es-viajes-ciudad",
+   "front": "Traduza: o voo",
+   "back": "el vuelo (volar = voar)",
+   "typeAnswer": [
+    "el vuelo",
+    "vuelo"
+   ],
+   "skill": "es-viajes-ciudad-b"
+  },
+  {
+   "id": "es-trabajo-estudios-c1",
+   "themeId": "es-trabajo-estudios",
+   "front": "Traduza: Sou advogada.",
+   "back": "Soy abogada (sem artigo)",
+   "typeAnswer": [
+    "Soy abogada",
+    "Yo soy abogada"
+   ],
+   "skill": "es-trabajo-estudios-a"
+  },
+  {
+   "id": "es-trabajo-estudios-c2",
+   "themeId": "es-trabajo-estudios",
+   "front": "Traduza: o salário",
+   "back": "el sueldo (sueldo)",
+   "typeAnswer": [
+    "el sueldo",
+    "sueldo",
+    "el salario",
+    "salario"
+   ],
+   "skill": "es-trabajo-estudios-a"
+  },
+  {
+   "id": "es-trabajo-estudios-c3",
+   "themeId": "es-trabajo-estudios",
+   "front": "Traduza: o escritório",
+   "back": "la oficina (falso amigo: escritorio = escrivaninha)",
+   "typeAnswer": [
+    "la oficina",
+    "oficina"
+   ],
+   "skill": "es-trabajo-estudios-a"
+  },
+  {
+   "id": "es-trabajo-estudios-c4",
+   "themeId": "es-trabajo-estudios",
+   "front": "Traduza: a matéria (da escola)",
+   "back": "la asignatura (assinatura = firma)",
+   "typeAnswer": [
+    "la asignatura",
+    "asignatura",
+    "la materia",
+    "materia"
+   ],
+   "skill": "es-trabajo-estudios-b"
+  },
+  {
+   "id": "es-trabajo-estudios-c5",
+   "themeId": "es-trabajo-estudios",
+   "front": "Traduza: a bolsa de estudos",
+   "back": "la beca (beca)",
+   "typeAnswer": [
+    "la beca",
+    "beca"
+   ],
+   "skill": "es-trabajo-estudios-b"
+  },
+  {
+   "id": "es-trabajo-estudios-c6",
+   "themeId": "es-trabajo-estudios",
+   "front": "Complete: Estudié mucho y ____ (passar) el examen.",
+   "back": "aprobé (aprobar = passar na prova)",
+   "typeAnswer": [
+    "aprobé"
+   ],
+   "skill": "es-trabajo-estudios-b"
+  },
+  {
+   "id": "es-expresiones-c1",
+   "themeId": "es-expresiones",
+   "front": "Complete: ¡Me estás tomando el ____! (está brincando comigo)",
+   "back": "pelo (tomar el pelo = zoar, enganar brincando)",
+   "typeAnswer": [
+    "pelo"
+   ],
+   "skill": "es-expresiones-a"
+  },
+  {
+   "id": "es-expresiones-c2",
+   "themeId": "es-expresiones",
+   "front": "Complete: Metí la ____ en la reunión. (cometi uma gafe)",
+   "back": "pata (meter la pata)",
+   "typeAnswer": [
+    "pata"
+   ],
+   "skill": "es-expresiones-a"
+  },
+  {
+   "id": "es-expresiones-c3",
+   "themeId": "es-expresiones",
+   "front": "O que significa \"ser pan comido\"?",
+   "back": "Ser muito fácil (como \"ser moleza\")",
+   "skill": "es-expresiones-a"
+  },
+  {
+   "id": "es-expresiones-c4",
+   "themeId": "es-expresiones",
+   "front": "Complete: Te echo de ____. (sinto sua falta)",
+   "back": "menos (echar de menos)",
+   "typeAnswer": [
+    "menos"
+   ],
+   "skill": "es-expresiones-b"
+  },
+  {
+   "id": "es-expresiones-c5",
+   "themeId": "es-expresiones",
+   "front": "Complete: Me ____ igual. (tanto faz)",
+   "back": "da (dar igual)",
+   "typeAnswer": [
+    "da"
+   ],
+   "skill": "es-expresiones-b"
+  },
+  {
+   "id": "es-expresiones-c6",
+   "themeId": "es-expresiones",
+   "front": "O que significa \"ponerse las pilas\"?",
+   "back": "Se animar, começar a se esforçar (pilas = pilhas)",
+   "skill": "es-expresiones-b"
+  },
+  {
+   "id": "es-lectura-c1",
+   "themeId": "es-lectura",
+   "front": "O que significa \"sin embargo\" num texto?",
+   "back": "no entanto (anuncia contraste)",
+   "typeAnswer": [
+    "no entanto",
+    "porém",
+    "contudo",
+    "entretanto"
+   ],
+   "skill": "es-lectura-b"
+  },
+  {
+   "id": "es-lectura-c2",
+   "themeId": "es-lectura",
+   "front": "O que significa \"aun así\"?",
+   "back": "mesmo assim (concessão)",
+   "typeAnswer": [
+    "mesmo assim",
+    "ainda assim"
+   ],
+   "skill": "es-lectura-b"
+  },
+  {
+   "id": "es-lectura-c3",
+   "themeId": "es-lectura",
+   "front": "O que significa \"desarrollo\"?",
+   "back": "desenvolvimento (desarrollar = desenvolver)",
+   "typeAnswer": [
+    "desenvolvimento"
+   ],
+   "skill": "es-lectura-b"
+  },
+  {
+   "id": "es-lectura-c4",
+   "themeId": "es-lectura",
+   "front": "O que significa \"ocio\"?",
+   "back": "lazer (não é \"ócio\" negativo)",
+   "typeAnswer": [
+    "lazer",
+    "tempo livre"
+   ],
+   "skill": "es-lectura-b"
+  },
+  {
+   "id": "es-lectura-c5",
+   "themeId": "es-lectura",
+   "front": "Onde procurar a ideia central de um texto curto?",
+   "back": "Na primeira e na última frase, e no que se repete (detalhe não é ideia central)",
+   "skill": "es-lectura-a"
+  },
+  {
+   "id": "es-lectura-c6",
+   "themeId": "es-lectura",
+   "front": "\"Según el autor...\" pede a sua opinião?",
+   "back": "Não: pede o que está no texto (cuidado com alternativas verdadeiras que o texto não diz)",
+   "skill": "es-lectura-a"
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "es-saludos-q1",
+   "type": "text",
+   "themeId": "es-saludos",
+   "skill": "es-saludos-a",
+   "prompt": "Você fala com um médico que acabou de conhecer. O que diz?",
+   "options": {
+    "A": "Hola, ¿cómo estás?",
+    "B": "¿Y tú, qué tal?",
+    "C": "Buenos días, doctor. ¿Cómo está usted?",
+    "D": "¿Qué pasa, tío?"
+   },
+   "answer": "C",
+   "explanation": "Situação formal pede usted e verbo na 3ª pessoa."
+  },
+  {
+   "id": "es-saludos-q2",
+   "type": "text",
+   "themeId": "es-saludos",
+   "skill": "es-saludos-a",
+   "prompt": "Qual pergunta é informal?",
+   "options": {
+    "A": "¿De dónde es usted?",
+    "B": "¿De dónde eres?",
+    "C": "¿Cómo se llama la señora?",
+    "D": "¿Cómo está usted?"
+   },
+   "answer": "B",
+   "explanation": "Eres é a forma de tú."
+  },
+  {
+   "id": "es-saludos-q3",
+   "type": "text",
+   "themeId": "es-saludos",
+   "skill": "es-saludos-a",
+   "prompt": "Complete: ¿Cómo se ____ usted?",
+   "options": {
+    "A": "llamas",
+    "B": "llamáis",
+    "C": "llamo",
+    "D": "llama"
+   },
+   "answer": "D",
+   "explanation": "Usted leva o verbo na 3ª pessoa do singular."
+  },
+  {
+   "id": "es-saludos-q4",
+   "type": "text",
+   "themeId": "es-saludos",
+   "skill": "es-saludos-a",
+   "prompt": "Na Espanha, como se fala com um grupo de amigos?",
+   "options": {
+    "A": "¿Cómo estáis?",
+    "B": "¿Cómo estás?",
+    "C": "¿Cómo estoy?",
+    "D": "¿Cómo está?"
+   },
+   "answer": "A",
+   "explanation": "Vosotros é o plural informal na Espanha. Na América Latina se usa ustedes: ¿cómo están?"
+  },
+  {
+   "id": "es-saludos-q5",
+   "type": "text",
+   "themeId": "es-saludos",
+   "skill": "es-saludos-b",
+   "prompt": "Alguém diz \"Mucho gusto\". Qual é uma boa resposta?",
+   "options": {
+    "A": "Igualmente.",
+    "B": "Hasta luego.",
+    "C": "De nada.",
+    "D": "Lo siento."
+   },
+   "answer": "A",
+   "explanation": "Igualmente significa \"igualmente, o prazer é meu\"."
+  },
+  {
+   "id": "es-saludos-q6",
+   "type": "text",
+   "themeId": "es-saludos",
+   "skill": "es-saludos-b",
+   "prompt": "Complete: Soy ____ Brasil.",
+   "options": {
+    "A": "en",
+    "B": "de",
+    "C": "a",
+    "D": "por"
+   },
+   "answer": "B",
+   "explanation": "Origem: ser de + lugar."
+  },
+  {
+   "id": "es-saludos-q7",
+   "type": "text",
+   "themeId": "es-saludos",
+   "skill": "es-saludos-b",
+   "prompt": "Qual frase serve para se despedir?",
+   "options": {
+    "A": "Buenos días a todos.",
+    "B": "Encantado de conocerte.",
+    "C": "Nos vemos luego.",
+    "D": "¿Qué tal?"
+   },
+   "answer": "C",
+   "explanation": "Nos vemos luego = até logo."
+  },
+  {
+   "id": "es-saludos-q8",
+   "type": "text",
+   "themeId": "es-saludos",
+   "skill": "es-saludos-b",
+   "prompt": "Como dizer \"Tenho vinte anos\"?",
+   "options": {
+    "A": "Tengo veinte años.",
+    "B": "Soy veinte años.",
+    "C": "Hago veinte años viejo.",
+    "D": "Estoy veinte años."
+   },
+   "answer": "A",
+   "explanation": "Idade se diz com tener."
+  },
+  {
+   "id": "es-pronunciacion-q1",
+   "type": "text",
+   "themeId": "es-pronunciacion",
+   "skill": "es-pronunciacion-a",
+   "prompt": "Qual palavra tem o mesmo som inicial de \"gente\" em espanhol?",
+   "options": {
+    "A": "yo",
+    "B": "guerra",
+    "C": "gato",
+    "D": "jirafa"
+   },
+   "answer": "D",
+   "explanation": "G antes de e, i tem o som do j espanhol."
+  },
+  {
+   "id": "es-pronunciacion-q2",
+   "type": "text",
+   "themeId": "es-pronunciacion",
+   "skill": "es-pronunciacion-a",
+   "prompt": "Em qual palavra o h é pronunciado em espanhol?",
+   "options": {
+    "A": "hotel",
+    "B": "Em nenhuma: hola, hotel e huevo têm h mudo",
+    "C": "huevo",
+    "D": "hola"
+   },
+   "answer": "B",
+   "explanation": "O h é sempre mudo (menos no dígrafo ch)."
+  },
+  {
+   "id": "es-pronunciacion-q3",
+   "type": "text",
+   "themeId": "es-pronunciacion",
+   "skill": "es-pronunciacion-a",
+   "prompt": "As palavras \"vaca\" e \"baca\" em espanhol...",
+   "options": {
+    "A": "têm a tônica em lugares diferentes",
+    "B": "diferem no som do a",
+    "C": "têm v como em português",
+    "D": "são pronunciadas do mesmo jeito"
+   },
+   "answer": "D",
+   "explanation": "B e v têm o mesmo som em espanhol."
+  },
+  {
+   "id": "es-pronunciacion-q4",
+   "type": "text",
+   "themeId": "es-pronunciacion",
+   "skill": "es-pronunciacion-a",
+   "prompt": "Como soa o ch de \"noche\"?",
+   "options": {
+    "A": "como em \"carro\"",
+    "B": "como em \"tchau\"",
+    "C": "como em \"sapo\"",
+    "D": "como em \"chuva\""
+   },
+   "answer": "B",
+   "explanation": "Ch = tch."
+  },
+  {
+   "id": "es-pronunciacion-q5",
+   "type": "text",
+   "themeId": "es-pronunciacion",
+   "skill": "es-pronunciacion-a",
+   "prompt": "Qual par muda de sentido só pelo r fraco ou forte?",
+   "options": {
+    "A": "pero e perro",
+    "B": "casa e caza",
+    "C": "mesa e misa",
+    "D": "sol e sal"
+   },
+   "answer": "A",
+   "explanation": "Pero = mas; perro = cachorro."
+  },
+  {
+   "id": "es-pronunciacion-q6",
+   "type": "text",
+   "themeId": "es-pronunciacion",
+   "skill": "es-pronunciacion-b",
+   "prompt": "Por que \"canción\" leva acento?",
+   "options": {
+    "A": "A tônica está na penúltima sílaba",
+    "B": "Termina em n e a tônica está na última sílaba",
+    "C": "É uma palavra feminina",
+    "D": "Toda palavra com c leva acento"
+   },
+   "answer": "B",
+   "explanation": "Terminadas em n teriam a tônica na penúltima; o acento marca a exceção."
+  },
+  {
+   "id": "es-pronunciacion-q7",
+   "type": "text",
+   "themeId": "es-pronunciacion",
+   "skill": "es-pronunciacion-b",
+   "prompt": "Qual palavra está escrita corretamente?",
+   "options": {
+    "A": "teléfono",
+    "B": "telefono",
+    "C": "telefóno",
+    "D": "telefonó"
+   },
+   "answer": "A",
+   "explanation": "Esdrúxulas sempre levam acento."
+  },
+  {
+   "id": "es-pronunciacion-q8",
+   "type": "text",
+   "themeId": "es-pronunciacion",
+   "skill": "es-pronunciacion-b",
+   "prompt": "Qual a diferença entre \"tú\" e \"tu\"?",
+   "options": {
+    "A": "tú = teu; tu = você",
+    "B": "Nenhuma, é opcional",
+    "C": "tú = você; tu = teu",
+    "D": "tú é formal; tu é informal"
+   },
+   "answer": "C",
+   "explanation": "O acento diferencia o pronome do possessivo."
+  },
+  {
+   "id": "es-numeros-hora-q1",
+   "type": "text",
+   "themeId": "es-numeros-hora",
+   "skill": "es-numeros-hora-a",
+   "prompt": "Como dizer 2h15?",
+   "options": {
+    "A": "Son las dos y cuatro.",
+    "B": "Son los dos y cuarto.",
+    "C": "Es la dos y cuarto.",
+    "D": "Son las dos y cuarto."
+   },
+   "answer": "D",
+   "explanation": "Cuarto = quinze minutos; cuatro = quatro."
+  },
+  {
+   "id": "es-numeros-hora-q2",
+   "type": "text",
+   "themeId": "es-numeros-hora",
+   "skill": "es-numeros-hora-a",
+   "prompt": "Como dizer 7h45?",
+   "options": {
+    "A": "Son las siete menos cuarto.",
+    "B": "Son las ocho menos cuarto.",
+    "C": "Son las ocho y cuarto.",
+    "D": "Es las ocho menos cuarto."
+   },
+   "answer": "B",
+   "explanation": "Faltam quinze para as oito."
+  },
+  {
+   "id": "es-numeros-hora-q3",
+   "type": "text",
+   "themeId": "es-numeros-hora",
+   "skill": "es-numeros-hora-a",
+   "prompt": "Complete: La clase empieza ____ nueve.",
+   "options": {
+    "A": "a los",
+    "B": "en las",
+    "C": "son las",
+    "D": "a las"
+   },
+   "answer": "D",
+   "explanation": "Horário de um evento: a las."
+  },
+  {
+   "id": "es-numeros-hora-q4",
+   "type": "text",
+   "themeId": "es-numeros-hora",
+   "skill": "es-numeros-hora-a",
+   "prompt": "\"Son las once de la noche\" equivale a:",
+   "options": {
+    "A": "23h",
+    "B": "21h",
+    "C": "11h da manhã",
+    "D": "12h"
+   },
+   "answer": "A",
+   "explanation": "De la noche indica o período."
+  },
+  {
+   "id": "es-numeros-hora-q5",
+   "type": "text",
+   "themeId": "es-numeros-hora",
+   "skill": "es-numeros-hora-b",
+   "prompt": "Como se diz 21 antes de um substantivo masculino?",
+   "options": {
+    "A": "veinte y uno libros",
+    "B": "veintiuno libros",
+    "C": "veintiún libros",
+    "D": "veintiuna libros"
+   },
+   "answer": "C",
+   "explanation": "Uno perde o o antes de masculino."
+  },
+  {
+   "id": "es-numeros-hora-q6",
+   "type": "text",
+   "themeId": "es-numeros-hora",
+   "skill": "es-numeros-hora-b",
+   "prompt": "Como dizer \"Na segunda tenho aula\"?",
+   "options": {
+    "A": "La lunes tengo clase.",
+    "B": "El lunes tengo clase.",
+    "C": "En el lunes tengo clase.",
+    "D": "En lunes tengo clase."
+   },
+   "answer": "B",
+   "explanation": "Dias da semana usam el, sem en."
+  },
+  {
+   "id": "es-numeros-hora-q7",
+   "type": "text",
+   "themeId": "es-numeros-hora",
+   "skill": "es-numeros-hora-b",
+   "prompt": "Qual frase está escrita corretamente?",
+   "options": {
+    "A": "Mi cumpleaños es en octubre.",
+    "B": "Mi cumpleaños está en octubre.",
+    "C": "Mi cumpleaños es el octubre.",
+    "D": "Mi cumpleaños es en Octubre."
+   },
+   "answer": "A",
+   "explanation": "Meses com minúscula; ser para datas."
+  },
+  {
+   "id": "es-numeros-hora-q8",
+   "type": "text",
+   "themeId": "es-numeros-hora",
+   "skill": "es-numeros-hora-b",
+   "prompt": "Como se escreve 67?",
+   "options": {
+    "A": "setenta y siete",
+    "B": "sesenta y siete",
+    "C": "seisenta y siete",
+    "D": "sesenta siete"
+   },
+   "answer": "B",
+   "explanation": "Sesenta = 60; setenta = 70."
+  },
+  {
+   "id": "es-presente-q1",
+   "type": "text",
+   "themeId": "es-presente",
+   "skill": "es-presente-a",
+   "prompt": "Complete: Mis padres ____ en una oficina.",
+   "options": {
+    "A": "trabaja",
+    "B": "trabajamos",
+    "C": "trabajan",
+    "D": "trabajas"
+   },
+   "answer": "C",
+   "explanation": "Ellos: -an."
+  },
+  {
+   "id": "es-presente-q2",
+   "type": "text",
+   "themeId": "es-presente",
+   "skill": "es-presente-a",
+   "prompt": "Complete: ¿Tú ____ español en casa?",
+   "options": {
+    "A": "hablan",
+    "B": "habla",
+    "C": "hablas",
+    "D": "hablo"
+   },
+   "answer": "C",
+   "explanation": "Tú: -as."
+  },
+  {
+   "id": "es-presente-q3",
+   "type": "text",
+   "themeId": "es-presente",
+   "skill": "es-presente-a",
+   "prompt": "Complete: Nosotros ____ mucho en la clase.",
+   "options": {
+    "A": "leemos",
+    "B": "leéis",
+    "C": "leen",
+    "D": "leamos"
+   },
+   "answer": "A",
+   "explanation": "Presente de nosotros em -er: -emos."
+  },
+  {
+   "id": "es-presente-q4",
+   "type": "text",
+   "themeId": "es-presente",
+   "skill": "es-presente-a",
+   "prompt": "Complete: Vosotros ____ en Madrid.",
+   "options": {
+    "A": "vivís",
+    "B": "vivimos",
+    "C": "viven",
+    "D": "vivéis"
+   },
+   "answer": "A",
+   "explanation": "Vosotros em -ir: -ís."
+  },
+  {
+   "id": "es-presente-q5",
+   "type": "text",
+   "themeId": "es-presente",
+   "skill": "es-presente-b",
+   "prompt": "Complete: Yo ____ la tarea por la noche.",
+   "options": {
+    "A": "haco",
+    "B": "hace",
+    "C": "hazo",
+    "D": "hago"
+   },
+   "answer": "D",
+   "explanation": "Hacer: yo hago."
+  },
+  {
+   "id": "es-presente-q6",
+   "type": "text",
+   "themeId": "es-presente",
+   "skill": "es-presente-b",
+   "prompt": "Complete: La película ____ a las ocho.",
+   "options": {
+    "A": "empiezan",
+    "B": "empieza",
+    "C": "empiezo",
+    "D": "empeza"
+   },
+   "answer": "B",
+   "explanation": "Empezar: e→ie."
+  },
+  {
+   "id": "es-presente-q7",
+   "type": "text",
+   "themeId": "es-presente",
+   "skill": "es-presente-b",
+   "prompt": "Complete: Nosotros no ____ salir hoy.",
+   "options": {
+    "A": "pueden",
+    "B": "podimos",
+    "C": "podemos",
+    "D": "puedemos"
+   },
+   "answer": "C",
+   "explanation": "Nosotros não muda a raiz."
+  },
+  {
+   "id": "es-presente-q8",
+   "type": "text",
+   "themeId": "es-presente",
+   "skill": "es-presente-b",
+   "prompt": "Complete: Ella siempre ____ lo mismo en el restaurante.",
+   "options": {
+    "A": "pido",
+    "B": "piede",
+    "C": "pide",
+    "D": "pede"
+   },
+   "answer": "C",
+   "explanation": "Pedir: e→i."
+  },
+  {
+   "id": "es-preterito-perfecto-q1",
+   "type": "text",
+   "themeId": "es-preterito-perfecto",
+   "skill": "es-preterito-perfecto-a",
+   "prompt": "Complete: Mis amigos ____ llegado esta mañana.",
+   "options": {
+    "A": "han",
+    "B": "hemos",
+    "C": "ha",
+    "D": "tienen"
+   },
+   "answer": "A",
+   "explanation": "O auxiliar é haber, nunca tener."
+  },
+  {
+   "id": "es-preterito-perfecto-q2",
+   "type": "text",
+   "themeId": "es-preterito-perfecto",
+   "skill": "es-preterito-perfecto-a",
+   "prompt": "Qual frase está correta?",
+   "options": {
+    "A": "He el libro ya terminado.",
+    "B": "He terminando el libro.",
+    "C": "Ya he terminado el libro.",
+    "D": "He ya terminado el libro."
+   },
+   "answer": "C",
+   "explanation": "Nada separa haber do particípio."
+  },
+  {
+   "id": "es-preterito-perfecto-q3",
+   "type": "text",
+   "themeId": "es-preterito-perfecto",
+   "skill": "es-preterito-perfecto-a",
+   "prompt": "Complete: ¿____ estado alguna vez en México?",
+   "options": {
+    "A": "Eres",
+    "B": "Has",
+    "C": "Estás",
+    "D": "Tienes"
+   },
+   "answer": "B",
+   "explanation": "Tú: has."
+  },
+  {
+   "id": "es-preterito-perfecto-q4",
+   "type": "text",
+   "themeId": "es-preterito-perfecto",
+   "skill": "es-preterito-perfecto-a",
+   "prompt": "Como fica no feminino? \"Ella ha ____ temprano.\"",
+   "options": {
+    "A": "llegada",
+    "B": "llegadas",
+    "C": "llegado",
+    "D": "llegando"
+   },
+   "answer": "C",
+   "explanation": "Com haber, o particípio não varia."
+  },
+  {
+   "id": "es-preterito-perfecto-q5",
+   "type": "text",
+   "themeId": "es-preterito-perfecto",
+   "skill": "es-preterito-perfecto-b",
+   "prompt": "Complete: Todavía no he ____ la carta.",
+   "options": {
+    "A": "aberto",
+    "B": "abrido",
+    "C": "abriendo",
+    "D": "abierto"
+   },
+   "answer": "D",
+   "explanation": "Abrir: abierto."
+  },
+  {
+   "id": "es-preterito-perfecto-q6",
+   "type": "text",
+   "themeId": "es-preterito-perfecto",
+   "skill": "es-preterito-perfecto-b",
+   "prompt": "Complete: ¿Quién ha ____ eso?",
+   "options": {
+    "A": "dicho",
+    "B": "dito",
+    "C": "decido",
+    "D": "dijo"
+   },
+   "answer": "A",
+   "explanation": "Decir: dicho."
+  },
+  {
+   "id": "es-preterito-perfecto-q7",
+   "type": "text",
+   "themeId": "es-preterito-perfecto",
+   "skill": "es-preterito-perfecto-b",
+   "prompt": "Complete: Se me ha ____ el móvil.",
+   "options": {
+    "A": "roto",
+    "B": "rompito",
+    "C": "rompido",
+    "D": "rota"
+   },
+   "answer": "A",
+   "explanation": "Romper: roto."
+  },
+  {
+   "id": "es-preterito-perfecto-q8",
+   "type": "text",
+   "themeId": "es-preterito-perfecto",
+   "skill": "es-preterito-perfecto-b",
+   "prompt": "Qual expressão combina melhor com o pretérito perfecto (uso da Espanha)?",
+   "options": {
+    "A": "esta semana",
+    "B": "en 2010",
+    "C": "ayer",
+    "D": "el año pasado"
+   },
+   "answer": "A",
+   "explanation": "Esta semana ainda não terminou; as outras pedem indefinido."
+  },
+  {
+   "id": "es-preterito-indefinido-q1",
+   "type": "text",
+   "themeId": "es-preterito-indefinido",
+   "skill": "es-preterito-indefinido-a",
+   "prompt": "Complete: Ayer ____ (yo, comprar) un libro.",
+   "options": {
+    "A": "compré",
+    "B": "compraba",
+    "C": "compro",
+    "D": "compró"
+   },
+   "answer": "A",
+   "explanation": "Yo em -ar: -é."
+  },
+  {
+   "id": "es-preterito-indefinido-q2",
+   "type": "text",
+   "themeId": "es-preterito-indefinido",
+   "skill": "es-preterito-indefinido-a",
+   "prompt": "Complete: Anoche ellos ____ hasta tarde.",
+   "options": {
+    "A": "trabajaban",
+    "B": "trabajaron",
+    "C": "trabajarán",
+    "D": "trabajan"
+   },
+   "answer": "B",
+   "explanation": "Ação terminada com anoche."
+  },
+  {
+   "id": "es-preterito-indefinido-q3",
+   "type": "text",
+   "themeId": "es-preterito-indefinido",
+   "skill": "es-preterito-indefinido-a",
+   "prompt": "Complete: ¿A qué hora ____ (tú, salir) ayer?",
+   "options": {
+    "A": "salías",
+    "B": "saliste",
+    "C": "salió",
+    "D": "sales"
+   },
+   "answer": "B",
+   "explanation": "Tú em -ir: -iste."
+  },
+  {
+   "id": "es-preterito-indefinido-q4",
+   "type": "text",
+   "themeId": "es-preterito-indefinido",
+   "skill": "es-preterito-indefinido-a",
+   "prompt": "Qual é a diferença entre \"hablo\" e \"habló\"?",
+   "options": {
+    "A": "hablo = eu falei; habló = eu falo",
+    "B": "hablo = ele fala; habló = eu falei",
+    "C": "hablo = eu falo; habló = ele falou",
+    "D": "Nenhuma"
+   },
+   "answer": "C",
+   "explanation": "O acento muda o tempo e a pessoa."
+  },
+  {
+   "id": "es-preterito-indefinido-q5",
+   "type": "text",
+   "themeId": "es-preterito-indefinido",
+   "skill": "es-preterito-indefinido-b",
+   "prompt": "Complete: El año pasado ____ (nosotros, ir) a Perú.",
+   "options": {
+    "A": "vamos",
+    "B": "fuimos",
+    "C": "fueron",
+    "D": "íbamos"
+   },
+   "answer": "B",
+   "explanation": "Ir no indefinido: fuimos."
+  },
+  {
+   "id": "es-preterito-indefinido-q6",
+   "type": "text",
+   "themeId": "es-preterito-indefinido",
+   "skill": "es-preterito-indefinido-b",
+   "prompt": "Complete: Ella me lo ____ (decir) el lunes.",
+   "options": {
+    "A": "dijo",
+    "B": "deció",
+    "C": "dice",
+    "D": "dije"
+   },
+   "answer": "A",
+   "explanation": "Decir: dijo."
+  },
+  {
+   "id": "es-preterito-indefinido-q7",
+   "type": "text",
+   "themeId": "es-preterito-indefinido",
+   "skill": "es-preterito-indefinido-b",
+   "prompt": "Complete: ¿Qué ____ (tú, hacer) el sábado?",
+   "options": {
+    "A": "hiciste",
+    "B": "haciste",
+    "C": "hacistes",
+    "D": "hizo"
+   },
+   "answer": "A",
+   "explanation": "Hacer: hiciste."
+  },
+  {
+   "id": "es-preterito-indefinido-q8",
+   "type": "text",
+   "themeId": "es-preterito-indefinido",
+   "skill": "es-preterito-indefinido-b",
+   "prompt": "Complete: Ayer no ____ (yo, poder) ir.",
+   "options": {
+    "A": "podí",
+    "B": "puedo",
+    "C": "pude",
+    "D": "pudo"
+   },
+   "answer": "C",
+   "explanation": "Poder: pude."
+  },
+  {
+   "id": "es-preterito-imperfecto-q1",
+   "type": "text",
+   "themeId": "es-preterito-imperfecto",
+   "skill": "es-preterito-imperfecto-a",
+   "prompt": "Complete: Antes nosotros ____ en el campo.",
+   "options": {
+    "A": "vivíamos",
+    "B": "vivíais",
+    "C": "vivían",
+    "D": "viviremos"
+   },
+   "answer": "A",
+   "explanation": "Nosotros: -íamos."
+  },
+  {
+   "id": "es-preterito-imperfecto-q2",
+   "type": "text",
+   "themeId": "es-preterito-imperfecto",
+   "skill": "es-preterito-imperfecto-a",
+   "prompt": "Qual é o imperfecto de ver (yo)?",
+   "options": {
+    "A": "veía",
+    "B": "vía",
+    "C": "vi",
+    "D": "veré"
+   },
+   "answer": "A",
+   "explanation": "Ver mantém o e: veía."
+  },
+  {
+   "id": "es-preterito-imperfecto-q3",
+   "type": "text",
+   "themeId": "es-preterito-imperfecto",
+   "skill": "es-preterito-imperfecto-a",
+   "prompt": "Complete: Mis abuelos ____ una casa grande.",
+   "options": {
+    "A": "tuvieran",
+    "B": "tenían",
+    "C": "tienen que",
+    "D": "teníamos"
+   },
+   "answer": "B",
+   "explanation": "Descrição no passado."
+  },
+  {
+   "id": "es-preterito-imperfecto-q4",
+   "type": "text",
+   "themeId": "es-preterito-imperfecto",
+   "skill": "es-preterito-imperfecto-a",
+   "prompt": "Quais são os três únicos verbos irregulares no imperfecto?",
+   "options": {
+    "A": "poder, querer e ver",
+    "B": "tener, hacer e ir",
+    "C": "ser, estar e haber",
+    "D": "ser, ir e ver"
+   },
+   "answer": "D",
+   "explanation": "Era, iba, veía."
+  },
+  {
+   "id": "es-preterito-imperfecto-q5",
+   "type": "text",
+   "themeId": "es-preterito-imperfecto",
+   "skill": "es-preterito-imperfecto-b",
+   "prompt": "Complete: Mientras yo ____, llegó mi hermano.",
+   "options": {
+    "A": "cociné",
+    "B": "cocinaba",
+    "C": "cocinaré",
+    "D": "cocino"
+   },
+   "answer": "B",
+   "explanation": "Ação em andamento: imperfecto."
+  },
+  {
+   "id": "es-preterito-imperfecto-q6",
+   "type": "text",
+   "themeId": "es-preterito-imperfecto",
+   "skill": "es-preterito-imperfecto-b",
+   "prompt": "Complete: Cuando era pequeño, ____ al parque todos los domingos.",
+   "options": {
+    "A": "voy",
+    "B": "fue",
+    "C": "iba",
+    "D": "fui"
+   },
+   "answer": "C",
+   "explanation": "Hábito: imperfecto."
+  },
+  {
+   "id": "es-preterito-imperfecto-q7",
+   "type": "text",
+   "themeId": "es-preterito-imperfecto",
+   "skill": "es-preterito-imperfecto-b",
+   "prompt": "Complete: Ayer ____ un accidente en la esquina.",
+   "options": {
+    "A": "hubo",
+    "B": "había",
+    "C": "habrá",
+    "D": "hay"
+   },
+   "answer": "A",
+   "explanation": "Fato pontual: hubo."
+  },
+  {
+   "id": "es-preterito-imperfecto-q8",
+   "type": "text",
+   "themeId": "es-preterito-imperfecto",
+   "skill": "es-preterito-imperfecto-b",
+   "prompt": "\"Hacía sol y la gente paseaba.\" O que o tempo verbal faz aqui?",
+   "options": {
+    "A": "Dá uma ordem",
+    "B": "Descreve o cenário",
+    "C": "Conta uma ação terminada",
+    "D": "Prevê o futuro"
+   },
+   "answer": "B",
+   "explanation": "O imperfecto pinta o cenário da história."
+  },
+  {
+   "id": "es-futuro-condicional-q1",
+   "type": "text",
+   "themeId": "es-futuro-condicional",
+   "skill": "es-futuro-condicional-a",
+   "prompt": "Qual frase indica um plano decidido para um futuro muito próximo?",
+   "options": {
+    "A": "Creo que el próximo domingo lloverá mucho.",
+    "B": "Esta tarde voy a ver una película en el cine.",
+    "C": "Mañana comería en ese restaurante si estuviera abierto.",
+    "D": "Algún día conoceré todos los países de Europa."
+   },
+   "answer": "B",
+   "explanation": "A perífrase ir a + infinitivo é a forma mais comum de expressar planos imediatos no espanhol falado."
+  },
+  {
+   "id": "es-futuro-condicional-q2",
+   "type": "text",
+   "themeId": "es-futuro-condicional",
+   "skill": "es-futuro-condicional-a",
+   "prompt": "Como se diz Eu virei amanhã no futuro simples de indicativo?",
+   "options": {
+    "A": "Veneré mañana.",
+    "B": "Vendré mañana.",
+    "C": "Veniré mañana.",
+    "D": "Vendría mañana."
+   },
+   "answer": "B",
+   "explanation": "O verbo venir é irregular no futuro, trocando a vogal da raiz por uma letra d."
+  },
+  {
+   "id": "es-futuro-condicional-q3",
+   "type": "text",
+   "themeId": "es-futuro-condicional",
+   "skill": "es-futuro-condicional-a",
+   "prompt": "Identifique a previsão meteorológica correta:",
+   "options": {
+    "A": "Dicen que mañana han habido tormentas en el sur.",
+    "B": "Dicen que mañana hay tormentas en el sur.",
+    "C": "Dicen que mañana habría tormentas en el sur.",
+    "D": "Dicen que mañana habrá tormentas en el sur."
+   },
+   "answer": "D",
+   "explanation": "O futuro do verbo haber (habrá) é usado para expressar existência de fenômenos no futuro."
+  },
+  {
+   "id": "es-futuro-condicional-q4",
+   "type": "text",
+   "themeId": "es-futuro-condicional",
+   "skill": "es-futuro-condicional-a",
+   "prompt": "Complete: Me dijeron que ____ a la fiesta.",
+   "options": {
+    "A": "vendrían",
+    "B": "vengan",
+    "C": "venir",
+    "D": "viniendo"
+   },
+   "answer": "A",
+   "explanation": "Futuro visto do passado: condicional."
+  },
+  {
+   "id": "es-futuro-condicional-q5",
+   "type": "text",
+   "themeId": "es-futuro-condicional",
+   "skill": "es-futuro-condicional-b",
+   "prompt": "Qual é a forma mais educada de pedir para abrir a janela?",
+   "options": {
+    "A": "¿Le importa abrir la ventana?",
+    "B": "¿Va a abrir la ventana?",
+    "C": "¿Le importaría abrir la ventana?",
+    "D": "¿Abre la ventana ahora?"
+   },
+   "answer": "C",
+   "explanation": "O condicional (importaría) é a forma padrão de cortesia para não soar autoritário."
+  },
+  {
+   "id": "es-futuro-condicional-q6",
+   "type": "text",
+   "themeId": "es-futuro-condicional",
+   "skill": "es-futuro-condicional-b",
+   "prompt": "Escolha a forma correta do condicional para o verbo decir (yo):",
+   "options": {
+    "A": "deciría",
+    "B": "decería",
+    "C": "dirá",
+    "D": "diría"
+   },
+   "answer": "D",
+   "explanation": "O verbo decir tem uma raiz irregular (dir-) tanto no futuro quanto no condicional."
+  },
+  {
+   "id": "es-futuro-condicional-q7",
+   "type": "text",
+   "themeId": "es-futuro-condicional",
+   "skill": "es-futuro-condicional-b",
+   "prompt": "O que você faria se ganhasse na loteria? em espanhol seria:",
+   "options": {
+    "A": "¿Qué harás si ganaras la lotería?",
+    "B": "¿Qué harías si ganaras la lotería?",
+    "C": "¿Qué haces si ganaras la lotería?",
+    "D": "¿Qué habrías hecho si ganaras la lotería?"
+   },
+   "answer": "B",
+   "explanation": "Harías é o condicional de hacer, usado para perguntar sobre situações imaginárias."
+  },
+  {
+   "id": "es-futuro-condicional-q8",
+   "type": "text",
+   "themeId": "es-futuro-condicional",
+   "skill": "es-futuro-condicional-b",
+   "prompt": "Complete: Si yo fuera tú, no ____ (decir) nada a nadie.",
+   "options": {
+    "A": "diré",
+    "B": "dije",
+    "C": "digo",
+    "D": "diría"
+   },
+   "answer": "D",
+   "explanation": "A expressão si yo fuera tú (se eu fosse você) quase sempre exige o condicional para dar um conselho."
+  },
+  {
+   "id": "es-imperativo-q1",
+   "type": "text",
+   "themeId": "es-imperativo",
+   "skill": "es-imperativo-a",
+   "prompt": "Como pedir educadamente para um desconhecido (usted) assinar um documento?",
+   "options": {
+    "A": "Firma aquí, por favor.",
+    "B": "Firmad aquí, por favor.",
+    "C": "Firme aquí, por favor.",
+    "D": "Firmas aquí, por favor."
+   },
+   "answer": "C",
+   "explanation": "A forma usted do imperativo deriva do presente do subjuntivo (que firme usted)."
+  },
+  {
+   "id": "es-imperativo-q2",
+   "type": "text",
+   "themeId": "es-imperativo",
+   "skill": "es-imperativo-a",
+   "prompt": "Qual é o imperativo negativo correto para tú do verbo hablar?",
+   "options": {
+    "A": "No hables.",
+    "B": "No hablas.",
+    "C": "No habla.",
+    "D": "No hable."
+   },
+   "answer": "A",
+   "explanation": "O imperativo negativo de tú usa a terminação -es para verbos de primeira conjugação (-ar)."
+  },
+  {
+   "id": "es-imperativo-q3",
+   "type": "text",
+   "themeId": "es-imperativo",
+   "skill": "es-imperativo-a",
+   "prompt": "Como dar um conselho a um amigo usando o verbo ir?",
+   "options": {
+    "A": "Ir al médico si te sientes mal.",
+    "B": "Vaya al médico si te sientes mal.",
+    "C": "Ve al médico si te sientes mal.",
+    "D": "Vas al médico si te sientes mal."
+   },
+   "answer": "C",
+   "explanation": "Ve é a forma irregular do imperativo afirmativo para tú do verbo ir."
+  },
+  {
+   "id": "es-imperativo-q4",
+   "type": "text",
+   "themeId": "es-imperativo",
+   "skill": "es-imperativo-a",
+   "prompt": "Indique a forma correta do imperativo para vosotros (falar):",
+   "options": {
+    "A": "Hablar más bajo.",
+    "B": "Habléis más bajo.",
+    "C": "Hablen más bajo.",
+    "D": "Hablad más bajo."
+   },
+   "answer": "D",
+   "explanation": "O imperativo de vosotros é formado trocando o -r do infinitivo por um -d."
+  },
+  {
+   "id": "es-imperativo-q5",
+   "type": "text",
+   "themeId": "es-imperativo",
+   "skill": "es-imperativo-b",
+   "prompt": "Onde deve ficar o pronome na frase No lo hagas?",
+   "options": {
+    "A": "Antes do verbo e separado, pois é um imperativo negativo.",
+    "B": "O pronome lo é opcional em frases negativas.",
+    "C": "Depois do verbo e grudado, como em todos os imperativos.",
+    "D": "No final da frase para enfatizar a ordem."
+   },
+   "answer": "A",
+   "explanation": "Ordens negativas exigem próclise (pronome antes do verbo) em espanhol."
+  },
+  {
+   "id": "es-imperativo-q6",
+   "type": "text",
+   "themeId": "es-imperativo",
+   "skill": "es-imperativo-b",
+   "prompt": "Qual a forma correta de dizer Conte-me (tú) a verdade?",
+   "options": {
+    "A": "Cuéntame la verdad.",
+    "B": "Me cuente la verdad.",
+    "C": "Cuentame la verdad.",
+    "D": "Me cuenta la verdad."
+   },
+   "answer": "A",
+   "explanation": "No imperativo afirmativo, o pronome se anexa ao verbo e, se houver ditongação, acentuamos a sílaba tônica."
+  },
+  {
+   "id": "es-imperativo-q7",
+   "type": "text",
+   "themeId": "es-imperativo",
+   "skill": "es-imperativo-b",
+   "prompt": "Como dizer Não se esqueça (tú) das chaves?",
+   "options": {
+    "A": "No olvídate de las llaves.",
+    "B": "Olvídates no de las llaves.",
+    "C": "No te olvides de las llaves.",
+    "D": "No te olvidas de las llaves."
+   },
+   "answer": "C",
+   "explanation": "No imperativo negativo reflexivo, usamos: No + pronome + presente do subjuntivo."
+  },
+  {
+   "id": "es-imperativo-q8",
+   "type": "text",
+   "themeId": "es-imperativo",
+   "skill": "es-imperativo-b",
+   "prompt": "Ponha o sapato (tú) usando o verbo ponerse:",
+   "options": {
+    "A": "Ponete los zapatos.",
+    "B": "Ponese los zapatos.",
+    "C": "Pónte los zapatos.",
+    "D": "Ponte los zapatos."
+   },
+   "answer": "D",
+   "explanation": "Poner é irregular no imperativo (pon). Ao adicionar o pronome te, forma-se ponte."
+  },
+  {
+   "id": "es-subjuntivo-presente-q1",
+   "type": "text",
+   "themeId": "es-subjuntivo-presente",
+   "skill": "es-subjuntivo-presente-a",
+   "prompt": "Qual frase expressa um desejo de forma correta?",
+   "options": {
+    "A": "Quiero que ven a mi fiesta.",
+    "B": "Quiero que vengas a mi fiesta.",
+    "C": "Quiero que viniste a mi fiesta.",
+    "D": "Quiero que vienes a mi fiesta."
+   },
+   "answer": "B",
+   "explanation": "Verbos de influência como querer exigem que o segundo verbo esteja no subjuntivo se os sujeitos forem diferentes."
+  },
+  {
+   "id": "es-subjuntivo-presente-q2",
+   "type": "text",
+   "themeId": "es-subjuntivo-presente",
+   "skill": "es-subjuntivo-presente-a",
+   "prompt": "Escolha a forma correta do subjuntivo para o verbo saber (yo):",
+   "options": {
+    "A": "sabia",
+    "B": "sepa",
+    "C": "sepas",
+    "D": "saba"
+   },
+   "answer": "B",
+   "explanation": "O verbo saber tem uma raiz totalmente irregular no presente do subjuntivo: sepa."
+  },
+  {
+   "id": "es-subjuntivo-presente-q3",
+   "type": "text",
+   "themeId": "es-subjuntivo-presente",
+   "skill": "es-subjuntivo-presente-a",
+   "prompt": "Complete: Es posible que ____ (ir, nosotros) al cine mañana.",
+   "options": {
+    "A": "vamos",
+    "B": "íbamos",
+    "C": "vayamos",
+    "D": "iremos"
+   },
+   "answer": "C",
+   "explanation": "Es posible que pede subjuntivo: vayamos."
+  },
+  {
+   "id": "es-subjuntivo-presente-q4",
+   "type": "text",
+   "themeId": "es-subjuntivo-presente",
+   "skill": "es-subjuntivo-presente-a",
+   "prompt": "Como dizer Tomara que esteja sol amanhã?",
+   "options": {
+    "A": "Ojalá hace sol mañana.",
+    "B": "Ojalá hiciere sol mañana.",
+    "C": "Ojalá haré sol mañana.",
+    "D": "Ojalá haga sol mañana."
+   },
+   "answer": "D",
+   "explanation": "A expressão meteorológica hacer sol usa o subjuntivo haga após ojalá."
+  },
+  {
+   "id": "es-subjuntivo-presente-q5",
+   "type": "text",
+   "themeId": "es-subjuntivo-presente",
+   "skill": "es-subjuntivo-presente-b",
+   "prompt": "Complete: Cenaremos cuando ____ (terminar, tú) el trabajo.",
+   "options": {
+    "A": "terminaste",
+    "B": "terminas",
+    "C": "terminarás",
+    "D": "termines"
+   },
+   "answer": "D",
+   "explanation": "Como a janta é posterior ao trabalho, a ação de terminar exige o subjuntivo."
+  },
+  {
+   "id": "es-subjuntivo-presente-q6",
+   "type": "text",
+   "themeId": "es-subjuntivo-presente",
+   "skill": "es-subjuntivo-presente-b",
+   "prompt": "Qual frase indica um hábito presente (não futuro)?",
+   "options": {
+    "A": "Cuando llegue a casa, leo un libro.",
+    "B": "Cuando llego a casa, siempre leo un libro.",
+    "C": "Cuando llegara a casa, leería un libro.",
+    "D": "Cuando llegue a casa, leeré un libro."
+   },
+   "answer": "B",
+   "explanation": "Quando se fala de hábitos recorrentes com cuando, usa-se o indicativo (llego)."
+  },
+  {
+   "id": "es-subjuntivo-presente-q7",
+   "type": "text",
+   "themeId": "es-subjuntivo-presente",
+   "skill": "es-subjuntivo-presente-b",
+   "prompt": "Complete: Te daré el regalo cuando nos ____ (ver, nosotros).",
+   "options": {
+    "A": "vimos",
+    "B": "veamos",
+    "C": "veremos",
+    "D": "vemos"
+   },
+   "answer": "B",
+   "explanation": "O encontro (vernos) é uma condição futura para a entrega do presente, por isso usa-se o subjuntivo."
+  },
+  {
+   "id": "es-subjuntivo-presente-q8",
+   "type": "text",
+   "themeId": "es-subjuntivo-presente",
+   "skill": "es-subjuntivo-presente-b",
+   "prompt": "Complete: Cuando ____ (poder, yo), te ayudaré.",
+   "options": {
+    "A": "podré",
+    "B": "pueda",
+    "C": "podría",
+    "D": "puedo"
+   },
+   "answer": "B",
+   "explanation": "Cuando com ideia de futuro pede subjuntivo."
+  },
+  {
+   "id": "es-subjuntivo-imperfecto-q1",
+   "type": "text",
+   "themeId": "es-subjuntivo-imperfecto",
+   "skill": "es-subjuntivo-imperfecto-a",
+   "prompt": "Como se diz Se eu soubesse a verdade... em espanhol?",
+   "options": {
+    "A": "Si yo supe la verdad...",
+    "B": "Si yo sabiera la verdad...",
+    "C": "Si yo sepa la verdad...",
+    "D": "Si yo supiera la verdad..."
+   },
+   "answer": "D",
+   "explanation": "O verbo saber tem a forma irregular supiera no imperfeito do subjuntivo."
+  },
+  {
+   "id": "es-subjuntivo-imperfecto-q2",
+   "type": "text",
+   "themeId": "es-subjuntivo-imperfecto",
+   "skill": "es-subjuntivo-imperfecto-a",
+   "prompt": "Qual alternativa completa corretamente: Si nosotros ____ más dinero, compraríamos un barco.",
+   "options": {
+    "A": "tendríamos",
+    "B": "tuviéramos",
+    "C": "teníamos",
+    "D": "tengamos"
+   },
+   "answer": "B",
+   "explanation": "Orações iniciadas com si que expressam hipóteses exigem o imperfeito do subjuntivo, não o condicional."
+  },
+  {
+   "id": "es-subjuntivo-imperfecto-q3",
+   "type": "text",
+   "themeId": "es-subjuntivo-imperfecto",
+   "skill": "es-subjuntivo-imperfecto-a",
+   "prompt": "Qual frase indica uma situação irreal ou improvável no presente?",
+   "options": {
+    "A": "Si soy rico, vivo en una isla.",
+    "B": "Si fuera rico, viviría en una isla.",
+    "C": "Si seré rico, vivo en una isla.",
+    "D": "Si sea rico, viviría en una isla."
+   },
+   "answer": "B",
+   "explanation": "A combinação Si fuera (subj. imp.) + viviría (condicional) marca a irrealidade da hipótese."
+  },
+  {
+   "id": "es-subjuntivo-imperfecto-q4",
+   "type": "text",
+   "themeId": "es-subjuntivo-imperfecto",
+   "skill": "es-subjuntivo-imperfecto-a",
+   "prompt": "Identifique a forma correta do imperfeito do subjuntivo para o verbo ir (ellos):",
+   "options": {
+    "A": "fueron",
+    "B": "vayan",
+    "C": "iban",
+    "D": "fueran"
+   },
+   "answer": "D",
+   "explanation": "Os verbos ser e ir compartilham as mesmas formas no imperfeito do subjuntivo (fuera, fueras, fuera...)."
+  },
+  {
+   "id": "es-subjuntivo-imperfecto-q5",
+   "type": "text",
+   "themeId": "es-subjuntivo-imperfecto",
+   "skill": "es-subjuntivo-imperfecto-b",
+   "prompt": "Como pedir um café de forma extremamente educada em uma reunião?",
+   "options": {
+    "A": "Queréis un café.",
+    "B": "Quisiera un café, si es posible.",
+    "C": "Quiero un café ahora.",
+    "D": "Querría un café ayer."
+   },
+   "answer": "B",
+   "explanation": "Quisiera é a forma de cortesia por excelência para desejos ou pedidos no espanhol formal."
+  },
+  {
+   "id": "es-subjuntivo-imperfecto-q6",
+   "type": "text",
+   "themeId": "es-subjuntivo-imperfecto",
+   "skill": "es-subjuntivo-imperfecto-b",
+   "prompt": "Qual é a terminação alternativa para o imperfeito do subjuntivo (yo, hablar)?",
+   "options": {
+    "A": "hablaba",
+    "B": "hablaría",
+    "C": "hable",
+    "D": "hablase"
+   },
+   "answer": "D",
+   "explanation": "Em espanhol, o imperfeito do subjuntivo tem duas formas válidas e equivalentes: -ra (hablara) e -se (hablase)."
+  },
+  {
+   "id": "es-subjuntivo-imperfecto-q7",
+   "type": "text",
+   "themeId": "es-subjuntivo-imperfecto",
+   "skill": "es-subjuntivo-imperfecto-b",
+   "prompt": "Como você diria Você deveria (suavemente) estudar mais para o exame?",
+   "options": {
+    "A": "Debes estudiar más.",
+    "B": "Deberás estudiar más.",
+    "C": "Debiste estudiar más.",
+    "D": "Debieras estudiar más."
+   },
+   "answer": "D",
+   "explanation": "A forma debieras funciona como um conselho cortês, menos rígido que o presente debéis."
+  },
+  {
+   "id": "es-subjuntivo-imperfecto-q8",
+   "type": "text",
+   "themeId": "es-subjuntivo-imperfecto",
+   "skill": "es-subjuntivo-imperfecto-b",
+   "prompt": "Complete: Me gustaría que tú ____ (venir) a mi boda.",
+   "options": {
+    "A": "vendrías",
+    "B": "vinieras",
+    "C": "vengas",
+    "D": "vienes"
+   },
+   "answer": "B",
+   "explanation": "Condicional na principal pede imperfecto de subjuntivo."
+  },
+  {
+   "id": "es-articulos-genero-q1",
+   "type": "text",
+   "themeId": "es-articulos-genero",
+   "skill": "es-articulos-genero-a",
+   "prompt": "Qual é a forma correta?",
+   "options": {
+    "A": "Lo mensaje",
+    "B": "El mensaje",
+    "C": "La mensaje",
+    "D": "Las mensaje"
+   },
+   "answer": "B",
+   "explanation": "Substantivos terminados em -aje são invariavelmente masculinos em espanhol."
+  },
+  {
+   "id": "es-articulos-genero-q2",
+   "type": "text",
+   "themeId": "es-articulos-genero",
+   "skill": "es-articulos-genero-a",
+   "prompt": "Identifique a alternativa com o gênero correto para sal e sangre:",
+   "options": {
+    "A": "La sal y la sangre",
+    "B": "El sal y el sangre",
+    "C": "El sal y la sangre",
+    "D": "Lo sal y lo sangre"
+   },
+   "answer": "A",
+   "explanation": "Tanto sal quanto sangre são substantivos femininos em espanhol, ao contrário do português."
+  },
+  {
+   "id": "es-articulos-genero-q3",
+   "type": "text",
+   "themeId": "es-articulos-genero",
+   "skill": "es-articulos-genero-a",
+   "prompt": "Como se diz O costume em espanhol?",
+   "options": {
+    "A": "La costumbre",
+    "B": "Un costumbre",
+    "C": "El costumbre",
+    "D": "Lo costumbre"
+   },
+   "answer": "A",
+   "explanation": "Palavras terminadas em -umbre são femininas, por isso usamos o artigo la."
+  },
+  {
+   "id": "es-articulos-genero-q4",
+   "type": "text",
+   "themeId": "es-articulos-genero",
+   "skill": "es-articulos-genero-a",
+   "prompt": "Em qual par o gênero muda do português para o espanhol?",
+   "options": {
+    "A": "a cor → el color",
+    "B": "a casa → la casa",
+    "C": "o carro → el coche",
+    "D": "o livro → el libro"
+   },
+   "answer": "A",
+   "explanation": "Color é masculino em espanhol."
+  },
+  {
+   "id": "es-articulos-genero-q5",
+   "type": "text",
+   "themeId": "es-articulos-genero",
+   "skill": "es-articulos-genero-b",
+   "prompt": "Qual frase usa corretamente o artigo neutro 'lo'?",
+   "options": {
+    "A": "Lo importante es participar.",
+    "B": "Lo hombre está cansado.",
+    "C": "Lo coche es rojo.",
+    "D": "Lo casa es grande."
+   },
+   "answer": "A",
+   "explanation": "O artigo lo nunca acompanha substantivos; ele serve para substantivar adjetivos como importante."
+  },
+  {
+   "id": "es-articulos-genero-q6",
+   "type": "text",
+   "themeId": "es-articulos-genero",
+   "skill": "es-articulos-genero-b",
+   "prompt": "Por que dizemos 'el hambre' se a palavra é feminina?",
+   "options": {
+    "A": "Para evitar o encontro de sons 'a' tônicos (cacofonia).",
+    "B": "Porque em espanhol a palavra é masculina.",
+    "C": "Porque é uma exceção absoluta sem regra.",
+    "D": "Porque começa com a letra h muda."
+   },
+   "answer": "A",
+   "explanation": "Hambre começa com 'a' tônico, por isso muda-se la por el apenas no singular."
+  },
+  {
+   "id": "es-articulos-genero-q7",
+   "type": "text",
+   "themeId": "es-articulos-genero",
+   "skill": "es-articulos-genero-b",
+   "prompt": "No plural, como fica 'el hacha' (o machado)?",
+   "options": {
+    "A": "las hachas",
+    "B": "los hachas",
+    "C": "los hachos",
+    "D": "el hachas"
+   },
+   "answer": "A",
+   "explanation": "Hacha é feminina: no plural volta o artigo las."
+  },
+  {
+   "id": "es-articulos-genero-q8",
+   "type": "text",
+   "themeId": "es-articulos-genero",
+   "skill": "es-articulos-genero-b",
+   "prompt": "Qual é a tradução correta para 'O que é bom custa caro'?",
+   "options": {
+    "A": "La buena cuesta caro.",
+    "B": "Lo bueno cuesta caro.",
+    "C": "Lo que bueno cuesta caro.",
+    "D": "El bueno cuesta caro."
+   },
+   "answer": "B",
+   "explanation": "Lo bueno refere-se ao conceito abstrato de 'aquilo que é bom'."
+  },
+  {
+   "id": "es-ser-estar-haber-q1",
+   "type": "text",
+   "themeId": "es-ser-estar-haber",
+   "skill": "es-ser-estar-haber-a",
+   "prompt": "Qual alternativa completa: ____ un gato en el jardín.",
+   "options": {
+    "A": "Haber",
+    "B": "Está",
+    "C": "Hay",
+    "D": "Es"
+   },
+   "answer": "C",
+   "explanation": "Hay expressa existência de algo não especificado anteriormente (um gato)."
+  },
+  {
+   "id": "es-ser-estar-haber-q2",
+   "type": "text",
+   "themeId": "es-ser-estar-haber",
+   "skill": "es-ser-estar-haber-a",
+   "prompt": "Como perguntar Onde fica o museu? de forma correta?",
+   "options": {
+    "A": "¿Dónde están el museo?",
+    "B": "¿Dónde está el museo?",
+    "C": "¿Dónde es el museo?",
+    "D": "¿Dónde hay el museo?"
+   },
+   "answer": "B",
+   "explanation": "Estar localiza lugares ou objetos definidos (acompanhados de el/la/los/las)."
+  },
+  {
+   "id": "es-ser-estar-haber-q3",
+   "type": "text",
+   "themeId": "es-ser-estar-haber",
+   "skill": "es-ser-estar-haber-a",
+   "prompt": "Complete: En la nevera no ____ leche.",
+   "options": {
+    "A": "son",
+    "B": "está",
+    "C": "tiene",
+    "D": "hay"
+   },
+   "answer": "D",
+   "explanation": "Hay é usado para indicar a falta ou presença de algo em um recipiente ou lugar."
+  },
+  {
+   "id": "es-ser-estar-haber-q4",
+   "type": "text",
+   "themeId": "es-ser-estar-haber",
+   "skill": "es-ser-estar-haber-a",
+   "prompt": "O que está errado em: Los libros de María hay en la estantería?",
+   "options": {
+    "A": "Falta o artigo antes de María",
+    "B": "Deveria ser están: os livros são específicos",
+    "C": "Deveria ser hayan: falta o plural",
+    "D": "Deveria ser son: é uma característica"
+   },
+   "answer": "B",
+   "explanation": "Para localizar algo específico se usa estar; hay só apresenta algo novo."
+  },
+  {
+   "id": "es-ser-estar-haber-q5",
+   "type": "text",
+   "themeId": "es-ser-estar-haber",
+   "skill": "es-ser-estar-haber-b",
+   "prompt": "Complete: Hoy ____ muy cansado porque trabajé mucho.",
+   "options": {
+    "A": "hay",
+    "B": "he",
+    "C": "estoy",
+    "D": "soy"
+   },
+   "answer": "C",
+   "explanation": "Estar descreve um estado físico ou emocional temporário causado por uma situação."
+  },
+  {
+   "id": "es-ser-estar-haber-q6",
+   "type": "text",
+   "themeId": "es-ser-estar-haber",
+   "skill": "es-ser-estar-haber-b",
+   "prompt": "Como dizer 'Madri é a capital da Espanha'?",
+   "options": {
+    "A": "Madrid hay la capital de España.",
+    "B": "Madrid tiene la capital de España.",
+    "C": "Madrid está la capital de España.",
+    "D": "Madrid es la capital de España."
+   },
+   "answer": "D",
+   "explanation": "Definição e identidade: ser."
+  },
+  {
+   "id": "es-ser-estar-haber-q7",
+   "type": "text",
+   "themeId": "es-ser-estar-haber",
+   "skill": "es-ser-estar-haber-b",
+   "prompt": "Qual a diferença entre 'Ser aburrido' e 'Estar aburrido'?",
+   "options": {
+    "A": "Ser é estar triste e Estar é ser uma pessoa divertida.",
+    "B": "Não há diferença, ambos significam que a pessoa é cansativa.",
+    "C": "Ser é ser chato (personalidade) e Estar é estar entediado (estado).",
+    "D": "Ser é para lugares e Estar é para sentimentos de alegria."
+   },
+   "answer": "C",
+   "explanation": "Alguns adjetivos mudam de sentido dependendo do uso de ser (essência) ou estar (condição)."
+  },
+  {
+   "id": "es-ser-estar-haber-q8",
+   "type": "text",
+   "themeId": "es-ser-estar-haber",
+   "skill": "es-ser-estar-haber-b",
+   "prompt": "Complete: Nosotros ____ estudiantes de la misma clase.",
+   "options": {
+    "A": "estamos",
+    "B": "habemos",
+    "C": "tenemos",
+    "D": "somos"
+   },
+   "answer": "D",
+   "explanation": "Ser é usado para classificar pessoas em grupos ou definir ocupações."
+  },
+  {
+   "id": "es-gustar-q1",
+   "type": "text",
+   "themeId": "es-gustar",
+   "skill": "es-gustar-a",
+   "prompt": "Qual alternativa completa: A ellos les ____ el café sin azúcar.",
+   "options": {
+    "A": "gustan",
+    "B": "gusta",
+    "C": "gustas",
+    "D": "gustamos"
+   },
+   "answer": "B",
+   "explanation": "O verbo deve estar no singular porque o objeto agradável (el café) é singular."
+  },
+  {
+   "id": "es-gustar-q2",
+   "type": "text",
+   "themeId": "es-gustar",
+   "skill": "es-gustar-a",
+   "prompt": "Como se diz Eu gosto de ler em espanhol?",
+   "options": {
+    "A": "Me gusta leer.",
+    "B": "Yo gusto leer.",
+    "C": "Me gusto leer.",
+    "D": "A mí me gustan leer."
+   },
+   "answer": "A",
+   "explanation": "Com verbos no infinitivo, o gustar deve permanecer na terceira pessoa do singular."
+  },
+  {
+   "id": "es-gustar-q3",
+   "type": "text",
+   "themeId": "es-gustar",
+   "skill": "es-gustar-a",
+   "prompt": "Identifique a frase correta para Nós gostamos de praias:",
+   "options": {
+    "A": "Nos gustamos las playas.",
+    "B": "Nosotros gustamos las playas.",
+    "C": "Nos gusta las playas.",
+    "D": "Nos gustan las playas."
+   },
+   "answer": "D",
+   "explanation": "Gustan é plural para concordar com 'las playas', e o pronome correto é 'nos'."
+  },
+  {
+   "id": "es-gustar-q4",
+   "type": "text",
+   "themeId": "es-gustar",
+   "skill": "es-gustar-a",
+   "prompt": "O que indica o pronome 'le' na frase A Juan le gusta el arte?",
+   "options": {
+    "A": "Indica que o arte é masculino.",
+    "B": "Serve para indicar pluralidade oculta.",
+    "C": "É um artigo definido para nomes próprios.",
+    "D": "Refere-se indiretamente a Juan."
+   },
+   "answer": "D",
+   "explanation": "O pronome de objeto indireto (le) é obrigatório para indicar quem sente o gosto."
+  },
+  {
+   "id": "es-gustar-q5",
+   "type": "text",
+   "themeId": "es-gustar",
+   "skill": "es-gustar-b",
+   "prompt": "Como dizer Meus pés doem em espanhol?",
+   "options": {
+    "A": "Mis pies me duele.",
+    "B": "Yo duelo los pies.",
+    "C": "Me duele los pies.",
+    "D": "Me duelen los pies."
+   },
+   "answer": "D",
+   "explanation": "Duelen é plural porque o sujeito (los pies) é plural."
+  },
+  {
+   "id": "es-gustar-q6",
+   "type": "text",
+   "themeId": "es-gustar",
+   "skill": "es-gustar-b",
+   "prompt": "Qual frase expressa que alguém adora chocolates?",
+   "options": {
+    "A": "Le encantan los bombones.",
+    "B": "Le encanta los bombones.",
+    "C": "Él encanta los bombones.",
+    "D": "Se encanta los bombones."
+   },
+   "answer": "A",
+   "explanation": "Encantan concorda com bombones e exige o pronome de objeto indireto le."
+  },
+  {
+   "id": "es-gustar-q7",
+   "type": "text",
+   "themeId": "es-gustar",
+   "skill": "es-gustar-b",
+   "prompt": "Complete: A nosotros nos ____ (interesar) mucho las lenguas.",
+   "options": {
+    "A": "interesáis",
+    "B": "interesan",
+    "C": "interesamos",
+    "D": "interesa"
+   },
+   "answer": "B",
+   "explanation": "Interesar funciona como gustar: concorda com o que desperta interesse (las lenguas)."
+  },
+  {
+   "id": "es-gustar-q8",
+   "type": "text",
+   "themeId": "es-gustar",
+   "skill": "es-gustar-b",
+   "prompt": "Qual a forma correta de perguntar a opinião de alguém sobre uma ideia?",
+   "options": {
+    "A": "¿Qué te parece la idea?",
+    "B": "¿Qué te pareces la idea?",
+    "C": "¿Qué tú pareces la idea?",
+    "D": "¿Qué te parecen la idea?"
+   },
+   "answer": "A",
+   "explanation": "Parece concorda com 'la idea' e usa o pronome te para a segunda pessoa."
+  },
+  {
+   "id": "es-pronombres-q1",
+   "type": "text",
+   "themeId": "es-pronombres",
+   "skill": "es-pronombres-a",
+   "prompt": "¿Dónde has puesto las llaves? ____ he dejado sobre la mesa.",
+   "options": {
+    "A": "La",
+    "B": "Lo",
+    "C": "Las",
+    "D": "Los"
+   },
+   "answer": "C",
+   "explanation": "Las substitui o substantivo feminino plural llaves em função de objeto direto."
+  },
+  {
+   "id": "es-pronombres-q2",
+   "type": "text",
+   "themeId": "es-pronombres",
+   "skill": "es-pronombres-a",
+   "prompt": "Si ves a tus tíos, ____ das saludos de mi parte.",
+   "options": {
+    "A": "se",
+    "B": "los",
+    "C": "le",
+    "D": "les"
+   },
+   "answer": "D",
+   "explanation": "Les funciona como objeto indireto para a terceira pessoa do plural."
+  },
+  {
+   "id": "es-pronombres-q3",
+   "type": "text",
+   "themeId": "es-pronombres",
+   "skill": "es-pronombres-b",
+   "prompt": "Tengo un problema muy grave y quiero ____ ahora mismo.",
+   "options": {
+    "A": "contárselas",
+    "B": "contártelo",
+    "C": "telo contar",
+    "D": "te lo contaste"
+   },
+   "answer": "B",
+   "explanation": "Os pronomes podem ser grudados ao final do infinitivo mantendo a ordem indireto seguido de direto."
+  },
+  {
+   "id": "es-pronombres-q4",
+   "type": "text",
+   "themeId": "es-pronombres",
+   "skill": "es-pronombres-a",
+   "prompt": "A mi madre ____ encanta viajar por el mundo.",
+   "options": {
+    "A": "se",
+    "B": "le",
+    "C": "la",
+    "D": "me"
+   },
+   "answer": "B",
+   "explanation": "O verbo encantar exige o uso do pronome de objeto indireto le para terceira pessoa."
+  },
+  {
+   "id": "es-pronombres-q5",
+   "type": "text",
+   "themeId": "es-pronombres",
+   "skill": "es-pronombres-b",
+   "prompt": "He comprado flores para ti. ¿____ ____ doy ahora?",
+   "options": {
+    "A": "Se las",
+    "B": "La te",
+    "C": "Las te",
+    "D": "Te las"
+   },
+   "answer": "D",
+   "explanation": "Te é o objeto indireto (para você) e las é o objeto direto (as flores)."
+  },
+  {
+   "id": "es-pronombres-q6",
+   "type": "text",
+   "themeId": "es-pronombres",
+   "skill": "es-pronombres-b",
+   "prompt": "¿Has enviado el correo a los clientes? Sí, ya ____ ____ envié.",
+   "options": {
+    "A": "les lo",
+    "B": "se lo",
+    "C": "se los",
+    "D": "lo les"
+   },
+   "answer": "B",
+   "explanation": "O indireto les vira se antes de lo e refere-se ao objeto direto singular el correo."
+  },
+  {
+   "id": "es-pronombres-q7",
+   "type": "text",
+   "themeId": "es-pronombres",
+   "skill": "es-pronombres-a",
+   "prompt": "No encuentro mi móvil. ¿____ has visto tú?",
+   "options": {
+    "A": "Se",
+    "B": "Lo",
+    "C": "Le",
+    "D": "La"
+   },
+   "answer": "B",
+   "explanation": "Lo é o pronome de objeto direto correto para substituir o substantivo masculino singular móvil."
+  },
+  {
+   "id": "es-pronombres-q8",
+   "type": "text",
+   "themeId": "es-pronombres",
+   "skill": "es-pronombres-a",
+   "prompt": "Tengo que terminar el informe, estoy ____.",
+   "options": {
+    "A": "se lo haciendo",
+    "B": "haciéndolo",
+    "C": "lo haciendo",
+    "D": "haciéndole"
+   },
+   "answer": "B",
+   "explanation": "No gerúndio o pronome direto pode vir após o verbo formando uma só palavra."
+  },
+  {
+   "id": "es-por-para-q1",
+   "type": "text",
+   "themeId": "es-por-para",
+   "skill": "es-por-para-a",
+   "prompt": "No pudimos ir a la playa ____ la lluvia tan fuerte.",
+   "options": {
+    "A": "con",
+    "B": "por",
+    "C": "en",
+    "D": "para"
+   },
+   "answer": "B",
+   "explanation": "Por é usado aqui para indicar a causa ou motivo do impedimento."
+  },
+  {
+   "id": "es-por-para-q2",
+   "type": "text",
+   "themeId": "es-por-para",
+   "skill": "es-por-para-b",
+   "prompt": "Este tren sale ____ Barcelona a las diez en punto.",
+   "options": {
+    "A": "con",
+    "B": "para",
+    "C": "por",
+    "D": "en"
+   },
+   "answer": "B",
+   "explanation": "Para indica o destino final da viagem do trem."
+  },
+  {
+   "id": "es-por-para-q3",
+   "type": "text",
+   "themeId": "es-por-para",
+   "skill": "es-por-para-b",
+   "prompt": "He comprado estas gafas de sol ____ mi padre.",
+   "options": {
+    "A": "con",
+    "B": "para",
+    "C": "de",
+    "D": "por"
+   },
+   "answer": "B",
+   "explanation": "Para indica o destinatário ou a pessoa que receberá o objeto."
+  },
+  {
+   "id": "es-por-para-q4",
+   "type": "text",
+   "themeId": "es-por-para",
+   "skill": "es-por-para-a",
+   "prompt": "Te daré diez euros ____ ese libro antiguo.",
+   "options": {
+    "A": "para",
+    "B": "por",
+    "C": "en",
+    "D": "con"
+   },
+   "answer": "B",
+   "explanation": "Usa-se por em contextos de troca de dinheiro por um produto."
+  },
+  {
+   "id": "es-por-para-q5",
+   "type": "text",
+   "themeId": "es-por-para",
+   "skill": "es-por-para-b",
+   "prompt": "____ mí, esta es la mejor película del año.",
+   "options": {
+    "A": "Para",
+    "B": "En",
+    "C": "Según",
+    "D": "Por"
+   },
+   "answer": "A",
+   "explanation": "A expressão para mí é usada para expressar opinião pessoal."
+  },
+  {
+   "id": "es-por-para-q6",
+   "type": "text",
+   "themeId": "es-por-para",
+   "skill": "es-por-para-a",
+   "prompt": "Tuvimos que pasar ____ un camino muy estrecho.",
+   "options": {
+    "A": "de",
+    "B": "para",
+    "C": "por",
+    "D": "en"
+   },
+   "answer": "C",
+   "explanation": "Por expressa a ideia de trânsito ou passagem através de um lugar."
+  },
+  {
+   "id": "es-por-para-q7",
+   "type": "text",
+   "themeId": "es-por-para",
+   "skill": "es-por-para-b",
+   "prompt": "La enfermera vino ____ ponerle la inyección al paciente.",
+   "options": {
+    "A": "para",
+    "B": "de",
+    "C": "por",
+    "D": "en"
+   },
+   "answer": "A",
+   "explanation": "Para indica o propósito ou finalidade da ação da enfermeira."
+  },
+  {
+   "id": "es-por-para-q8",
+   "type": "text",
+   "themeId": "es-por-para",
+   "skill": "es-por-para-a",
+   "prompt": "Muchas gracias ____ tu ayuda en este proyecto.",
+   "options": {
+    "A": "con",
+    "B": "para",
+    "C": "de",
+    "D": "por"
+   },
+   "answer": "D",
+   "explanation": "Depois de agradecimentos utiliza-se por para indicar o motivo da gratidão."
+  },
+  {
+   "id": "es-comparativos-q1",
+   "type": "text",
+   "themeId": "es-comparativos",
+   "skill": "es-comparativos-a",
+   "prompt": "El coche azul es ____ rápido como el coche rojo.",
+   "options": {
+    "A": "como",
+    "B": "más",
+    "C": "tan",
+    "D": "tanto"
+   },
+   "answer": "C",
+   "explanation": "Tan é a forma correta para comparar igualdade entre adjetivos."
+  },
+  {
+   "id": "es-comparativos-q2",
+   "type": "text",
+   "themeId": "es-comparativos",
+   "skill": "es-comparativos-a",
+   "prompt": "Las manzanas son ____ caras que las naranjas en este mercado.",
+   "options": {
+    "A": "más",
+    "B": "mejor",
+    "C": "peor",
+    "D": "tan"
+   },
+   "answer": "A",
+   "explanation": "Más que indica superioridade em termos de preço (caras)."
+  },
+  {
+   "id": "es-comparativos-q3",
+   "type": "text",
+   "themeId": "es-comparativos",
+   "skill": "es-comparativos-b",
+   "prompt": "Paco dibuja ____ que su primo, tiene mucho talento.",
+   "options": {
+    "A": "más bueno",
+    "B": "mejor",
+    "C": "más bien",
+    "D": "mayor"
+   },
+   "answer": "B",
+   "explanation": "Mejor é o comparativo irregular de bien/bueno e indica superior habilidade."
+  },
+  {
+   "id": "es-comparativos-q4",
+   "type": "text",
+   "themeId": "es-comparativos",
+   "skill": "es-comparativos-b",
+   "prompt": "Esta es la película ____ aburrida que he visto en mi vida.",
+   "options": {
+    "A": "más",
+    "B": "mejor",
+    "C": "mayor",
+    "D": "tan"
+   },
+   "answer": "A",
+   "explanation": "Más é usado aqui para formar o superlativo relativo de aburrida."
+  },
+  {
+   "id": "es-comparativos-q5",
+   "type": "text",
+   "themeId": "es-comparativos",
+   "skill": "es-comparativos-a",
+   "prompt": "Tengo ____ sueño como tú después de trabajar tanto.",
+   "options": {
+    "A": "más",
+    "B": "tanto",
+    "C": "peor",
+    "D": "tan"
+   },
+   "answer": "B",
+   "explanation": "Tanto concorda com o substantivo masculino sueño em comparações de igualdade."
+  },
+  {
+   "id": "es-comparativos-q6",
+   "type": "text",
+   "themeId": "es-comparativos",
+   "skill": "es-comparativos-b",
+   "prompt": "Qual é o comparativo de 'malo'?",
+   "options": {
+    "A": "mejor",
+    "B": "mayor",
+    "C": "menor",
+    "D": "peor"
+   },
+   "answer": "D",
+   "explanation": "Malo → peor; bueno → mejor."
+  },
+  {
+   "id": "es-comparativos-q7",
+   "type": "text",
+   "themeId": "es-comparativos",
+   "skill": "es-comparativos-a",
+   "prompt": "Hay ____ personas en el teatro que en el cine.",
+   "options": {
+    "A": "peor",
+    "B": "tan",
+    "C": "menos",
+    "D": "mejor"
+   },
+   "answer": "C",
+   "explanation": "Menos que indica inferioridade numérica de pessoas."
+  },
+  {
+   "id": "es-comparativos-q8",
+   "type": "text",
+   "themeId": "es-comparativos",
+   "skill": "es-comparativos-b",
+   "prompt": "Mi hermana es ____ que yo, ella tiene doce años y yo diez.",
+   "options": {
+    "A": "mejor",
+    "B": "menor",
+    "C": "tanto",
+    "D": "mayor"
+   },
+   "answer": "D",
+   "explanation": "Mayor é o termo específico para comparar quem tem mais idade."
+  },
+  {
+   "id": "es-preposiciones-q1",
+   "type": "text",
+   "themeId": "es-preposiciones",
+   "skill": "es-preposiciones-a",
+   "prompt": "He invitado ____ todos mis amigos a la fiesta de cumpleaños.",
+   "options": {
+    "A": "en",
+    "B": "a",
+    "C": "con",
+    "D": "de"
+   },
+   "answer": "B",
+   "explanation": "Usa-se a preposição a pessoal antes de objetos diretos que se referem a pessoas."
+  },
+  {
+   "id": "es-preposiciones-q2",
+   "type": "text",
+   "themeId": "es-preposiciones",
+   "skill": "es-preposiciones-a",
+   "prompt": "Siempre sueño ____ viajar a países exóticos y lejanos.",
+   "options": {
+    "A": "en",
+    "B": "a",
+    "C": "de",
+    "D": "con"
+   },
+   "answer": "D",
+   "explanation": "O verbo soñar exige a preposição con em espanhol."
+  },
+  {
+   "id": "es-preposiciones-q3",
+   "type": "text",
+   "themeId": "es-preposiciones",
+   "skill": "es-preposiciones-b",
+   "prompt": "Estamos esperando el autobús ____ hace media hora.",
+   "options": {
+    "A": "hasta",
+    "B": "desde",
+    "C": "hacia",
+    "D": "en"
+   },
+   "answer": "B",
+   "explanation": "Desde indica o início de uma ação que continua no presente."
+  },
+  {
+   "id": "es-preposiciones-q4",
+   "type": "text",
+   "themeId": "es-preposiciones",
+   "skill": "es-preposiciones-b",
+   "prompt": "Las llaves están ____ el cajón del escritorio.",
+   "options": {
+    "A": "en",
+    "B": "hacia",
+    "C": "a",
+    "D": "de"
+   },
+   "answer": "A",
+   "explanation": "En é a preposição usada para indicar localização espacial interna."
+  },
+  {
+   "id": "es-preposiciones-q5",
+   "type": "text",
+   "themeId": "es-preposiciones",
+   "skill": "es-preposiciones-a",
+   "prompt": "No me gusta depender ____ nadie para tomar mis decisiones.",
+   "options": {
+    "A": "con",
+    "B": "en",
+    "C": "de",
+    "D": "a"
+   },
+   "answer": "C",
+   "explanation": "O verbo depender rege obrigatoriamente a preposição de."
+  },
+  {
+   "id": "es-preposiciones-q6",
+   "type": "text",
+   "themeId": "es-preposiciones",
+   "skill": "es-preposiciones-b",
+   "prompt": "Complete: La tienda abre desde las nueve ____ las seis de la tarde.",
+   "options": {
+    "A": "en",
+    "B": "de",
+    "C": "hasta",
+    "D": "desde"
+   },
+   "answer": "C",
+   "explanation": "Desde... hasta marca início e fim."
+  },
+  {
+   "id": "es-preposiciones-q7",
+   "type": "text",
+   "themeId": "es-preposiciones",
+   "skill": "es-preposiciones-a",
+   "prompt": "Hoy voy a visitar ____ mis abuelos que viven en el campo.",
+   "options": {
+    "A": "con",
+    "B": "a",
+    "C": "en",
+    "D": "de"
+   },
+   "answer": "B",
+   "explanation": "O verbo visitar exige a pessoal quando o objeto é um ser humano."
+  },
+  {
+   "id": "es-preposiciones-q8",
+   "type": "text",
+   "themeId": "es-preposiciones",
+   "skill": "es-preposiciones-b",
+   "prompt": "Complete: El avión vuela ____ el sur, en dirección a Argentina.",
+   "options": {
+    "A": "desde",
+    "B": "entre",
+    "C": "sin",
+    "D": "hacia"
+   },
+   "answer": "D",
+   "explanation": "Hacia expressa a direção do movimento do avião."
+  },
+  {
+   "id": "es-conectores-q1",
+   "type": "text",
+   "themeId": "es-conectores",
+   "skill": "es-conectores-a",
+   "prompt": "Quería comprar el coche, ____ no tenía suficiente dinero.",
+   "options": {
+    "A": "aunque",
+    "B": "además",
+    "C": "pero",
+    "D": "así que"
+   },
+   "answer": "C",
+   "explanation": "Pero é usado para contrastar o desejo de compra com a falta de dinheiro."
+  },
+  {
+   "id": "es-conectores-q2",
+   "type": "text",
+   "themeId": "es-conectores",
+   "skill": "es-conectores-b",
+   "prompt": "Estudió mucho para la prueba; ____, sacó una nota excelente.",
+   "options": {
+    "A": "por lo tanto",
+    "B": "sin embargo",
+    "C": "pero",
+    "D": "aunque"
+   },
+   "answer": "A",
+   "explanation": "Por lo tanto expressa a consequência direta de ter estudado muito."
+  },
+  {
+   "id": "es-conectores-q3",
+   "type": "text",
+   "themeId": "es-conectores",
+   "skill": "es-conectores-a",
+   "prompt": "____ el hotel era caro, las habitaciones eran pequeñas.",
+   "options": {
+    "A": "En cambio",
+    "B": "Por lo tanto",
+    "C": "Además",
+    "D": "Aunque"
+   },
+   "answer": "D",
+   "explanation": "Aunque introduz uma concessão, contrastando o preço alto com o tamanho do quarto."
+  },
+  {
+   "id": "es-conectores-q4",
+   "type": "text",
+   "themeId": "es-conectores",
+   "skill": "es-conectores-b",
+   "prompt": "Me encanta esta ciudad, ____ tiene un clima maravilloso.",
+   "options": {
+    "A": "sin embargo",
+    "B": "aunque",
+    "C": "además",
+    "D": "pero"
+   },
+   "answer": "C",
+   "explanation": "Además é usado para adicionar uma característica positiva à cidade."
+  },
+  {
+   "id": "es-conectores-q5",
+   "type": "text",
+   "themeId": "es-conectores",
+   "skill": "es-conectores-a",
+   "prompt": "No reservamos mesa; ____, pudimos cenar sin esperar mucho.",
+   "options": {
+    "A": "por lo tanto",
+    "B": "sin embargo",
+    "C": "así que",
+    "D": "además"
+   },
+   "answer": "B",
+   "explanation": "Sin embargo introduz um fato inesperado que contrasta com não ter reserva."
+  },
+  {
+   "id": "es-conectores-q6",
+   "type": "text",
+   "themeId": "es-conectores",
+   "skill": "es-conectores-b",
+   "prompt": "El tráfico era horrible, ____ llegamos tarde a la reunión.",
+   "options": {
+    "A": "así que",
+    "B": "aunque",
+    "C": "sin embargo",
+    "D": "pero"
+   },
+   "answer": "A",
+   "explanation": "Así que liga a causa (trânsito) ao seu resultado (chegar atrasado)."
+  },
+  {
+   "id": "es-conectores-q7",
+   "type": "text",
+   "themeId": "es-conectores",
+   "skill": "es-conectores-a",
+   "prompt": "Juan es muy simpático, ____ su hermano es bastante tímido.",
+   "options": {
+    "A": "además",
+    "B": "porque",
+    "C": "así que",
+    "D": "en cambio"
+   },
+   "answer": "D",
+   "explanation": "En cambio é usado para contrastar personalidades diferentes entre dois sujeitos."
+  },
+  {
+   "id": "es-conectores-q8",
+   "type": "text",
+   "themeId": "es-conectores",
+   "skill": "es-conectores-b",
+   "prompt": "No había internet en casa, ____ no pude terminar el trabajo.",
+   "options": {
+    "A": "pero",
+    "B": "aunque",
+    "C": "sin embargo",
+    "D": "por consiguiente"
+   },
+   "answer": "D",
+   "explanation": "Por consiguiente indica o resultado formal da falta de conexão."
+  },
+  {
+   "id": "es-falsos-amigos-q1",
+   "type": "text",
+   "themeId": "es-falsos-amigos",
+   "skill": "es-falsos-amigos-a",
+   "prompt": "Si vas a un restaurante y la comida te gusta mucho, dices que está:",
+   "options": {
+    "A": "Rara",
+    "B": "Exquisita",
+    "C": "Esquisita",
+    "D": "Extraña"
+   },
+   "answer": "B",
+   "explanation": "Exquisito em espanhol é um elogio positivo para comida saborosa."
+  },
+  {
+   "id": "es-falsos-amigos-q2",
+   "type": "text",
+   "themeId": "es-falsos-amigos",
+   "skill": "es-falsos-amigos-a",
+   "prompt": "Para beber una cerveza bien fría, pides un ____ de vidrio.",
+   "options": {
+    "A": "balde",
+    "B": "taza",
+    "C": "copa",
+    "D": "vaso"
+   },
+   "answer": "D",
+   "explanation": "Vaso é o recipiente comum para água, suco ou cerveja (copo)."
+  },
+  {
+   "id": "es-falsos-amigos-q3",
+   "type": "text",
+   "themeId": "es-falsos-amigos",
+   "skill": "es-falsos-amigos-b",
+   "prompt": "María no irá a trabajar hoy porque está ____ de seis meses.",
+   "options": {
+    "A": "embarazada",
+    "B": "apellidada",
+    "C": "embarazosa",
+    "D": "avergonzada"
+   },
+   "answer": "A",
+   "explanation": "Embarazada é a forma correta e comum de dizer que uma mulher está grávida."
+  },
+  {
+   "id": "es-falsos-amigos-q4",
+   "type": "text",
+   "themeId": "es-falsos-amigos",
+   "skill": "es-falsos-amigos-b",
+   "prompt": "En el formulario de inscripción debo escribir mi nombre y mi ____.",
+   "options": {
+    "A": "alcurnia",
+    "B": "apodo",
+    "C": "sobrenombre",
+    "D": "apellido"
+   },
+   "answer": "D",
+   "explanation": "Apellido significa sobrenome, essencial para identificação formal."
+  },
+  {
+   "id": "es-falsos-amigos-q5",
+   "type": "text",
+   "themeId": "es-falsos-amigos",
+   "skill": "es-falsos-amigos-a",
+   "prompt": "¿Quieres una ____ de café bien caliente?",
+   "options": {
+    "A": "copa",
+    "B": "taza",
+    "C": "jarra",
+    "D": "vaso"
+   },
+   "answer": "B",
+   "explanation": "Taza é o recipiente usado para bebidas quentes como café ou chá (xícara)."
+  },
+  {
+   "id": "es-falsos-amigos-q6",
+   "type": "text",
+   "themeId": "es-falsos-amigos",
+   "skill": "es-falsos-amigos-a",
+   "prompt": "El camarero trajo la ____ para servir el champán.",
+   "options": {
+    "A": "jarra",
+    "B": "vaso",
+    "C": "taza",
+    "D": "copa"
+   },
+   "answer": "D",
+   "explanation": "Copa é o termo específico para taças de vinho ou champanhe."
+  },
+  {
+   "id": "es-falsos-amigos-q7",
+   "type": "text",
+   "themeId": "es-falsos-amigos",
+   "skill": "es-falsos-amigos-b",
+   "prompt": "Él tiene un ____ muy gracioso, todos lo llaman 'Flaco'.",
+   "options": {
+    "A": "taller",
+    "B": "apodo",
+    "C": "vaso",
+    "D": "apellido"
+   },
+   "answer": "B",
+   "explanation": "Apodo é o termo usado para apelidos informais dados por amigos."
+  },
+  {
+   "id": "es-falsos-amigos-q8",
+   "type": "text",
+   "themeId": "es-falsos-amigos",
+   "skill": "es-falsos-amigos-b",
+   "prompt": "O que é 'un taller' em espanhol?",
+   "options": {
+    "A": "um escritório",
+    "B": "um talher",
+    "C": "uma oficina mecânica ou ateliê",
+    "D": "um açougue"
+   },
+   "answer": "C",
+   "explanation": "Talher é cubierto; escritório é oficina."
+  },
+  {
+   "id": "es-familia-casa-q1",
+   "type": "text",
+   "themeId": "es-familia-casa",
+   "skill": "es-familia-casa-a",
+   "prompt": "Los hijos de mis tíos son mis ____.",
+   "options": {
+    "A": "sobrinos",
+    "B": "primos",
+    "C": "nietos",
+    "D": "hermanos"
+   },
+   "answer": "B",
+   "explanation": "Primos são os parentes que possuem o mesmo avô, sendo filhos dos tios."
+  },
+  {
+   "id": "es-familia-casa-q2",
+   "type": "text",
+   "themeId": "es-familia-casa",
+   "skill": "es-familia-casa-b",
+   "prompt": "El lugar donde nos bañamos y nos lavamos los dientes es el ____.",
+   "options": {
+    "A": "balcón",
+    "B": "pasillo",
+    "C": "baño",
+    "D": "comedor"
+   },
+   "answer": "C",
+   "explanation": "Baño é o cômodo da casa destinado à higiene pessoal."
+  },
+  {
+   "id": "es-familia-casa-q3",
+   "type": "text",
+   "themeId": "es-familia-casa",
+   "skill": "es-familia-casa-a",
+   "prompt": "Mi abuela tiene dos hijos: mi padre y mi ____ Juan.",
+   "options": {
+    "A": "primo",
+    "B": "sobrino",
+    "C": "cuñado",
+    "D": "tío"
+   },
+   "answer": "D",
+   "explanation": "O irmão do pai é o tio de uma pessoa."
+  },
+  {
+   "id": "es-familia-casa-q4",
+   "type": "text",
+   "themeId": "es-familia-casa",
+   "skill": "es-familia-casa-b",
+   "prompt": "Usamos la ____ para guardar la comida fría y que no se estropee.",
+   "options": {
+    "A": "alfombra",
+    "B": "nevera",
+    "C": "cocina",
+    "D": "estantería"
+   },
+   "answer": "B",
+   "explanation": "Nevera (ou frigorífico) é o eletrodoméstico que mantém os alimentos gelados."
+  },
+  {
+   "id": "es-familia-casa-q5",
+   "type": "text",
+   "themeId": "es-familia-casa",
+   "skill": "es-familia-casa-a",
+   "prompt": "El padre de mi madre es mi ____.",
+   "options": {
+    "A": "abuelo",
+    "B": "suegro",
+    "C": "tío",
+    "D": "bisabuelo"
+   },
+   "answer": "A",
+   "explanation": "Abuelo é o pai do pai ou da mãe."
+  },
+  {
+   "id": "es-familia-casa-q6",
+   "type": "text",
+   "themeId": "es-familia-casa",
+   "skill": "es-familia-casa-b",
+   "prompt": "En el dormitorio, guardo toda mi ropa dentro del ____.",
+   "options": {
+    "A": "espejo",
+    "B": "sillón",
+    "C": "cuadro",
+    "D": "armario"
+   },
+   "answer": "D",
+   "explanation": "Armario é o móvel específico para organizar vestuário e calçados."
+  },
+  {
+   "id": "es-familia-casa-q7",
+   "type": "text",
+   "themeId": "es-familia-casa",
+   "skill": "es-familia-casa-a",
+   "prompt": "La mujer de mi hermano es mi ____.",
+   "options": {
+    "A": "cuñada",
+    "B": "nuera",
+    "C": "sobrina",
+    "D": "suegra"
+   },
+   "answer": "A",
+   "explanation": "Cuñada é o parentesco da esposa do irmão ou irmã do cônjuge."
+  },
+  {
+   "id": "es-familia-casa-q8",
+   "type": "text",
+   "themeId": "es-familia-casa",
+   "skill": "es-familia-casa-b",
+   "prompt": "Complete: Toda la familia come junta en el ____.",
+   "options": {
+    "A": "sótano",
+    "B": "garaje",
+    "C": "techo",
+    "D": "comedor"
+   },
+   "answer": "D",
+   "explanation": "Comedor é a área ou cômodo da casa destinado às refeições."
+  },
+  {
+   "id": "es-comida-restaurante-q1",
+   "type": "text",
+   "themeId": "es-comida-restaurante",
+   "skill": "es-comida-restaurante-a",
+   "prompt": "Qual destes é uma fruta?",
+   "options": {
+    "A": "la zanahoria",
+    "B": "el ajo",
+    "C": "la cebolla",
+    "D": "la fresa"
+   },
+   "answer": "D",
+   "explanation": "Fresa = morango."
+  },
+  {
+   "id": "es-comida-restaurante-q2",
+   "type": "text",
+   "themeId": "es-comida-restaurante",
+   "skill": "es-comida-restaurante-a",
+   "prompt": "Qual refeição se faz à noite?",
+   "options": {
+    "A": "el desayuno",
+    "B": "la merienda",
+    "C": "la cena",
+    "D": "el almuerzo"
+   },
+   "answer": "C",
+   "explanation": "Cena = jantar."
+  },
+  {
+   "id": "es-comida-restaurante-q3",
+   "type": "text",
+   "themeId": "es-comida-restaurante",
+   "skill": "es-comida-restaurante-a",
+   "prompt": "O que é \"el jamón\"?",
+   "options": {
+    "A": "presunto",
+    "B": "sabão",
+    "C": "geleia",
+    "D": "sopa"
+   },
+   "answer": "A",
+   "explanation": "Geleia é mermelada; sabão é jabón."
+  },
+  {
+   "id": "es-comida-restaurante-q4",
+   "type": "text",
+   "themeId": "es-comida-restaurante",
+   "skill": "es-comida-restaurante-a",
+   "prompt": "Para tomar sopa, você precisa de...",
+   "options": {
+    "A": "una servilleta",
+    "B": "un cuchillo",
+    "C": "una cuchara",
+    "D": "un tenedor"
+   },
+   "answer": "C",
+   "explanation": "Cuchara = colher."
+  },
+  {
+   "id": "es-comida-restaurante-q5",
+   "type": "text",
+   "themeId": "es-comida-restaurante",
+   "skill": "es-comida-restaurante-b",
+   "prompt": "Qual pedido é o mais educado?",
+   "options": {
+    "A": "Dame un café.",
+    "B": "Un café, ya.",
+    "C": "Quería un café, por favor.",
+    "D": "Quiero un café ahora mismo."
+   },
+   "answer": "C",
+   "explanation": "O imperfecto de querer suaviza o pedido."
+  },
+  {
+   "id": "es-comida-restaurante-q6",
+   "type": "text",
+   "themeId": "es-comida-restaurante",
+   "skill": "es-comida-restaurante-b",
+   "prompt": "O garçom pergunta \"¿Qué van a tomar?\". O que ele quer saber?",
+   "options": {
+    "A": "Como vão pagar",
+    "B": "A que horas vão sair",
+    "C": "O que vocês vão pedir",
+    "D": "Onde querem sentar"
+   },
+   "answer": "C",
+   "explanation": "Tomar = consumir, beber ou comer."
+  },
+  {
+   "id": "es-comida-restaurante-q7",
+   "type": "text",
+   "themeId": "es-comida-restaurante",
+   "skill": "es-comida-restaurante-b",
+   "prompt": "O que é \"la carta\" num restaurante?",
+   "options": {
+    "A": "a correspondência",
+    "B": "a conta",
+    "C": "o cartão de crédito",
+    "D": "o cardápio"
+   },
+   "answer": "D",
+   "explanation": "Carta = cardápio; tarjeta = cartão."
+  },
+  {
+   "id": "es-comida-restaurante-q8",
+   "type": "text",
+   "themeId": "es-comida-restaurante",
+   "skill": "es-comida-restaurante-b",
+   "prompt": "\"La sopa está salada.\" Qual é o problema?",
+   "options": {
+    "A": "Tem sal demais",
+    "B": "É de salada",
+    "C": "Está fria",
+    "D": "Está quente demais"
+   },
+   "answer": "A",
+   "explanation": "Salado = salgado."
+  },
+  {
+   "id": "es-viajes-ciudad-q1",
+   "type": "text",
+   "themeId": "es-viajes-ciudad",
+   "skill": "es-viajes-ciudad-a",
+   "prompt": "\"Cruce la calle y gire a la derecha.\" O que fazer?",
+   "options": {
+    "A": "Voltar pela mesma rua",
+    "B": "Atravessar a ponte",
+    "C": "Seguir a rua e virar à esquerda",
+    "D": "Atravessar a rua e virar à direita"
+   },
+   "answer": "D",
+   "explanation": "Cruzar = atravessar."
+  },
+  {
+   "id": "es-viajes-ciudad-q2",
+   "type": "text",
+   "themeId": "es-viajes-ciudad",
+   "skill": "es-viajes-ciudad-a",
+   "prompt": "Complete: El museo está ____ del banco.",
+   "options": {
+    "A": "cerca a",
+    "B": "a lado",
+    "C": "junto",
+    "D": "al lado"
+   },
+   "answer": "D",
+   "explanation": "Al lado de = ao lado de."
+  },
+  {
+   "id": "es-viajes-ciudad-q3",
+   "type": "text",
+   "themeId": "es-viajes-ciudad",
+   "skill": "es-viajes-ciudad-a",
+   "prompt": "Qual é o contrário de \"lejos\"?",
+   "options": {
+    "A": "arriba",
+    "B": "fuera",
+    "C": "cerca",
+    "D": "recto"
+   },
+   "answer": "C",
+   "explanation": "Cerca = perto."
+  },
+  {
+   "id": "es-viajes-ciudad-q4",
+   "type": "text",
+   "themeId": "es-viajes-ciudad",
+   "skill": "es-viajes-ciudad-a",
+   "prompt": "Onde se pega o metrô?",
+   "options": {
+    "A": "en la acera",
+    "B": "en la estación",
+    "C": "en el puerto",
+    "D": "en la carretera"
+   },
+   "answer": "B",
+   "explanation": "Estación de metro."
+  },
+  {
+   "id": "es-viajes-ciudad-q5",
+   "type": "text",
+   "themeId": "es-viajes-ciudad",
+   "skill": "es-viajes-ciudad-b",
+   "prompt": "\"Su vuelo tiene un retraso de una hora.\" O que houve?",
+   "options": {
+    "A": "O voo é curto",
+    "B": "O voo está atrasado",
+    "C": "O voo foi cancelado",
+    "D": "O voo já saiu"
+   },
+   "answer": "B",
+   "explanation": "Retraso = atraso."
+  },
+  {
+   "id": "es-viajes-ciudad-q6",
+   "type": "text",
+   "themeId": "es-viajes-ciudad",
+   "skill": "es-viajes-ciudad-b",
+   "prompt": "O que é \"una habitación doble\"?",
+   "options": {
+    "A": "dois quartos",
+    "B": "um quarto para duas pessoas",
+    "C": "uma diária em dobro",
+    "D": "um quarto com duas portas"
+   },
+   "answer": "B",
+   "explanation": "Individual = para uma pessoa."
+  },
+  {
+   "id": "es-viajes-ciudad-q7",
+   "type": "text",
+   "themeId": "es-viajes-ciudad",
+   "skill": "es-viajes-ciudad-b",
+   "prompt": "O que você mostra para entrar no avião?",
+   "options": {
+    "A": "la cuenta",
+    "B": "la llave",
+    "C": "la tarjeta de embarque",
+    "D": "el recibo de la luz"
+   },
+   "answer": "C",
+   "explanation": "Tarjeta de embarque = cartão de embarque."
+  },
+  {
+   "id": "es-viajes-ciudad-q8",
+   "type": "text",
+   "themeId": "es-viajes-ciudad",
+   "skill": "es-viajes-ciudad-b",
+   "prompt": "Complete: Quisiera ____ una habitación para dos noches.",
+   "options": {
+    "A": "resolver",
+    "B": "reservar",
+    "C": "reserva",
+    "D": "recordar"
+   },
+   "answer": "B",
+   "explanation": "Quisiera + infinitivo."
+  },
+  {
+   "id": "es-trabajo-estudios-q1",
+   "type": "text",
+   "themeId": "es-trabajo-estudios",
+   "skill": "es-trabajo-estudios-a",
+   "prompt": "Como dizer \"Sou médico\"?",
+   "options": {
+    "A": "Tengo médico.",
+    "B": "Soy de médico.",
+    "C": "Soy médico.",
+    "D": "Estoy médico."
+   },
+   "answer": "C",
+   "explanation": "Profissão com ser e sem artigo."
+  },
+  {
+   "id": "es-trabajo-estudios-q2",
+   "type": "text",
+   "themeId": "es-trabajo-estudios",
+   "skill": "es-trabajo-estudios-a",
+   "prompt": "Quem conserta carros?",
+   "options": {
+    "A": "el cocinero",
+    "B": "el mecánico",
+    "C": "el cartero",
+    "D": "el abogado"
+   },
+   "answer": "B",
+   "explanation": "Trabalha no taller."
+  },
+  {
+   "id": "es-trabajo-estudios-q3",
+   "type": "text",
+   "themeId": "es-trabajo-estudios",
+   "skill": "es-trabajo-estudios-a",
+   "prompt": "O que é \"jubilarse\"?",
+   "options": {
+    "A": "alegrar-se",
+    "B": "aposentar-se",
+    "C": "demitir-se",
+    "D": "atrasar-se"
+   },
+   "answer": "B",
+   "explanation": "Jubilado = aposentado."
+  },
+  {
+   "id": "es-trabajo-estudios-q4",
+   "type": "text",
+   "themeId": "es-trabajo-estudios",
+   "skill": "es-trabajo-estudios-a",
+   "prompt": "\"Me han despedido.\" O que aconteceu?",
+   "options": {
+    "A": "Fui contratado",
+    "B": "Fui demitido",
+    "C": "Fui promovido",
+    "D": "Pedi férias"
+   },
+   "answer": "B",
+   "explanation": "Despedir (a alguien) = demitir."
+  },
+  {
+   "id": "es-trabajo-estudios-q5",
+   "type": "text",
+   "themeId": "es-trabajo-estudios",
+   "skill": "es-trabajo-estudios-b",
+   "prompt": "\"Suspendí el examen.\" O que aconteceu?",
+   "options": {
+    "A": "Corrigi a prova",
+    "B": "Não passei na prova",
+    "C": "Adiei a prova",
+    "D": "Passei na prova"
+   },
+   "answer": "B",
+   "explanation": "Suspender = ser reprovado (Espanha)."
+  },
+  {
+   "id": "es-trabajo-estudios-q6",
+   "type": "text",
+   "themeId": "es-trabajo-estudios",
+   "skill": "es-trabajo-estudios-b",
+   "prompt": "O que é \"la carrera\" na universidade?",
+   "options": {
+    "A": "a corrida",
+    "B": "o corredor",
+    "C": "a carteira",
+    "D": "o curso de graduação"
+   },
+   "answer": "D",
+   "explanation": "Estudiar una carrera = fazer faculdade."
+  },
+  {
+   "id": "es-trabajo-estudios-q7",
+   "type": "text",
+   "themeId": "es-trabajo-estudios",
+   "skill": "es-trabajo-estudios-b",
+   "prompt": "Numa entrevista: \"¿Cuáles son sus puntos fuertes?\" O que querem saber?",
+   "options": {
+    "A": "Seu salário",
+    "B": "Seu endereço",
+    "C": "Sua idade",
+    "D": "Suas qualidades"
+   },
+   "answer": "D",
+   "explanation": "Puntos fuertes = pontos fortes."
+  },
+  {
+   "id": "es-trabajo-estudios-q8",
+   "type": "text",
+   "themeId": "es-trabajo-estudios",
+   "skill": "es-trabajo-estudios-b",
+   "prompt": "Complete: Busco trabajo, así que voy a enviar mi ____.",
+   "options": {
+    "A": "apellido",
+    "B": "apunte",
+    "C": "recibo",
+    "D": "currículum"
+   },
+   "answer": "D",
+   "explanation": "Currículum (vitae)."
+  },
+  {
+   "id": "es-expresiones-q1",
+   "type": "text",
+   "themeId": "es-expresiones",
+   "skill": "es-expresiones-a",
+   "prompt": "\"Pablo está en las nubes.\" Como ele está?",
+   "options": {
+    "A": "muito feliz",
+    "B": "distraído",
+    "C": "doente",
+    "D": "viajando de avião"
+   },
+   "answer": "B",
+   "explanation": "Estar en las nubes = estar no mundo da lua."
+  },
+  {
+   "id": "es-expresiones-q2",
+   "type": "text",
+   "themeId": "es-expresiones",
+   "skill": "es-expresiones-a",
+   "prompt": "\"Me costó un ojo de la cara.\" O que isso quer dizer?",
+   "options": {
+    "A": "Foi de graça",
+    "B": "Foi caríssimo",
+    "C": "Doeu muito",
+    "D": "Foi difícil de ver"
+   },
+   "answer": "B",
+   "explanation": "Como \"custou os olhos da cara\"."
+  },
+  {
+   "id": "es-expresiones-q3",
+   "type": "text",
+   "themeId": "es-expresiones",
+   "skill": "es-expresiones-a",
+   "prompt": "\"Está lloviendo a cántaros.\" Como está o tempo?",
+   "options": {
+    "A": "Está nublado",
+    "B": "Neva",
+    "C": "Garoa",
+    "D": "Chove muito forte"
+   },
+   "answer": "D",
+   "explanation": "Cántaro = jarro."
+  },
+  {
+   "id": "es-expresiones-q4",
+   "type": "text",
+   "themeId": "es-expresiones",
+   "skill": "es-expresiones-a",
+   "prompt": "\"No tiene pelos en la lengua.\" Como é essa pessoa?",
+   "options": {
+    "A": "Diz o que pensa",
+    "B": "Fala várias línguas",
+    "C": "Mente muito",
+    "D": "Fala pouco"
+   },
+   "answer": "A",
+   "explanation": "Como \"não tem papas na língua\"."
+  },
+  {
+   "id": "es-expresiones-q5",
+   "type": "text",
+   "themeId": "es-expresiones",
+   "skill": "es-expresiones-b",
+   "prompt": "\"No pasa nada.\" Quando se usa?",
+   "options": {
+    "A": "Para dizer que está tudo bem",
+    "B": "Para negar um convite",
+    "C": "Para pedir passagem",
+    "D": "Para dizer que nada funciona"
+   },
+   "answer": "A",
+   "explanation": "Equivale a \"não tem problema\"."
+  },
+  {
+   "id": "es-expresiones-q6",
+   "type": "text",
+   "themeId": "es-expresiones",
+   "skill": "es-expresiones-b",
+   "prompt": "\"Tengo ganas de salir.\" O que a pessoa quer dizer?",
+   "options": {
+    "A": "Já saiu",
+    "B": "Ganhou para sair",
+    "C": "Está com vontade de sair",
+    "D": "Precisa sair"
+   },
+   "answer": "C",
+   "explanation": "Tener ganas de = ter vontade de."
+  },
+  {
+   "id": "es-expresiones-q7",
+   "type": "text",
+   "themeId": "es-expresiones",
+   "skill": "es-expresiones-b",
+   "prompt": "\"¡Qué guay!\" (Espanha) equivale a:",
+   "options": {
+    "A": "Que legal!",
+    "B": "Que nojo!",
+    "C": "Que susto!",
+    "D": "Que pena!"
+   },
+   "answer": "A",
+   "explanation": "Na América Latina: ¡qué chévere!, ¡qué padre!"
+  },
+  {
+   "id": "es-expresiones-q8",
+   "type": "text",
+   "themeId": "es-expresiones",
+   "skill": "es-expresiones-b",
+   "prompt": "\"Quedamos a las ocho.\" O que isso significa?",
+   "options": {
+    "A": "Marcamos de nos ver às oito",
+    "B": "Saímos às oito",
+    "C": "Acordamos às oito",
+    "D": "Ficamos até as oito"
+   },
+   "answer": "A",
+   "explanation": "Quedar (con alguien) = combinar de se encontrar."
+  },
+  {
+   "id": "es-lectura-q1",
+   "type": "text",
+   "themeId": "es-lectura",
+   "skill": "es-lectura-a",
+   "prompt": "\"Cada vez más jóvenes españoles aprenden a cocinar con vídeos de internet. Antes, las recetas pasaban de abuelos a nietos; hoy, una pantalla cumple ese papel. Aun así, muchos dicen que el plato de la abuela sigue siendo insuperable.\" Qual é a ideia central?",
+   "options": {
+    "A": "A forma de aprender a cozinhar mudou",
+    "B": "As avós não cozinham mais",
+    "C": "Os vídeos ensinam errado",
+    "D": "Os jovens não gostam de cozinhar"
+   },
+   "answer": "A",
+   "explanation": "O texto contrapõe o antes e o hoje no jeito de aprender."
+  },
+  {
+   "id": "es-lectura-q2",
+   "type": "text",
+   "themeId": "es-lectura",
+   "skill": "es-lectura-b",
+   "prompt": "No mesmo texto sobre receitas (vídeos e avós), \"insuperable\" sugere que o prato da avó...",
+   "options": {
+    "A": "é difícil de fazer",
+    "B": "saiu de moda",
+    "C": "é pouco saudável",
+    "D": "continua sendo o melhor"
+   },
+   "answer": "D",
+   "explanation": "Insuperable = que não se pode superar."
+  },
+  {
+   "id": "es-lectura-q3",
+   "type": "text",
+   "themeId": "es-lectura",
+   "skill": "es-lectura-a",
+   "prompt": "\"La biblioteca del barrio cerrará en agosto por obras. Los libros prestados en julio podrán devolverse en septiembre sin multa.\" O que o aviso informa sobre os livros?",
+   "options": {
+    "A": "Terão multa em setembro",
+    "B": "Devem ser devolvidos em agosto",
+    "C": "Não podem ser emprestados em julho",
+    "D": "Podem ser devolvidos em setembro sem multa"
+   },
+   "answer": "D",
+   "explanation": "Devolver sin multa en septiembre."
+  },
+  {
+   "id": "es-lectura-q4",
+   "type": "text",
+   "themeId": "es-lectura",
+   "skill": "es-lectura-b",
+   "prompt": "\"Marta miró el reloj por quinta vez. El café ya estaba frío y la silla de enfrente seguía vacía.\" O que se pode inferir?",
+   "options": {
+    "A": "Marta trabalha no café",
+    "B": "Marta está com frio",
+    "C": "Marta espera alguém que não chegou",
+    "D": "Marta quer comprar um relógio"
+   },
+   "answer": "C",
+   "explanation": "A cadeira vazia e o relógio sugerem a espera."
+  },
+  {
+   "id": "es-lectura-q5",
+   "type": "text",
+   "themeId": "es-lectura",
+   "skill": "es-lectura-a",
+   "prompt": "\"Dormir menos de seis horas afecta a la memoria. Un estudio con 500 estudiantes mostró peores notas entre quienes estudiaban de madrugada.\" O que o estudo mostrou?",
+   "options": {
+    "A": "500 alunos dormem bem",
+    "B": "Dormir seis horas é demais",
+    "C": "Quem estudava de madrugada tirou notas piores",
+    "D": "Estudar de madrugada melhora a memória"
+   },
+   "answer": "C",
+   "explanation": "Peores notas = notas piores."
+  },
+  {
+   "id": "es-lectura-q6",
+   "type": "text",
+   "themeId": "es-lectura",
+   "skill": "es-lectura-b",
+   "prompt": "\"El alcalde prometió más árboles. Tres años después, los vecinos siguen buscando la sombra.\" Qual é o tom da frase final?",
+   "options": {
+    "A": "neutro",
+    "B": "científico",
+    "C": "entusiasmado",
+    "D": "irônico"
+   },
+   "answer": "D",
+   "explanation": "A falta de sombra insinua que a promessa não foi cumprida."
+  },
+  {
+   "id": "es-lectura-q7",
+   "type": "text",
+   "themeId": "es-lectura",
+   "skill": "es-lectura-b",
+   "prompt": "\"Compró el coche a su vecino porque este se mudaba.\" A quem se refere \"este\"?",
+   "options": {
+    "A": "ao carro",
+    "B": "à mudança",
+    "C": "a quem comprou",
+    "D": "ao vizinho"
+   },
+   "answer": "D",
+   "explanation": "Este retoma o último nome: el vecino."
+  },
+  {
+   "id": "es-lectura-q8",
+   "type": "text",
+   "themeId": "es-lectura",
+   "skill": "es-lectura-a",
+   "prompt": "\"Aunque el turismo trae dinero a la ciudad, también encarece los alquileres y expulsa a los vecinos del centro.\" Qual problema o texto aponta?",
+   "options": {
+    "A": "O aumento dos aluguéis",
+    "B": "A falta de turistas",
+    "C": "O excesso de moradores no centro",
+    "D": "A falta de dinheiro na cidade"
+   },
+   "answer": "A",
+   "explanation": "Encarece los alquileres = encarece os aluguéis."
+  },
+  {
+   "id": "es-escucha-cotidiana-q1",
+   "type": "audio",
+   "themeId": "es-escucha-cotidiana",
+   "skill": "es-escucha-cotidiana-a",
+   "prompt": "Qual o objetivo da pessoa?",
+   "options": {
+    "A": "Ir ao centro de táxi.",
+    "B": "Saber o horário do ônibus.",
+    "C": "Comprar um bilhete.",
+    "D": "Cancelar uma consulta."
+   },
+   "answer": "B",
+   "explanation": "A pessoa pergunta especificamente sobre o horário de saída do ônibus.",
+   "tts": "Disculpe, ¿a qué hora sale el próximo autobús hacia el centro? Necesito llegar antes de las diez para una cita importante.",
+   "transcript": "Disculpe, ¿a qué hora sale el próximo autobús hacia el centro? Necesito llegar antes de las diez para una cita importante."
+  },
+  {
+   "id": "es-escucha-cotidiana-q2",
+   "type": "audio",
+   "themeId": "es-escucha-cotidiana",
+   "skill": "es-escucha-cotidiana-b",
+   "prompt": "O que a pessoa quer fazer?",
+   "options": {
+    "A": "Pedir um café da manhã.",
+    "B": "Pedir uma chave extra.",
+    "C": "Fazer o check-in no hotel.",
+    "D": "Cancelar a reserva."
+   },
+   "answer": "C",
+   "explanation": "A pessoa menciona check-in e reserva, termos comuns de hotel.",
+   "tts": "Buenos días, tengo una reserva a nombre de García. ¿Podría hacer el check-in ahora o es muy temprano?",
+   "transcript": "Buenos días, tengo una reserva a nombre de García. ¿Podría hacer el check-in ahora o es muy temprano?"
+  },
+  {
+   "id": "es-escucha-cotidiana-q3",
+   "type": "audio",
+   "themeId": "es-escucha-cotidiana",
+   "skill": "es-escucha-cotidiana-a",
+   "prompt": "O que a pessoa precisa?",
+   "options": {
+    "A": "De comida.",
+    "B": "De uma farmácia.",
+    "C": "De água.",
+    "D": "De um hospital."
+   },
+   "answer": "B",
+   "explanation": "A pessoa pergunta pela localização da farmácia.",
+   "tts": "Por favor, ¿me puede decir dónde está la farmacia más cercana? Mi hijo tiene mucha tos y necesito medicina.",
+   "transcript": "Por favor, ¿me puede decir dónde está la farmacia más cercana? Mi hijo tiene mucha tos y necesito medicina."
+  },
+  {
+   "id": "es-escucha-cotidiana-q4",
+   "type": "audio",
+   "themeId": "es-escucha-cotidiana",
+   "skill": "es-escucha-cotidiana-b",
+   "prompt": "O que a pessoa quer pagar?",
+   "options": {
+    "A": "A conta de luz.",
+    "B": "A conta do restaurante.",
+    "C": "Um presente.",
+    "D": "O aluguel."
+   },
+   "answer": "B",
+   "explanation": "Pedir a conta e perguntar sobre forma de pagamento é comum em restaurantes.",
+   "tts": "La cuenta, por favor. ¿Aceptan tarjeta de crédito o solo efectivo?",
+   "transcript": "La cuenta, por favor. ¿Aceptan tarjeta de crédito o solo efectivo?"
+  },
+  {
+   "id": "es-escucha-cotidiana-q5",
+   "type": "audio",
+   "themeId": "es-escucha-cotidiana",
+   "skill": "es-escucha-cotidiana-a",
+   "prompt": "O que a pessoa está dando?",
+   "options": {
+    "A": "Uma direção.",
+    "B": "Um preço.",
+    "C": "Um horário.",
+    "D": "Um conselho."
+   },
+   "answer": "A",
+   "explanation": "As instruções de girar e seguir indicam direção.",
+   "tts": "Gira a la derecha en la próxima calle y sigue recto hasta encontrar el banco.",
+   "transcript": "Gira a la derecha en la próxima calle y sigue recto hasta encontrar el banco."
+  },
+  {
+   "id": "es-escucha-cotidiana-q6",
+   "type": "audio",
+   "themeId": "es-escucha-cotidiana",
+   "skill": "es-escucha-cotidiana-b",
+   "prompt": "Sobre o que é o diálogo?",
+   "options": {
+    "A": "Sobre a cor de uma camisa.",
+    "B": "Sobre o preço de uma roupa.",
+    "C": "Sobre a marca de um casaco.",
+    "D": "Sobre o tamanho de um sapato."
+   },
+   "answer": "B",
+   "explanation": "A pergunta sobre custo e oferta refere-se a uma compra.",
+   "tts": "¿Cuánto cuesta este suéter? Está en oferta, ¿verdad?",
+   "transcript": "¿Cuánto cuesta este suéter? Está en oferta, ¿verdad?"
+  },
+  {
+   "id": "es-escucha-cotidiana-q7",
+   "type": "audio",
+   "themeId": "es-escucha-cotidiana",
+   "skill": "es-escucha-cotidiana-a",
+   "prompt": "O que a pessoa quer?",
+   "options": {
+    "A": "Pedir a conta.",
+    "B": "Mudar de mesa.",
+    "C": "Chamar o garçom.",
+    "D": "Sair do restaurante."
+   },
+   "answer": "B",
+   "explanation": "Pedir para mudar de mesa por causa do frio é o objetivo.",
+   "tts": "¿Podemos cambiar de mesa? Esta está muy cerca de la puerta y hace mucho frío.",
+   "transcript": "¿Podemos cambiar de mesa? Esta está muy cerca de la puerta y hace mucho frío."
+  },
+  {
+   "id": "es-escucha-cotidiana-q8",
+   "type": "audio",
+   "themeId": "es-escucha-cotidiana",
+   "skill": "es-escucha-cotidiana-b",
+   "prompt": "O que a pessoa esqueceu?",
+   "options": {
+    "A": "O mapa.",
+    "B": "A carteira.",
+    "C": "A chave do quarto.",
+    "D": "O celular."
+   },
+   "answer": "C",
+   "explanation": "A pessoa menciona a chave da habitación 302.",
+   "tts": "¿Tienes la llave de la habitación 302? La olvidé en el mostrador.",
+   "transcript": "¿Tienes la llave de la habitación 302? La olvidé en el mostrador."
+  },
+  {
+   "id": "es-escucha-cotidiana-q9",
+   "type": "audio",
+   "themeId": "es-escucha-cotidiana",
+   "skill": "es-escucha-cotidiana-a",
+   "prompt": "Qual é o problema?",
+   "options": {
+    "A": "Uma greve geral.",
+    "B": "Uma fila no banco.",
+    "C": "Um atraso no metrô.",
+    "D": "Um acidente no ônibus."
+   },
+   "answer": "C",
+   "explanation": "A mensagem informa sobre um atraso no metrô.",
+   "tts": "El metro tiene un retraso de diez minutos por una avería técnica.",
+   "transcript": "El metro tiene un retraso de diez minutos por una avería técnica."
+  },
+  {
+   "id": "es-escucha-cotidiana-q10",
+   "type": "audio",
+   "themeId": "es-escucha-cotidiana",
+   "skill": "es-escucha-cotidiana-b",
+   "prompt": "O que a pessoa pede?",
+   "options": {
+    "A": "Outro prato de comida.",
+    "B": "Outro copo de água.",
+    "C": "Outro café.",
+    "D": "Outro suco."
+   },
+   "answer": "B",
+   "explanation": "A pessoa pede um novo copo de água.",
+   "tts": "¿Me puede traer otro vaso de agua, por favor? Este está sucio.",
+   "transcript": "¿Me puede traer otro vaso de agua, por favor? Este está sucio."
+  },
+  {
+   "id": "es-escucha-cotidiana-q11",
+   "type": "audio",
+   "themeId": "es-escucha-cotidiana",
+   "skill": "es-escucha-cotidiana-a",
+   "prompt": "Por que a pessoa não vai à aula?",
+   "options": {
+    "A": "Por uma entrevista de trabalho.",
+    "B": "Porque tem uma prova.",
+    "C": "Porque vai viajar.",
+    "D": "Porque está doente."
+   },
+   "answer": "A",
+   "explanation": "A pessoa justifica a falta com uma entrevista.",
+   "tts": "Mañana no puedo ir a la clase porque tengo una entrevista de trabajo.",
+   "transcript": "Mañana no puedo ir a la clase porque tengo una entrevista de trabajo."
+  },
+  {
+   "id": "es-escucha-cotidiana-q12",
+   "type": "audio",
+   "themeId": "es-escucha-cotidiana",
+   "skill": "es-escucha-cotidiana-b",
+   "prompt": "O que a pessoa procura?",
+   "options": {
+    "A": "Um caixa eletrônico.",
+    "B": "Um posto de gasolina.",
+    "C": "Uma parada de ônibus.",
+    "D": "Um restaurante."
+   },
+   "answer": "A",
+   "explanation": "Cajero automático é o termo para caixa eletrônico.",
+   "tts": "¿Sabes dónde puedo encontrar un cajero automático en esta zona?",
+   "transcript": "¿Sabes dónde puedo encontrar un cajero automático en esta zona?"
+  },
+  {
+   "id": "es-escucha-avanzada-q1",
+   "type": "audio",
+   "themeId": "es-escucha-avanzada",
+   "skill": "es-escucha-avanzada-a",
+   "prompt": "Qual é o tema principal?",
+   "options": {
+    "A": "Educação.",
+    "B": "Desemprego.",
+    "C": "Crescimento econômico.",
+    "D": "Crise política."
+   },
+   "answer": "C",
+   "explanation": "O texto fala sobre o crescimento da economia nacional.",
+   "tts": "Las autoridades informaron que la economía nacional creció un tres por ciento este año, superando las expectativas iniciales de los expertos.",
+   "transcript": "Las autoridades informaron que la economía nacional creció un tres por ciento este año, superando las expectativas iniciales de los expertos."
+  },
+  {
+   "id": "es-escucha-avanzada-q2",
+   "type": "audio",
+   "themeId": "es-escucha-avanzada",
+   "skill": "es-escucha-avanzada-b",
+   "prompt": "O falante está dando o quê?",
+   "options": {
+    "A": "Um fato.",
+    "B": "Uma desculpa.",
+    "C": "Uma opinião.",
+    "D": "Uma ordem."
+   },
+   "answer": "C",
+   "explanation": "A expressão 'En mi opinión' introduz um ponto de vista pessoal.",
+   "tts": "En mi opinión, el transporte público debería ser gratuito para todos los estudiantes, ya que esto fomentaría la educación y reduciría el tráfico.",
+   "transcript": "En mi opinión, el transporte público debería ser gratuito para todos los estudiantes, ya que esto fomentaría la educación y reduciría el tráfico."
+  },
+  {
+   "id": "es-escucha-avanzada-q3",
+   "type": "audio",
+   "themeId": "es-escucha-avanzada",
+   "skill": "es-escucha-avanzada-a",
+   "prompt": "O que foi decidido?",
+   "options": {
+    "A": "Criar novas leis.",
+    "B": "Reduzir emissões de carbono.",
+    "C": "Fazer uma viagem.",
+    "D": "Aumentar impostos."
+   },
+   "answer": "B",
+   "explanation": "O compromisso é sobre a redução das emissões.",
+   "tts": "Tras la reunión, los líderes internacionales se comprometieron a reducir las emisiones de carbono en un cincuenta por ciento para el año dos mil treinta.",
+   "transcript": "Tras la reunión, los líderes internacionales se comprometieron a reducir las emisiones de carbono en un cincuenta por ciento para el año dos mil treinta."
+  },
+  {
+   "id": "es-escucha-avanzada-q4",
+   "type": "audio",
+   "themeId": "es-escucha-avanzada",
+   "skill": "es-escucha-avanzada-b",
+   "prompt": "Qual é a postura do falante?",
+   "options": {
+    "A": "Confuso.",
+    "B": "Indiferente.",
+    "C": "Favorável ao plano.",
+    "D": "Contra o plano."
+   },
+   "answer": "C",
+   "explanation": "O falante defende o plano como necessário para modernizar.",
+   "tts": "Aunque muchos critican el nuevo plan urbanístico, creo que es necesario para modernizar nuestra ciudad y mejorar la calidad de vida.",
+   "transcript": "Aunque muchos critican el nuevo plan urbanístico, creo que es necesario para modernizar nuestra ciudad y mejorar la calidad de vida."
+  },
+  {
+   "id": "es-escucha-avanzada-q5",
+   "type": "audio",
+   "themeId": "es-escucha-avanzada",
+   "skill": "es-escucha-avanzada-a",
+   "prompt": "Qual é a mudança?",
+   "options": {
+    "A": "Horário de funcionamento.",
+    "B": "Preço do ingresso.",
+    "C": "Localização.",
+    "D": "Quantidade de exposições."
+   },
+   "answer": "A",
+   "explanation": "A mudança refere-se aos dias e horários de abertura.",
+   "tts": "El museo nacional anunció que, a partir del próximo mes, abrirá sus puertas los domingos por la tarde para atraer a más familias.",
+   "transcript": "El museo nacional anunció que, a partir del próximo mes, abrirá sus puertas los domingos por la tarde para atraer a más familias."
+  },
+  {
+   "id": "es-escucha-avanzada-q6",
+   "type": "audio",
+   "themeId": "es-escucha-avanzada",
+   "skill": "es-escucha-avanzada-b",
+   "prompt": "O que o falante pensa sobre viajar sozinho?",
+   "options": {
+    "A": "É uma boa experiência.",
+    "B": "É difícil planejar.",
+    "C": "É muito perigoso.",
+    "D": "É caro demais."
+   },
+   "answer": "A",
+   "explanation": "O falante recomenda a experiência pelo autoconhecimento.",
+   "tts": "Sinceramente, creo que viajar solo es una experiencia que todos deberían vivir al menos una vez, pues ayuda a conocerse mejor.",
+   "transcript": "Sinceramente, creo que viajar solo es una experiencia que todos deberían vivir al menos una vez, pues ayuda a conocerse mejor."
+  },
+  {
+   "id": "es-escucha-avanzada-q7",
+   "type": "audio",
+   "themeId": "es-escucha-avanzada",
+   "skill": "es-escucha-avanzada-a",
+   "prompt": "O que aconteceu com o time?",
+   "options": {
+    "A": "Empatou o jogo.",
+    "B": "Perdeu a final.",
+    "C": "Cancelou a partida.",
+    "D": "Ganhou o campeonato."
+   },
+   "answer": "B",
+   "explanation": "O texto informa a perda da final.",
+   "tts": "El equipo local perdió la final del campeonato ayer por la noche, a pesar de haber jugado mejor que su adversario durante todo el partido.",
+   "transcript": "El equipo local perdió la final del campeonato ayer por la noche, a pesar de haber jugado mejor que su adversario durante todo el partido."
+  },
+  {
+   "id": "es-escucha-avanzada-q8",
+   "type": "audio",
+   "themeId": "es-escucha-avanzada",
+   "skill": "es-escucha-avanzada-b",
+   "prompt": "Qual é a visão do falante?",
+   "options": {
+    "A": "Alheio à tecnologia.",
+    "B": "Entusiasta da tecnologia.",
+    "C": "Indiferente à tecnologia.",
+    "D": "Crítica ao uso da tecnologia."
+   },
+   "answer": "D",
+   "explanation": "O falante aponta um efeito negativo da tecnologia.",
+   "tts": "Considero que la tecnología ha cambiado nuestra forma de comunicarnos, pero a veces nos hace olvidar las relaciones personales reales.",
+   "transcript": "Considero que la tecnología ha cambiado nuestra forma de comunicarnos, pero a veces nos hace olvidar las relaciones personales reales."
+  },
+  {
+   "id": "es-escucha-avanzada-q9",
+   "type": "audio",
+   "themeId": "es-escucha-avanzada",
+   "skill": "es-escucha-avanzada-a",
+   "prompt": "O que acontecerá com a biblioteca?",
+   "options": {
+    "A": "Mudará de cidade.",
+    "B": "Fechará para reformas.",
+    "C": "Ficará aberta 24h.",
+    "D": "Será vendida."
+   },
+   "answer": "B",
+   "explanation": "A informação é sobre o fechamento para reformas.",
+   "tts": "La biblioteca municipal cerrará por reformas durante los próximos dos meses, tiempo en el que los servicios se trasladarán a un edificio temporal.",
+   "transcript": "La biblioteca municipal cerrará por reformas durante los próximos dos meses, tiempo en el que los servicios se trasladarán a un edificio temporal."
+  },
+  {
+   "id": "es-escucha-avanzada-q10",
+   "type": "audio",
+   "themeId": "es-escucha-avanzada",
+   "skill": "es-escucha-avanzada-b",
+   "prompt": "O falante prefere o quê?",
+   "options": {
+    "A": "Ambiente externo.",
+    "B": "Ambiente tranquilo.",
+    "C": "Ambiente colaborativo.",
+    "D": "Ambiente movimentado."
+   },
+   "answer": "B",
+   "explanation": "O falante expressa preferência por tranquilidade no trabalho.",
+   "tts": "Personalmente, prefiero trabajar en un ambiente tranquilo antes que en una oficina llena de gente, aunque sea menos colaborativo.",
+   "transcript": "Personalmente, prefiero trabajar en un ambiente tranquilo antes que en una oficina llena de gente, aunque sea menos colaborativo."
+  },
+  {
+   "id": "es-escucha-avanzada-q11",
+   "type": "audio",
+   "themeId": "es-escucha-avanzada",
+   "skill": "es-escucha-avanzada-a",
+   "prompt": "Qual é a previsão?",
+   "options": {
+    "A": "Ventos fortes.",
+    "B": "Queda de temperatura.",
+    "C": "Onda de calor.",
+    "D": "Aumento de chuva."
+   },
+   "answer": "B",
+   "explanation": "A previsão é de queda de temperatura.",
+   "tts": "Se espera que la próxima semana las temperaturas bajen drásticamente, por lo que las autoridades recomiendan tomar precauciones con los niños y ancianos.",
+   "transcript": "Se espera que la próxima semana las temperaturas bajen drásticamente, por lo que las autoridades recomiendan tomar precauciones con los niños y ancianos."
+  },
+  {
+   "id": "es-escucha-avanzada-q12",
+   "type": "audio",
+   "themeId": "es-escucha-avanzada",
+   "skill": "es-escucha-avanzada-b",
+   "prompt": "Qual é o valor da leitura?",
+   "options": {
+    "A": "Secundária.",
+    "B": "Fundamental.",
+    "C": "Irrelevante.",
+    "D": "Desnecessária."
+   },
+   "answer": "B",
+   "explanation": "O falante coloca a leitura como fundamental.",
+   "tts": "En mi criterio, la lectura es fundamental para el desarrollo intelectual, por encima de cualquier otro medio digital existente actualmente.",
+   "transcript": "En mi criterio, la lectura es fundamental para el desarrollo intelectual, por encima de cualquier otro medio digital existente actualmente."
+  }
+ ],
+ "skills": [
+  {
+   "id": "es-saludos-a",
+   "themeId": "es-saludos",
+   "name": "Tú ou usted",
+   "tip": "Tú é informal; usted é formal e usa o verbo na 3ª pessoa: ¿Cómo está usted?"
+  },
+  {
+   "id": "es-saludos-b",
+   "themeId": "es-saludos",
+   "name": "Apresentar-se e despedir-se",
+   "tip": "Me llamo..., soy de..., mucho gusto, hasta luego."
+  },
+  {
+   "id": "es-pronunciacion-a",
+   "themeId": "es-pronunciacion",
+   "name": "Consoantes que enganam",
+   "tip": "J (e g antes de e, i) soa como um \"rr\" raspado; ñ é \"nh\"; h é muda; v e b têm o mesmo som."
+  },
+  {
+   "id": "es-pronunciacion-b",
+   "themeId": "es-pronunciacion",
+   "name": "Acentos e sílaba tônica",
+   "tip": "Terminadas em vogal, n ou s: tônica na penúltima. Outras: na última. Fora da regra leva acento."
+  },
+  {
+   "id": "es-numeros-hora-a",
+   "themeId": "es-numeros-hora",
+   "name": "As horas",
+   "tip": "Es la una, mas son las dos, las tres... Y media, y cuarto, menos cuarto."
+  },
+  {
+   "id": "es-numeros-hora-b",
+   "themeId": "es-numeros-hora",
+   "name": "Números, dias e meses",
+   "tip": "Dias e meses com minúscula. El lunes = na segunda. Data: el 5 de mayo."
+  },
+  {
+   "id": "es-presente-a",
+   "themeId": "es-presente",
+   "name": "Verbos regulares",
+   "tip": "-ar: hablo, hablas, habla, hablamos, habláis, hablan. -er: como, comes. -ir: vivo, vives."
+  },
+  {
+   "id": "es-presente-b",
+   "themeId": "es-presente",
+   "name": "Irregulares e mudança de raiz",
+   "tip": "e→ie (quiero), o→ue (puedo), e→i (pido); nosotros não muda. Yo: tengo, hago, voy."
+  },
+  {
+   "id": "es-preterito-perfecto-a",
+   "themeId": "es-preterito-perfecto",
+   "name": "Haber + particípio",
+   "tip": "He, has, ha, hemos, habéis, han + hablado / comido / vivido. Nada entra entre os dois."
+  },
+  {
+   "id": "es-preterito-perfecto-b",
+   "themeId": "es-preterito-perfecto",
+   "name": "Irregulares e marcadores",
+   "tip": "Hecho, dicho, visto, escrito, vuelto, puesto, abierto, roto. Hoy, esta semana, ya, todavía no."
+  },
+  {
+   "id": "es-preterito-indefinido-a",
+   "themeId": "es-preterito-indefinido",
+   "name": "Regulares",
+   "tip": "-ar: hablé, hablaste, habló, hablamos, hablasteis, hablaron. -er/-ir: comí, comiste, comió, comieron."
+  },
+  {
+   "id": "es-preterito-indefinido-b",
+   "themeId": "es-preterito-indefinido",
+   "name": "Irregulares",
+   "tip": "Ser/ir: fui, fuiste, fue. Hacer: hice, hizo. Tener: tuve. Estar: estuve. Decir: dije. Venir: vine."
+  },
+  {
+   "id": "es-preterito-imperfecto-a",
+   "themeId": "es-preterito-imperfecto",
+   "name": "Formas",
+   "tip": "-ar: hablaba, hablábamos. -er/-ir: comía, vivíamos. Irregulares: era, iba, veía."
+  },
+  {
+   "id": "es-preterito-imperfecto-b",
+   "themeId": "es-preterito-imperfecto",
+   "name": "Imperfecto ou indefinido",
+   "tip": "Imperfecto: hábito, descrição, cenário. Indefinido: ação pontual que terminou."
+  },
+  {
+   "id": "es-futuro-condicional-a",
+   "themeId": "es-futuro-condicional",
+   "name": "Planos e Previsões",
+   "tip": "Use ir a + infinitivo para planos imediatos e o futuro simples para previsões ou promessas distantes."
+  },
+  {
+   "id": "es-futuro-condicional-b",
+   "themeId": "es-futuro-condicional",
+   "name": "Cortesia e Hipóteses",
+   "tip": "O condicional simples é ideal para fazer pedidos educados ou expressar o que aconteceria em certas situações."
+  },
+  {
+   "id": "es-imperativo-a",
+   "themeId": "es-imperativo",
+   "name": "Ordens e Conselhos",
+   "tip": "No imperativo afirmativo, a forma de tú geralmente perde o -s do presente; no negativo, usamos o subjuntivo."
+  },
+  {
+   "id": "es-imperativo-b",
+   "themeId": "es-imperativo",
+   "name": "Imperativo com Pronomes",
+   "tip": "Os pronomes ficam grudados no final do verbo no afirmativo (dime) e separados antes do verbo no negativo (no me digas)."
+  },
+  {
+   "id": "es-subjuntivo-presente-a",
+   "themeId": "es-subjuntivo-presente",
+   "name": "Desejos e Possibilidades",
+   "tip": "O subjuntivo é usado após verbos de desejo (querer, esperar) e expressões como ojalá ou quizás."
+  },
+  {
+   "id": "es-subjuntivo-presente-b",
+   "themeId": "es-subjuntivo-presente",
+   "name": "Quando + Futuro",
+   "tip": "Quando falamos de uma ação futura após a conjunção cuando, devemos sempre usar o presente do subjuntivo."
+  },
+  {
+   "id": "es-subjuntivo-imperfecto-a",
+   "themeId": "es-subjuntivo-imperfecto",
+   "name": "Condicionais Improváveis",
+   "tip": "A estrutura Si + Subjuntivo Imperfeito + Condicional serve para falar de hipóteses quase impossíveis ou irreais."
+  },
+  {
+   "id": "es-subjuntivo-imperfecto-b",
+   "themeId": "es-subjuntivo-imperfecto",
+   "name": "Cortesia e Desejos Passados",
+   "tip": "O imperfeito do subjuntivo (quisiera, debieras) pode ser usado para pedidos formais ou conselhos suaves."
+  },
+  {
+   "id": "es-articulos-genero-a",
+   "themeId": "es-articulos-genero",
+   "name": "Heterogenéricos",
+   "tip": "Palavras que terminam em -aje são masculinas (el viaje) e as que terminam em -umbre são femininas (la costumbre)."
+  },
+  {
+   "id": "es-articulos-genero-b",
+   "themeId": "es-articulos-genero",
+   "name": "Cacofonia e Artigo Neutro",
+   "tip": "Usa-se 'el' antes de palavras femininas que começam com 'a' tônico (el agua) para evitar som ruim."
+  },
+  {
+   "id": "es-ser-estar-haber-a",
+   "themeId": "es-ser-estar-haber",
+   "name": "Haber vs Estar",
+   "tip": "Use 'hay' para falar de existência de coisas genéricas e 'está/están' para localizar coisas específicas."
+  },
+  {
+   "id": "es-ser-estar-haber-b",
+   "themeId": "es-ser-estar-haber",
+   "name": "Ser vs Estar",
+   "tip": "Use 'ser' para características permanentes ou identidade e 'estar' para estados temporários ou localização."
+  },
+  {
+   "id": "es-gustar-a",
+   "themeId": "es-gustar",
+   "name": "Concordância do Verbo Gustar",
+   "tip": "O verbo gustar concorda com o que vem depois dele: se for plural, use 'gustan'; se for singular ou verbo, use 'gusta'."
+  },
+  {
+   "id": "es-gustar-b",
+   "themeId": "es-gustar",
+   "name": "Verbos de Sentimento e Dor",
+   "tip": "Verbos como encantar, doler e parecer funcionam exatamente como o gustar, exigindo pronomes (me, te, le...)."
+  },
+  {
+   "id": "es-pronombres-a",
+   "themeId": "es-pronombres",
+   "name": "Posición y formas",
+   "tip": "Os pronomes de objeto vêm antes do verbo conjugado, mas podem ir anexados ao final de infinitivos e gerúndios."
+  },
+  {
+   "id": "es-pronombres-b",
+   "themeId": "es-pronombres",
+   "name": "Combinaciones dobles",
+   "tip": "Quando usamos pronomes de objeto direto e indireto juntos, o indireto vem sempre primeiro e 'le' vira 'se' antes de 'lo/la'."
+  },
+  {
+   "id": "es-por-para-a",
+   "themeId": "es-por-para",
+   "name": "Uso de Por",
+   "tip": "Por indica causa, motivo, lugar aproximado, meio de transporte ou troca."
+  },
+  {
+   "id": "es-por-para-b",
+   "themeId": "es-por-para",
+   "name": "Uso de Para",
+   "tip": "Para indica finalidade, destino, opinião ou prazos determinados."
+  },
+  {
+   "id": "es-comparativos-a",
+   "themeId": "es-comparativos",
+   "name": "Comparativos regulares",
+   "tip": "Use 'más que' para superioridade, 'menos que' para inferioridade e 'tan como' para igualdade."
+  },
+  {
+   "id": "es-comparativos-b",
+   "themeId": "es-comparativos",
+   "name": "Irregulares y superlativos",
+   "tip": "Bom vira 'mejor', ruim vira 'peor', grande vira 'mayor' e pequeno vira 'menor'."
+  },
+  {
+   "id": "es-preposiciones-a",
+   "themeId": "es-preposiciones",
+   "name": "Regencia y la prep. A",
+   "tip": "Use 'a' antes de objetos diretos de pessoa e preste atenção em verbos que pedem preposições específicas."
+  },
+  {
+   "id": "es-preposiciones-b",
+   "themeId": "es-preposiciones",
+   "name": "Lugar y Tiempo",
+   "tip": "Preposições como 'en', 'desde', 'hacia' e 'hasta' definem limites e direções."
+  },
+  {
+   "id": "es-conectores-a",
+   "themeId": "es-conectores",
+   "name": "Oposición y Concesión",
+   "tip": "Use 'sin embargo' para contraste forte e 'aunque' para indicar uma concessão."
+  },
+  {
+   "id": "es-conectores-b",
+   "themeId": "es-conectores",
+   "name": "Consecuencia y Adición",
+   "tip": "Use 'por lo tanto' para conclusões e 'además' para adicionar informações."
+  },
+  {
+   "id": "es-falsos-amigos-a",
+   "themeId": "es-falsos-amigos",
+   "name": "Mesa y Comida",
+   "tip": "Cuidado ao pedir comida: 'vaso' é copo, 'copa' é taça e 'exquisito' é muito gostoso."
+  },
+  {
+   "id": "es-falsos-amigos-b",
+   "themeId": "es-falsos-amigos",
+   "name": "Social y Trabajo",
+   "tip": "No trabalho e vida social, 'apellido' é sobrenome e 'embarazada' significa grávida."
+  },
+  {
+   "id": "es-familia-casa-a",
+   "themeId": "es-familia-casa",
+   "name": "Membros da Família",
+   "tip": "Cuidado com 'padres' (pais) e 'parientes' (parentes em geral)."
+  },
+  {
+   "id": "es-familia-casa-b",
+   "themeId": "es-familia-casa",
+   "name": "A Casa e Móveis",
+   "tip": "Conheça os cômodos como 'cocina', 'baño' e 'dormitorio' e móveis básicos."
+  },
+  {
+   "id": "es-comida-restaurante-a",
+   "themeId": "es-comida-restaurante",
+   "name": "Alimentos e refeições",
+   "tip": "Desayuno, almuerzo / comida, merienda, cena. Pollo, pescado, verduras, huevo."
+  },
+  {
+   "id": "es-comida-restaurante-b",
+   "themeId": "es-comida-restaurante",
+   "name": "No restaurante",
+   "tip": "La carta, el camarero, la cuenta, la propina. Quería..., ¿me trae...?"
+  },
+  {
+   "id": "es-viajes-ciudad-a",
+   "themeId": "es-viajes-ciudad",
+   "name": "Direções e transporte",
+   "tip": "Gire a la derecha / izquierda, siga todo recto, coger o tomar el metro, la parada."
+  },
+  {
+   "id": "es-viajes-ciudad-b",
+   "themeId": "es-viajes-ciudad",
+   "name": "Hotel e aeroporto",
+   "tip": "Reserva, habitación doble, equipaje, vuelo, retraso, tarjeta de embarque."
+  },
+  {
+   "id": "es-trabajo-estudios-a",
+   "themeId": "es-trabajo-estudios",
+   "name": "Profissões e trabalho",
+   "tip": "Sem artigo: soy médico. Com qualidade, com artigo: es un buen médico."
+  },
+  {
+   "id": "es-trabajo-estudios-b",
+   "themeId": "es-trabajo-estudios",
+   "name": "Estudos e entrevista",
+   "tip": "Carrera, asignatura, beca, aprobar, suspender, currículum, entrevista."
+  },
+  {
+   "id": "es-expresiones-a",
+   "themeId": "es-expresiones",
+   "name": "Expressões clássicas",
+   "tip": "Tomar el pelo, meter la pata, estar en las nubes, ser pan comido."
+  },
+  {
+   "id": "es-expresiones-b",
+   "themeId": "es-expresiones",
+   "name": "Fala do dia a dia",
+   "tip": "Ponerse las pilas, dar igual, echar de menos, tener ganas de, no pasa nada."
+  },
+  {
+   "id": "es-lectura-a",
+   "themeId": "es-lectura",
+   "name": "Ideia central e detalhe",
+   "tip": "Leia primeiro a pergunta; a ideia central costuma estar na primeira ou na última frase."
+  },
+  {
+   "id": "es-lectura-b",
+   "themeId": "es-lectura",
+   "name": "Inferência e vocabulário",
+   "tip": "O que o texto sugere sem dizer; o sentido da palavra pelo contexto."
+  },
+  {
+   "id": "es-escucha-cotidiana-a",
+   "themeId": "es-escucha-cotidiana",
+   "name": "Situações de rua",
+   "tip": "Atenção às informações de tempo e lugar."
+  },
+  {
+   "id": "es-escucha-cotidiana-b",
+   "themeId": "es-escucha-cotidiana",
+   "name": "Pedidos e informações",
+   "tip": "Ouça os verbos de ação para entender o objetivo."
+  },
+  {
+   "id": "es-escucha-avanzada-a",
+   "themeId": "es-escucha-avanzada",
+   "name": "Notícias e fatos",
+   "tip": "Identifique o tema principal e os atores envolvidos."
+  },
+  {
+   "id": "es-escucha-avanzada-b",
+   "themeId": "es-escucha-avanzada",
+   "name": "Opiniões e relatos",
+   "tip": "Tente distinguir fatos de opiniões pessoais dos falantes."
+  }
+ ],
+ "groups": [
+  {
+   "id": "primeiros",
+   "name": "Primeiros passos"
+  },
+  {
+   "id": "tempos",
+   "name": "Tempos verbais"
+  },
+  {
+   "id": "gramatica",
+   "name": "Estruturas gramaticais"
+  },
+  {
+   "id": "vocabulario",
+   "name": "Palavras e vocabulário"
+  },
+  {
+   "id": "leitura",
+   "name": "Leitura para o vestibular"
+  },
+  {
+   "id": "midia",
+   "name": "Ouvir e assistir"
+  }
+ ]
+}

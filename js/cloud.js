@@ -214,7 +214,7 @@
   });
 
   Object.assign(cloud, {
-    init, register, login, logout, rename, loadBoard, leaderboard, flush,
+    init, register, login, logout, rename, widget: method => call("widget", { method }), loadBoard, leaderboard, flush,
     isSignedIn: () => cloud.status === "signed",
     hasServer: () => cloud.status === "guest" || cloud.status === "signed",
     canSave: () => cloud.status === "signed",

@@ -1,0 +1,1644 @@
+{
+ "version": 1,
+ "lang": "en",
+ "items": [
+  {
+   "id": "x-en-a1-gram-1",
+   "level": "A1",
+   "skill": "gram",
+   "prompt": "Complete a frase com o verbo correto: I ____ a student.",
+   "options": [
+    "are",
+    "am",
+    "be",
+    "is"
+   ],
+   "answer": 1,
+   "explanation": "O sujeito I requer a conjugação am no presente do verbo to be."
+  },
+  {
+   "id": "x-en-a1-gram-2",
+   "level": "A1",
+   "skill": "gram",
+   "prompt": "Qual é a forma correta do plural: One dog, two ____.",
+   "options": [
+    "dogies",
+    "doges",
+    "doggies",
+    "dogs"
+   ],
+   "answer": 3,
+   "explanation": "O plural regular de dog acrescenta apenas s."
+  },
+  {
+   "id": "x-en-a1-gram-3",
+   "level": "A1",
+   "skill": "gram",
+   "prompt": "Escolha a preposição adequada: The book is ____ the table.",
+   "options": [
+    "to",
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": 1,
+   "explanation": "Utilizamos on para indicar posição em cima de superfícies."
+  },
+  {
+   "id": "x-en-a1-gram-4",
+   "level": "A1",
+   "skill": "gram",
+   "prompt": "Selecione o artigo correto: She is ____ doctor.",
+   "options": [
+    "one",
+    "a",
+    "the",
+    "an"
+   ],
+   "answer": 1,
+   "explanation": "Usamos o artigo a antes de palavras que iniciam com som de consoante."
+  },
+  {
+   "id": "x-en-a1-vocab-1",
+   "level": "A1",
+   "skill": "vocab",
+   "prompt": "Qual destes é um dia da semana: Monday, Tuesday, ____.",
+   "options": [
+    "Spring",
+    "Ten",
+    "Wednesday",
+    "January"
+   ],
+   "answer": 2,
+   "explanation": "Wednesday é o nome de um dia da semana."
+  },
+  {
+   "id": "x-en-a1-vocab-2",
+   "level": "A1",
+   "skill": "vocab",
+   "prompt": "Qual número vem depois de quatro: Four, ____.",
+   "options": [
+    "double",
+    "first",
+    "sixteen",
+    "five"
+   ],
+   "answer": 3,
+   "explanation": "Five é o número seguinte a four."
+  },
+  {
+   "id": "x-en-a1-vocab-3",
+   "level": "A1",
+   "skill": "vocab",
+   "prompt": "Como chamamos o filho do seu irmão: My brother's son is my ____.",
+   "options": [
+    "cousin",
+    "nephew",
+    "uncle",
+    "niece"
+   ],
+   "answer": 1,
+   "explanation": "Nephew é a tradução de sobrinho."
+  },
+  {
+   "id": "x-en-a1-vocab-4",
+   "level": "A1",
+   "skill": "vocab",
+   "prompt": "Qual destas é uma cor: Red, blue, ____.",
+   "options": [
+    "green",
+    "apple",
+    "table",
+    "chair"
+   ],
+   "answer": 0,
+   "explanation": "Green é uma categoria de cor."
+  },
+  {
+   "id": "x-en-a1-read-1",
+   "level": "A1",
+   "skill": "read",
+   "prompt": "Quem é o autor do texto?",
+   "text": "Hi, I am Sam. I live in London. I have one cat. My cat is small and white.",
+   "options": [
+    "Bob",
+    "London",
+    "Sam",
+    "Cat"
+   ],
+   "answer": 2,
+   "explanation": "O texto afirma explicitamente que o autor é Sam."
+  },
+  {
+   "id": "x-en-a1-read-2",
+   "level": "A1",
+   "skill": "read",
+   "prompt": "Quantas janelas há na sala?",
+   "text": "This is my house. It is big and blue. There are three windows in the living room.",
+   "options": [
+    "three",
+    "zero",
+    "four",
+    "two"
+   ],
+   "answer": 0,
+   "explanation": "O texto menciona que existem três janelas na sala."
+  },
+  {
+   "id": "x-en-a1-read-3",
+   "level": "A1",
+   "skill": "read",
+   "prompt": "Qual é a fruta favorita do narrador?",
+   "text": "I like fruit. Apples are my favorite. I eat an apple every morning for breakfast.",
+   "options": [
+    "Grapes",
+    "Bananas",
+    "Apples",
+    "Oranges"
+   ],
+   "answer": 2,
+   "explanation": "O narrador diz que maçãs são suas favoritas."
+  },
+  {
+   "id": "x-en-a1-read-4",
+   "level": "A1",
+   "skill": "read",
+   "prompt": "Quando Ana joga futebol?",
+   "text": "My friend Ana is very nice. She likes to play soccer. She plays every Sunday with us.",
+   "options": [
+    "Saturday",
+    "Monday",
+    "Friday",
+    "Sunday"
+   ],
+   "answer": 3,
+   "explanation": "O texto diz que ela joga todo domingo."
+  },
+  {
+   "id": "x-en-a1-listen-1",
+   "level": "A1",
+   "skill": "listen",
+   "prompt": "Qual é a idade mencionada?",
+   "tts": "My name is John and I am ten years old.",
+   "options": [
+    "two",
+    "ten",
+    "twenty",
+    "twelve"
+   ],
+   "answer": 1,
+   "explanation": "O falante diz que tem dez anos."
+  },
+  {
+   "id": "x-en-a1-listen-2",
+   "level": "A1",
+   "skill": "listen",
+   "prompt": "Quantos cachorros ele tem?",
+   "tts": "I have two dogs at home.",
+   "options": [
+    "four",
+    "two",
+    "three",
+    "one"
+   ],
+   "answer": 1,
+   "explanation": "O áudio afirma que ele tem dois cachorros."
+  },
+  {
+   "id": "x-en-a1-listen-3",
+   "level": "A1",
+   "skill": "listen",
+   "prompt": "Qual é a condição do tempo?",
+   "tts": "It is raining outside right now.",
+   "options": [
+    "raining",
+    "sunny",
+    "windy",
+    "cloudy"
+   ],
+   "answer": 0,
+   "explanation": "O falante descreve que está chovendo."
+  },
+  {
+   "id": "x-en-a1-listen-4",
+   "level": "A1",
+   "skill": "listen",
+   "prompt": "O que a pessoa pediu para abrir?",
+   "tts": "Please open the door for me.",
+   "options": [
+    "book",
+    "box",
+    "door",
+    "window"
+   ],
+   "answer": 2,
+   "explanation": "O pedido foi para abrir a porta."
+  },
+  {
+   "id": "x-en-a1-write-1",
+   "level": "A1",
+   "skill": "write",
+   "prompt": "Traduza: Ela é minha irmã.",
+   "accept": [
+    "She is my sister"
+   ],
+   "explanation": "A estrutura correta é sujeito, verbo to be e substantivo."
+  },
+  {
+   "id": "x-en-a1-write-2",
+   "level": "A1",
+   "skill": "write",
+   "prompt": "Complete: I ____ to school.",
+   "accept": [
+    "go",
+    "walk",
+    "travel"
+   ],
+   "explanation": "O verbo deve concordar com I no presente."
+  },
+  {
+   "id": "x-en-a1-write-3",
+   "level": "A1",
+   "skill": "write",
+   "prompt": "Traduza: Eu gosto de café.",
+   "accept": [
+    "I like coffee"
+   ],
+   "explanation": "A frase simples de preferência utiliza o verbo like."
+  },
+  {
+   "id": "x-en-a1-write-4",
+   "level": "A1",
+   "skill": "write",
+   "prompt": "Complete: Where ____ you from?",
+   "accept": [
+    "are"
+   ],
+   "explanation": "O sujeito you exige o verbo are."
+  },
+  {
+   "id": "x-en-a2-gram-1",
+   "level": "A2",
+   "skill": "gram",
+   "prompt": "Escolha o passado correto: She ____ to the park yesterday.",
+   "options": [
+    "goes",
+    "going",
+    "went",
+    "go"
+   ],
+   "answer": 2,
+   "explanation": "O verbo to go no passado simples é went."
+  },
+  {
+   "id": "x-en-a2-gram-2",
+   "level": "A2",
+   "skill": "gram",
+   "prompt": "Complete com o comparativo: This car is ____ than that one.",
+   "options": [
+    "most fast",
+    "fastest",
+    "more fast",
+    "faster"
+   ],
+   "answer": 3,
+   "explanation": "Adjetivos curtos recebem er para o comparativo."
+  },
+  {
+   "id": "x-en-a2-gram-3",
+   "level": "A2",
+   "skill": "gram",
+   "prompt": "Use o presente contínuo: Look, they ____ now.",
+   "options": [
+    "ran",
+    "run",
+    "runs",
+    "are running"
+   ],
+   "answer": 3,
+   "explanation": "Ações ocorrendo agora pedem o presente contínuo."
+  },
+  {
+   "id": "x-en-a2-gram-4",
+   "level": "A2",
+   "skill": "gram",
+   "prompt": "Complete com o modal: You ____ eat your vegetables.",
+   "options": [
+    "should to",
+    "should",
+    "can to",
+    "must to"
+   ],
+   "answer": 1,
+   "explanation": "O modal should é seguido pelo verbo sem to."
+  },
+  {
+   "id": "x-en-a2-vocab-1",
+   "level": "A2",
+   "skill": "vocab",
+   "prompt": "O oposto de quente é ____.",
+   "options": [
+    "big",
+    "fast",
+    "warm",
+    "cold"
+   ],
+   "answer": 3,
+   "explanation": "Cold é o adjetivo para frio ou o oposto de quente."
+  },
+  {
+   "id": "x-en-a2-vocab-2",
+   "level": "A2",
+   "skill": "vocab",
+   "prompt": "Local onde compramos comida: ____.",
+   "options": [
+    "supermarket",
+    "station",
+    "school",
+    "bank"
+   ],
+   "answer": 0,
+   "explanation": "Supermercado é o local para comprar comida."
+  },
+  {
+   "id": "x-en-a2-vocab-3",
+   "level": "A2",
+   "skill": "vocab",
+   "prompt": "Pessoa que ensina alunos: ____.",
+   "options": [
+    "student",
+    "driver",
+    "teacher",
+    "doctor"
+   ],
+   "answer": 2,
+   "explanation": "Professor é a tradução de teacher."
+  },
+  {
+   "id": "x-en-a2-vocab-4",
+   "level": "A2",
+   "skill": "vocab",
+   "prompt": "O oposto de fácil é ____.",
+   "options": [
+    "difficult",
+    "heavy",
+    "simple",
+    "hard"
+   ],
+   "answer": 0,
+   "explanation": "Difficult significa difícil."
+  },
+  {
+   "id": "x-en-a2-read-1",
+   "level": "A2",
+   "skill": "read",
+   "prompt": "Como estava a água?",
+   "text": "I went to the beach. The water was very blue. I saw many fish there. It was a beautiful day and I felt very happy.",
+   "options": [
+    "red",
+    "blue",
+    "cold",
+    "dark"
+   ],
+   "answer": 1,
+   "explanation": "O texto descreve a água como muito azul."
+  },
+  {
+   "id": "x-en-a2-read-2",
+   "level": "A2",
+   "skill": "read",
+   "prompt": "O que você deve fazer antes do forno?",
+   "text": "To bake a cake, you need flour, eggs, and sugar. Mix them well in a bowl. Then put it in the oven for thirty minutes.",
+   "options": [
+    "cool it",
+    "mix well",
+    "eat it",
+    "buy eggs"
+   ],
+   "answer": 1,
+   "explanation": "O texto instrui a misturar bem antes de colocar no forno."
+  },
+  {
+   "id": "x-en-a2-read-3",
+   "level": "A2",
+   "skill": "read",
+   "prompt": "Onde ele achou o celular?",
+   "text": "Yesterday, my brother lost his phone. He looked everywhere, but he could not find it. Finally, he checked his car and found it under the seat.",
+   "options": [
+    "in the kitchen",
+    "at school",
+    "in his bag",
+    "under the seat"
+   ],
+   "answer": 3,
+   "explanation": "O texto afirma que encontrou sob o assento do carro."
+  },
+  {
+   "id": "x-en-a2-read-4",
+   "level": "A2",
+   "skill": "read",
+   "prompt": "Por que levarão roupas quentes?",
+   "text": "Next week, we are going on a trip to the mountains. We will take warm clothes because it will be cold there. We want to climb.",
+   "options": [
+    "it is raining",
+    "they like fashion",
+    "they are going to the beach",
+    "it will be cold"
+   ],
+   "answer": 3,
+   "explanation": "Levarão roupas quentes porque estará frio."
+  },
+  {
+   "id": "x-en-a2-listen-1",
+   "level": "A2",
+   "skill": "listen",
+   "prompt": "O que a pessoa está perguntando?",
+   "tts": "Where are you going now?",
+   "options": [
+    "name",
+    "direction",
+    "age",
+    "time"
+   ],
+   "answer": 1,
+   "explanation": "Onde está indo refere-se a uma direção."
+  },
+  {
+   "id": "x-en-a2-listen-2",
+   "level": "A2",
+   "skill": "listen",
+   "prompt": "Quando a pessoa levanta?",
+   "tts": "I usually get up at seven in the morning.",
+   "options": [
+    "eight",
+    "ten",
+    "seven",
+    "nine"
+   ],
+   "answer": 2,
+   "explanation": "O áudio menciona sete horas."
+  },
+  {
+   "id": "x-en-a2-listen-3",
+   "level": "A2",
+   "skill": "listen",
+   "prompt": "Qual é o pedido?",
+   "tts": "Can you help me with this heavy box?",
+   "options": [
+    "help",
+    "reading",
+    "playing",
+    "cooking"
+   ],
+   "answer": 0,
+   "explanation": "O pedido é por ajuda."
+  },
+  {
+   "id": "x-en-a2-listen-4",
+   "level": "A2",
+   "skill": "listen",
+   "prompt": "Como a pessoa se sente?",
+   "tts": "I am so excited about the party tonight.",
+   "options": [
+    "bored",
+    "angry",
+    "tired",
+    "excited"
+   ],
+   "answer": 3,
+   "explanation": "A pessoa expressa animação."
+  },
+  {
+   "id": "x-en-a2-write-1",
+   "level": "A2",
+   "skill": "write",
+   "prompt": "Complete: I like ____ soccer on Sundays.",
+   "accept": [
+    "playing"
+   ],
+   "explanation": "O verbo like é seguido por gerúndio ou infinitivo."
+  },
+  {
+   "id": "x-en-a2-write-2",
+   "level": "A2",
+   "skill": "write",
+   "prompt": "Traduza: Eu vi um filme ontem.",
+   "accept": [
+    "I saw a movie yesterday"
+   ],
+   "explanation": "Verbo no passado simples."
+  },
+  {
+   "id": "x-en-a2-write-3",
+   "level": "A2",
+   "skill": "write",
+   "prompt": "Complete: She doesn't ____ meat.",
+   "accept": [
+    "eat"
+   ],
+   "explanation": "Verbos após auxiliares no presente permanecem na forma base."
+  },
+  {
+   "id": "x-en-a2-write-4",
+   "level": "A2",
+   "skill": "write",
+   "prompt": "Reescreva: My father is taller than me.",
+   "accept": [
+    "I am shorter than my father"
+   ],
+   "explanation": "Uso de adjetivos opostos."
+  },
+  {
+   "id": "x-en-b1-gram-1",
+   "level": "B1",
+   "skill": "gram",
+   "prompt": "Complete a condicional: If I ____ more time, I would travel.",
+   "options": [
+    "have",
+    "has",
+    "had",
+    "would have"
+   ],
+   "answer": 2,
+   "explanation": "A segunda condicional usa o passado simples na cláusula If."
+  },
+  {
+   "id": "x-en-b1-gram-2",
+   "level": "B1",
+   "skill": "gram",
+   "prompt": "Complete com o tempo perfeito: I ____ working here for years.",
+   "options": [
+    "was",
+    "have been",
+    "will be",
+    "am"
+   ],
+   "answer": 1,
+   "explanation": "Present perfect continuous indica uma ação que começou no passado e continua."
+  },
+  {
+   "id": "x-en-b1-gram-3",
+   "level": "B1",
+   "skill": "gram",
+   "prompt": "Transforme em voz passiva: They built the house.",
+   "options": [
+    "The house was built by them",
+    "The house builds",
+    "The house was build",
+    "The house is built"
+   ],
+   "answer": 0,
+   "explanation": "A voz passiva mantém o tempo do verbo principal."
+  },
+  {
+   "id": "x-en-b1-gram-4",
+   "level": "B1",
+   "skill": "gram",
+   "prompt": "Complete com o relativo: The man ____ I met is my boss.",
+   "options": [
+    "whose",
+    "who",
+    "whom",
+    "which"
+   ],
+   "answer": 2,
+   "explanation": "Whom é usado como objeto de um verbo em cláusulas relativas."
+  },
+  {
+   "id": "x-en-b1-vocab-1",
+   "level": "B1",
+   "skill": "vocab",
+   "prompt": "Alcançar algo difícil é ____.",
+   "options": [
+    "fail",
+    "stop",
+    "wait",
+    "succeed"
+   ],
+   "answer": 3,
+   "explanation": "Succeed é o verbo para obter sucesso."
+  },
+  {
+   "id": "x-en-b1-vocab-2",
+   "level": "B1",
+   "skill": "vocab",
+   "prompt": "Alguém que nunca mente é ____.",
+   "options": [
+    "lazy",
+    "angry",
+    "noisy",
+    "honest"
+   ],
+   "answer": 3,
+   "explanation": "Honest descreve alguém sincero."
+  },
+  {
+   "id": "x-en-b1-vocab-3",
+   "level": "B1",
+   "skill": "vocab",
+   "prompt": "Um sinônimo de importante é ____.",
+   "options": [
+    "small",
+    "easy",
+    "essential",
+    "weak"
+   ],
+   "answer": 2,
+   "explanation": "Essential significa algo fundamental ou crucial."
+  },
+  {
+   "id": "x-en-b1-vocab-4",
+   "level": "B1",
+   "skill": "vocab",
+   "prompt": "O que você faz antes de dormir: ____.",
+   "options": [
+    "drive",
+    "work",
+    "relax",
+    "run"
+   ],
+   "answer": 2,
+   "explanation": "Relaxar é comum antes de dormir."
+  },
+  {
+   "id": "x-en-b1-read-1",
+   "level": "B1",
+   "skill": "read",
+   "prompt": "Qual a ameaça às cidades costeiras?",
+   "text": "Climate change is affecting our planet. Glaciers are melting rapidly, causing sea levels to rise. Coastal cities are now facing serious threats of flooding. Scientists urge governments to reduce emissions immediately to prevent further damage to our delicate ecosystems and ensure a safer future for everyone.",
+   "options": [
+    "migration",
+    "flooding",
+    "pollution",
+    "heat"
+   ],
+   "answer": 1,
+   "explanation": "O texto menciona inundações como ameaça."
+  },
+  {
+   "id": "x-en-b1-read-2",
+   "level": "B1",
+   "skill": "read",
+   "prompt": "Qual é a principal vantagem do trabalho remoto?",
+   "text": "Remote work has become very popular. It offers flexibility, allowing people to balance their professional and personal lives. However, some find it hard to separate home life from work tasks, leading to longer hours and increased stress. Companies are now looking for better ways to support their staff.",
+   "options": [
+    "flexibility",
+    "less work",
+    "more stress",
+    "longer hours"
+   ],
+   "answer": 0,
+   "explanation": "Flexibilidade é apontada como a vantagem."
+  },
+  {
+   "id": "x-en-b1-read-3",
+   "level": "B1",
+   "skill": "read",
+   "prompt": "Qual é um dos benefícios da leitura?",
+   "text": "Reading books is a great hobby. It helps improve vocabulary and reduces stress. Fiction stories take us to different worlds, while non-fiction books provide knowledge about history, science, or technology. Many people find it easier to focus on paper books than on electronic screens.",
+   "options": [
+    "reduced stress",
+    "more work",
+    "less knowledge",
+    "increased noise"
+   ],
+   "answer": 0,
+   "explanation": "Redução do estresse é citada como benefício."
+  },
+  {
+   "id": "x-en-b1-read-4",
+   "level": "B1",
+   "skill": "read",
+   "prompt": "Qual é o efeito de viajar para o exterior?",
+   "text": "Traveling abroad can be an eye-opening experience. It allows people to immerse themselves in new cultures, taste exotic food, and learn about different traditions. Although planning can be time-consuming, the memories made often last a lifetime. It is a fantastic way to broaden one's perspective on the world.",
+   "options": [
+    "limits knowledge",
+    "broadens perspective",
+    "reduces memories",
+    "wastes time"
+   ],
+   "answer": 1,
+   "explanation": "Viajar amplia a perspectiva do indivíduo."
+  },
+  {
+   "id": "x-en-b1-listen-1",
+   "level": "B1",
+   "skill": "listen",
+   "prompt": "Há quanto tempo ele trabalha lá?",
+   "tts": "I have been working at this company for five years.",
+   "options": [
+    "never",
+    "five years",
+    "ten years",
+    "one year"
+   ],
+   "answer": 1,
+   "explanation": "O tempo mencionado é cinco anos."
+  },
+  {
+   "id": "x-en-b1-listen-2",
+   "level": "B1",
+   "skill": "listen",
+   "prompt": "O que a pessoa sugere?",
+   "tts": "I think we should reconsider our decision regarding the new project.",
+   "options": [
+    "acceptance",
+    "rejection",
+    "reconsideration",
+    "delay"
+   ],
+   "answer": 2,
+   "explanation": "A sugestão é reconsiderar a decisão."
+  },
+  {
+   "id": "x-en-b1-listen-3",
+   "level": "B1",
+   "skill": "listen",
+   "prompt": "O que aconteceu com o jogo?",
+   "tts": "Despite the heavy rain, the soccer match continued until the end.",
+   "options": [
+    "stopped",
+    "cancelled",
+    "postponed",
+    "continued"
+   ],
+   "answer": 3,
+   "explanation": "O jogo continuou apesar da chuva."
+  },
+  {
+   "id": "x-en-b1-listen-4",
+   "level": "B1",
+   "skill": "listen",
+   "prompt": "O que ela prometeu?",
+   "tts": "She promised to call me as soon as she arrived home.",
+   "options": [
+    "visit",
+    "write",
+    "call",
+    "text"
+   ],
+   "answer": 2,
+   "explanation": "A promessa foi de ligar."
+  },
+  {
+   "id": "x-en-b1-write-1",
+   "level": "B1",
+   "skill": "write",
+   "prompt": "Reescreva: They have just arrived.",
+   "accept": [
+    "They have already arrived"
+   ],
+   "explanation": "Uso de already em contextos similares."
+  },
+  {
+   "id": "x-en-b1-write-2",
+   "level": "B1",
+   "skill": "write",
+   "prompt": "Complete: I am looking forward ____ you.",
+   "accept": [
+    "to meeting"
+   ],
+   "explanation": "A expressão look forward to pede o gerúndio."
+  },
+  {
+   "id": "x-en-b1-write-3",
+   "level": "B1",
+   "skill": "write",
+   "prompt": "Traduza: Eu costumava brincar aqui.",
+   "accept": [
+    "I used to play here"
+   ],
+   "explanation": "Estrutura para hábitos passados."
+  },
+  {
+   "id": "x-en-b1-write-4",
+   "level": "B1",
+   "skill": "write",
+   "prompt": "Reescreva: This is the best book.",
+   "accept": [
+    "I have never read a better book"
+   ],
+   "explanation": "Expressão de superlativo."
+  },
+  {
+   "id": "x-en-b2-gram-1",
+   "level": "B2",
+   "skill": "gram",
+   "prompt": "Complete a sentença com a forma verbal correta: 'If she ____ harder, she would have passed the exam.'",
+   "options": [
+    "had studied",
+    "studied",
+    "has studied",
+    "would study"
+   ],
+   "answer": 0,
+   "explanation": "Trata-se de uma condicional de terceiro tipo (third conditional), que expressa uma situação hipotética no passado, exigindo o past perfect na oração com if."
+  },
+  {
+   "id": "x-en-b2-gram-2",
+   "level": "B2",
+   "skill": "gram",
+   "prompt": "Selecione a opção que melhor preenche a lacuna: 'Despite ____, we managed to finish the project on time.'",
+   "options": [
+    "we had little time",
+    "to have little time",
+    "having little time",
+    "we have little time"
+   ],
+   "answer": 2,
+   "explanation": "Após a preposição 'despite', deve-se utilizar um substantivo ou uma forma em -ing (gerúndio), não uma oração completa."
+  },
+  {
+   "id": "x-en-b2-gram-3",
+   "level": "B2",
+   "skill": "gram",
+   "prompt": "Escolha a alternativa correta para a estrutura passiva: 'The report ____ by the committee by tomorrow morning.'",
+   "options": [
+    "will have been reviewed",
+    "is reviewed",
+    "will review",
+    "was reviewed"
+   ],
+   "answer": 0,
+   "explanation": "Para indicar que uma ação será concluída em um ponto futuro, utilizamos o future perfect passive."
+  },
+  {
+   "id": "x-en-b2-gram-4",
+   "level": "B2",
+   "skill": "gram",
+   "prompt": "Complete a frase com o relativo correto: 'The person ____ phone you answered is my boss.'",
+   "options": [
+    "which",
+    "who",
+    "whom",
+    "whose"
+   ],
+   "answer": 3,
+   "explanation": "'Whose' é o pronome relativo utilizado para indicar posse ou relação de pertencimento."
+  },
+  {
+   "id": "x-en-b2-vocab-1",
+   "level": "B2",
+   "skill": "vocab",
+   "prompt": "Qual palavra preenche adequadamente a lacuna? 'The new policy aims to ____ the company's commitment to sustainability.'",
+   "options": [
+    "underestimate",
+    "underscore",
+    "undergo",
+    "undermine"
+   ],
+   "answer": 1,
+   "explanation": "'Underscore' significa enfatizar ou ressaltar algo, fazendo sentido no contexto de demonstrar compromisso."
+  },
+  {
+   "id": "x-en-b2-vocab-2",
+   "level": "B2",
+   "skill": "vocab",
+   "prompt": "Qual phrasal verb substitui 'postponed' corretamente? 'The meeting was ____ until next week.'",
+   "options": [
+    "put up",
+    "put out",
+    "put away",
+    "put off"
+   ],
+   "answer": 3,
+   "explanation": "'Put off' é um phrasal verb comum para indicar adiar ou postergar um evento."
+  },
+  {
+   "id": "x-en-b2-vocab-3",
+   "level": "B2",
+   "skill": "vocab",
+   "prompt": "Complete a frase: 'The sudden change in leadership caused quite a ____ among the staff.'",
+   "options": [
+    "stir",
+    "breeze",
+    "storm",
+    "gale"
+   ],
+   "answer": 0,
+   "explanation": "'Cause a stir' é uma expressão idiomática que significa causar alvoroço ou interesse inesperado."
+  },
+  {
+   "id": "x-en-b2-vocab-4",
+   "level": "B2",
+   "skill": "vocab",
+   "prompt": "Escolha o adjetivo que melhor descreve alguém com habilidades variadas: 'She is a ____ talent, capable of handling design and coding.'",
+   "options": [
+    "volatile",
+    "vulnerable",
+    "vigorous",
+    "versatile"
+   ],
+   "answer": 3,
+   "explanation": "'Versatile' descreve alguém que se adapta facilmente ou possui várias habilidades."
+  },
+  {
+   "id": "x-en-b2-read-1",
+   "level": "B2",
+   "skill": "read",
+   "prompt": "Qual é o desafio mencionado para os gerentes?",
+   "text": "Remote work has significantly altered corporate dynamics. While many employees value the flexibility of working from home, managers often struggle to maintain team cohesion without physical proximity. Companies are now experimenting with hybrid models that balance individual autonomy with the necessity of collaborative interaction.",
+   "options": [
+    "Aumentar a produtividade individual",
+    "Manter a coesão da equipe",
+    "Reduzir os custos de escritório",
+    "Implementar modelos híbridos"
+   ],
+   "answer": 1,
+   "explanation": "O texto afirma explicitamente que os gerentes lutam para manter a coesão da equipe sem proximidade física."
+  },
+  {
+   "id": "x-en-b2-read-2",
+   "level": "B2",
+   "skill": "read",
+   "prompt": "Qual o foco da nova exposição?",
+   "text": "The local museum has announced a new exhibition featuring artifacts from the 18th century. It aims to highlight the daily lives of tradespeople rather than the elite class. Curators spent years sourcing items from private collections to ensure an authentic experience for visitors.",
+   "options": [
+    "A vida cotidiana de comerciantes",
+    "Coleções particulares de arte",
+    "Artefatos de luxo do século 19",
+    "A história da classe alta"
+   ],
+   "answer": 0,
+   "explanation": "O texto indica que a exposição visa destacar a vida diária dos comerciantes (tradespeople)."
+  },
+  {
+   "id": "x-en-b2-read-3",
+   "level": "B2",
+   "skill": "read",
+   "prompt": "O que as empresas de logística esperam com o uso de IA?",
+   "text": "Rising fuel costs have forced logistics companies to rethink their delivery routes. By using AI-driven software, they can now optimize paths to consume less fuel. This transition, although initially expensive to implement, is expected to yield substantial long-term savings for the industry.",
+   "options": [
+    "Aumento imediato de custos",
+    "Rotas mais longas para entrega",
+    "Economias a longo prazo",
+    "Redução da qualidade do serviço"
+   ],
+   "answer": 2,
+   "explanation": "O texto prevê que a transição gerará economias substanciais a longo prazo."
+  },
+  {
+   "id": "x-en-b2-read-4",
+   "level": "B2",
+   "skill": "read",
+   "prompt": "Qual é um dos benefícios da jardinagem urbana mencionado?",
+   "text": "Urban gardening is gaining popularity in metropolitan areas where green spaces are scarce. Many residents use balconies or rooftops to grow herbs and vegetables. This trend not only provides fresh produce but also helps mitigate the 'urban heat island' effect by increasing vegetation in concrete jungles.",
+   "options": [
+    "Aumentar o preço dos imóveis",
+    "Reduzir o consumo de água",
+    "Mitigar o efeito de ilha de calor",
+    "Substituir parques públicos"
+   ],
+   "answer": 2,
+   "explanation": "O texto menciona que a vegetação ajuda a mitigar o efeito de ilha de calor nas cidades."
+  },
+  {
+   "id": "x-en-b2-listen-1",
+   "level": "B2",
+   "skill": "listen",
+   "prompt": "O que o falante informa sobre o trem?",
+   "tts": "The train will be delayed by about twenty minutes due to technical issues. We apologize for any inconvenience this may cause to your journey.",
+   "options": [
+    "Chegará adiantado",
+    "Haverá um atraso",
+    "Foi cancelado",
+    "A rota foi alterada"
+   ],
+   "answer": 1,
+   "explanation": "O texto menciona claramente que o trem sofrerá um atraso (delayed)."
+  },
+  {
+   "id": "x-en-b2-listen-2",
+   "level": "B2",
+   "skill": "listen",
+   "prompt": "O que o falante pede para fazer?",
+   "tts": "Could you please double-check the report before sending it to the client? There might be a few errors in the final chapter.",
+   "options": [
+    "Criticar o cliente",
+    "Revisar o relatório",
+    "Enviar o relatório",
+    "Reescrever o capítulo"
+   ],
+   "answer": 1,
+   "explanation": "O falante pede para verificar (double-check) o relatório antes de enviá-lo."
+  },
+  {
+   "id": "x-en-b2-listen-3",
+   "level": "B2",
+   "skill": "listen",
+   "prompt": "Qual é o plano mencionado pelo falante?",
+   "tts": "We are planning to renovate the kitchen next summer. It is going to be a lot of work, but we are looking forward to it.",
+   "options": [
+    "Mudar de casa no verão",
+    "Construir uma nova casa",
+    "Renovar a cozinha",
+    "Contratar um arquiteto"
+   ],
+   "answer": 2,
+   "explanation": "O falante menciona planejar a reforma da cozinha (renovate the kitchen)."
+  },
+  {
+   "id": "x-en-b2-listen-4",
+   "level": "B2",
+   "skill": "listen",
+   "prompt": "Qual é a recomendação dada?",
+   "tts": "If you want to reach the city center, the best way is to take the subway. It is faster than the bus during rush hour.",
+   "options": [
+    "Evitar o horário de pico",
+    "Usar o metrô",
+    "Andar até o centro",
+    "Pegar o ônibus"
+   ],
+   "answer": 1,
+   "explanation": "A recomendação dada é usar o metrô (take the subway) por ser mais rápido."
+  },
+  {
+   "id": "x-en-b2-write-1",
+   "level": "B2",
+   "skill": "write",
+   "prompt": "Reescreva a frase usando o reported speech: 'I will finish the report tomorrow,' he said. (Use 'He said that...')",
+   "accept": [
+    "He said that he would finish the report the next day",
+    "He said he would finish the report the following day"
+   ],
+   "explanation": "No reported speech, 'will' torna-se 'would' e 'tomorrow' torna-se 'the next day' ou 'the following day'."
+  },
+  {
+   "id": "x-en-b2-write-2",
+   "level": "B2",
+   "skill": "write",
+   "prompt": "Complete a frase com o tempo verbal correto: 'By this time tomorrow, I ____ (finish) all my tasks.' (Use o futuro perfeito)",
+   "accept": [
+    "will have finished"
+   ],
+   "explanation": "O futuro perfeito é usado para ações que estarão concluídas antes de um ponto futuro."
+  },
+  {
+   "id": "x-en-b2-write-3",
+   "level": "B2",
+   "skill": "write",
+   "prompt": "Reescreva a frase usando a voz passiva: 'They are building a new bridge.'",
+   "accept": [
+    "A new bridge is being built"
+   ],
+   "explanation": "A voz passiva exige o verbo 'to be' no tempo correspondente (present continuous) + particípio."
+  },
+  {
+   "id": "x-en-b2-write-4",
+   "level": "B2",
+   "skill": "write",
+   "prompt": "Transforme a frase em uma oração condicional de segundo tipo: 'I don't have money, so I can't travel.' (Comece com 'If')",
+   "accept": [
+    "If I had money, I could travel"
+   ],
+   "explanation": "A condicional de segundo tipo usa o past simple na condição e 'would/could' na consequência."
+  },
+  {
+   "id": "x-en-c1-gram-1",
+   "level": "C1",
+   "skill": "gram",
+   "prompt": "Complete com a estrutura correta: 'Not only ____ the meeting, but he also refused to answer any questions.'",
+   "options": [
+    "he missed",
+    "did he miss",
+    "did he missed",
+    "he had missed"
+   ],
+   "answer": 1,
+   "explanation": "A expressão 'not only... but also' requer inversão sujeito-verbo na primeira oração quando iniciada por 'not only'."
+  },
+  {
+   "id": "x-en-c1-gram-2",
+   "level": "C1",
+   "skill": "gram",
+   "prompt": "Escolha a opção que melhor preenche a lacuna: 'Had I ____ about the risks, I would never have agreed to the deal.'",
+   "options": [
+    "being warned",
+    "been warned",
+    "warned",
+    "to warn"
+   ],
+   "answer": 1,
+   "explanation": "Esta é uma inversão de condicional (terceiro tipo), substituindo 'If I had been warned', exigindo particípio passado."
+  },
+  {
+   "id": "x-en-c1-gram-3",
+   "level": "C1",
+   "skill": "gram",
+   "prompt": "Selecione a forma adequada: 'The company, ____ CEO was recently indicted, is facing severe scrutiny.'",
+   "options": [
+    "whose",
+    "of whom",
+    "which",
+    "who"
+   ],
+   "answer": 0,
+   "explanation": "'Whose' é usado para indicar posse em relação a pessoas (o CEO de quem)."
+  },
+  {
+   "id": "x-en-c1-gram-4",
+   "level": "C1",
+   "skill": "gram",
+   "prompt": "Escolha a alternativa gramaticalmente correta: 'I would rather you ____ the secret to anyone.'",
+   "options": [
+    "did not tell",
+    "not tell",
+    "do not tell",
+    "had not told"
+   ],
+   "answer": 0,
+   "explanation": "A estrutura 'would rather + sujeito' requer o uso do past simple para expressar um desejo sobre o presente/futuro."
+  },
+  {
+   "id": "x-en-c1-vocab-1",
+   "level": "C1",
+   "skill": "vocab",
+   "prompt": "Complete: His report is a ____ analysis: it covers every aspect of the crisis.",
+   "options": [
+    "negligent",
+    "comprehensive",
+    "superficial",
+    "transient"
+   ],
+   "answer": 1,
+   "explanation": "'Comprehensive' significa abrangente ou detalhado, adequado para descrever uma análise de alta qualidade."
+  },
+  {
+   "id": "x-en-c1-vocab-2",
+   "level": "C1",
+   "skill": "vocab",
+   "prompt": "Complete: After hours of denying it, he ____ admitted his mistake, clearly unwilling to do so.",
+   "options": [
+    "eagerly",
+    "cheerfully",
+    "reluctantly",
+    "readily"
+   ],
+   "answer": 2,
+   "explanation": "'Reluctantly' significa com relutância ou má vontade, comum em contextos onde há resistência em admitir erros."
+  },
+  {
+   "id": "x-en-c1-vocab-3",
+   "level": "C1",
+   "skill": "vocab",
+   "prompt": "Qual termo significa 'remover de um cargo'? 'The board voted to ____ the chairman due to financial irregularities.'",
+   "options": [
+    "foster",
+    "endow",
+    "oust",
+    "uphold"
+   ],
+   "answer": 2,
+   "explanation": "'Oust' significa expulsar, remover ou desalojar alguém de um cargo ou posição de poder."
+  },
+  {
+   "id": "x-en-c1-vocab-4",
+   "level": "C1",
+   "skill": "vocab",
+   "prompt": "Complete a frase: 'The diplomat’s ____ comments caused a diplomatic incident.'",
+   "options": [
+    "inflammatory",
+    "laudatory",
+    "measured",
+    "soothing"
+   ],
+   "answer": 0,
+   "explanation": "'Inflammatory' significa provocativo, que acende conflitos."
+  },
+  {
+   "id": "x-en-c1-read-1",
+   "level": "C1",
+   "skill": "read",
+   "prompt": "O que as empresas de 'pensamento avançado' priorizam agora?",
+   "text": "The concept of 'hyper-productivity' has become ingrained in modern corporate culture. While it promises efficiency, it often leads to employee burnout. Forward-thinking companies are shifting focus towards 'sustainable performance', which emphasizes work-life balance and long-term employee well-being as key metrics for success, rather than short-term output gains.",
+   "options": [
+    "Aumento da produtividade bruta",
+    "Desempenho sustentável",
+    "Metas de curto prazo",
+    "Carga horária estendida"
+   ],
+   "answer": 1,
+   "explanation": "O texto descreve a mudança para 'sustainable performance' (desempenho sustentável)."
+  },
+  {
+   "id": "x-en-c1-read-2",
+   "level": "C1",
+   "skill": "read",
+   "prompt": "Qual é o principal impacto da computação quântica na criptografia?",
+   "text": "The advent of quantum computing promises to revolutionize cryptography. Current encryption methods, which rely on the difficulty of factoring large numbers, will become obsolete. Consequently, security experts are already developing 'post-quantum' algorithms to ensure that sensitive data remains protected against the immense processing power of quantum machines.",
+   "options": [
+    "Reduzirá a necessidade de algoritmos",
+    "Melhorará a segurança dos métodos atuais",
+    "Tornará os métodos atuais obsoletos",
+    "Facilitará a criação de números primos"
+   ],
+   "answer": 2,
+   "explanation": "O texto afirma que os métodos atuais de criptografia se tornarão obsoletos."
+  },
+  {
+   "id": "x-en-c1-read-3",
+   "level": "C1",
+   "skill": "read",
+   "prompt": "Qual é o argumento central dos proponentes das 'biophilic cities'?",
+   "text": "Historically, urban development has been prioritized over ecological preservation. However, a new paradigm suggests that 'biophilic cities'—which integrate natural elements into architectural design—can actually improve mental health and reduce pollution. Critics argue that the cost of such retrofitting is prohibitive, yet proponents contend that the long-term benefits outweigh the initial investment.",
+   "options": [
+    "Custo de adaptação é baixo",
+    "Benefícios superam os custos",
+    "O desenvolvimento urbano deve parar",
+    "Preservação ecológica é impossível"
+   ],
+   "answer": 1,
+   "explanation": "Os proponentes argumentam que os benefícios a longo prazo superam o investimento inicial."
+  },
+  {
+   "id": "x-en-c1-read-4",
+   "level": "C1",
+   "skill": "read",
+   "prompt": "Por que as 'câmaras de eco' são preocupantes?",
+   "text": "The phenomenon of 'echo chambers' on social media platforms is increasingly concerning to sociologists. Algorithms designed to maximize engagement prioritize content that aligns with users' pre-existing beliefs, thereby limiting exposure to diverse perspectives. This polarization poses a threat to constructive democratic discourse, as individuals become less capable of empathizing with opposing viewpoints.",
+   "options": [
+    "Aumentam a velocidade da informação",
+    "Promovem a empatia entre grupos",
+    "Limitam a exposição a perspectivas diversas",
+    "Facilitam o debate democrático"
+   ],
+   "answer": 2,
+   "explanation": "O texto indica que a limitação de perspectivas diversas é um problema central."
+  },
+  {
+   "id": "x-en-c1-listen-1",
+   "level": "C1",
+   "skill": "listen",
+   "prompt": "Qual é a conclusão sobre os resultados?",
+   "tts": "The results were far from conclusive, necessitating further investigation into the variables before we can draw any definitive conclusions about the efficacy of the treatment.",
+   "options": [
+    "Foram definitivos",
+    "Comprovaram a eficácia",
+    "Foram muito claros",
+    "Não foram conclusivos"
+   ],
+   "answer": 3,
+   "explanation": "O falante diz que os resultados estavam 'far from conclusive' (longe de serem conclusivos)."
+  },
+  {
+   "id": "x-en-c1-listen-2",
+   "level": "C1",
+   "skill": "listen",
+   "prompt": "Qual foi o desfecho da proposta no comitê?",
+   "tts": "Although the committee initially expressed reservations, they eventually ratified the proposal after we provided substantial evidence to address their core concerns.",
+   "options": [
+    "Foi arquivada",
+    "Continua em análise",
+    "Foi rejeitada",
+    "Foi ratificada"
+   ],
+   "answer": 3,
+   "explanation": "O falante afirma que o comitê finalmente ratificou (ratified) a proposta."
+  },
+  {
+   "id": "x-en-c1-listen-3",
+   "level": "C1",
+   "skill": "listen",
+   "prompt": "Qual é o desafio apontado pelo falante?",
+   "tts": "We need to strike a delicate balance between fiscal responsibility and investing in innovation; tilting too far in either direction could jeopardize our long-term goals.",
+   "options": [
+    "Equilibrar responsabilidade e inovação",
+    "Aumentar os gastos de inovação",
+    "Reduzir os gastos fiscais",
+    "Escolher apenas um caminho"
+   ],
+   "answer": 0,
+   "explanation": "O desafio é encontrar um equilíbrio (delicate balance) entre responsabilidade fiscal e inovação."
+  },
+  {
+   "id": "x-en-c1-listen-4",
+   "level": "C1",
+   "skill": "listen",
+   "prompt": "Por que a conclusão foi considerada inválida?",
+   "tts": "The speaker's argument was inherently flawed, as it relied on anecdotal evidence rather than empirical data, rendering the entire conclusion invalid for our academic purposes.",
+   "options": [
+    "Baseou-se em evidências anedóticas",
+    "Foi muito detalhada",
+    "Foi muito acadêmica",
+    "Baseou-se em dados empíricos"
+   ],
+   "answer": 0,
+   "explanation": "O falante explica que a conclusão foi inválida por depender de evidências anedóticas."
+  },
+  {
+   "id": "x-en-c1-write-1",
+   "level": "C1",
+   "skill": "write",
+   "prompt": "Reescreva a frase usando 'inversion' (começando com 'Under no circumstances'): 'You must not reveal the password to anyone.'",
+   "accept": [
+    "Under no circumstances must you reveal the password to anyone"
+   ],
+   "explanation": "'Under no circumstances' (em hipótese alguma) exige a inversão do sujeito com o auxiliar."
+  },
+  {
+   "id": "x-en-c1-write-2",
+   "level": "C1",
+   "skill": "write",
+   "prompt": "Complete a sentença para expressar remorso (usando 'should have'): 'I didn't listen to his advice, and now I regret it.'",
+   "accept": [
+    "I should have listened to his advice"
+   ],
+   "explanation": "'Should have + particípio' expressa um arrependimento ou uma ação que deveria ter sido feita no passado."
+  },
+  {
+   "id": "x-en-c1-write-3",
+   "level": "C1",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: I'm looking forward ____ hearing from you.",
+   "accept": [
+    "to"
+   ],
+   "explanation": "Look forward to + -ing."
+  },
+  {
+   "id": "x-en-c1-write-4",
+   "level": "C1",
+   "skill": "write",
+   "prompt": "Reescreva com 'have something done': 'The mechanic repaired my car.' (comece com I)",
+   "accept": [
+    "I had my car repaired",
+    "I had my car repaired by the mechanic"
+   ],
+   "explanation": "A estrutura causativa 'have something done' indica que outra pessoa fez um serviço para você."
+  },
+  {
+   "id": "x-en-c2-gram-1",
+   "level": "C2",
+   "skill": "gram",
+   "prompt": "Complete: ____ I known the truth earlier, I would have intervened.",
+   "options": [
+    "Were",
+    "Should",
+    "Have",
+    "Had"
+   ],
+   "answer": 3,
+   "explanation": "Condicional com inversão: Had I known = If I had known."
+  },
+  {
+   "id": "x-en-c2-gram-2",
+   "level": "C2",
+   "skill": "gram",
+   "prompt": "Qual alternativa preenche a lacuna corretamente? 'The director insisted that every employee ____ by the new code of conduct.'",
+   "options": [
+    "abide",
+    "abides",
+    "will abide",
+    "abided"
+   ],
+   "answer": 0,
+   "explanation": "Após verbos que expressam insistência ou exigência, utiliza-se o subjuntivo, que na forma base do verbo (sem -s na terceira pessoa)."
+  },
+  {
+   "id": "x-en-c2-gram-3",
+   "level": "C2",
+   "skill": "gram",
+   "prompt": "Selecione a estrutura que melhor se encaixa: 'Hardly ____ when the chaos began.'",
+   "options": [
+    "had we arrived",
+    "we had arrived",
+    "have we arrived",
+    "did we arrived"
+   ],
+   "answer": 0,
+   "explanation": "'Hardly' no início da frase exige inversão (Hardly + had + sujeito + particípio)."
+  },
+  {
+   "id": "x-en-c2-gram-4",
+   "level": "C2",
+   "skill": "gram",
+   "prompt": "Qual frase está correta em termos de concordância e formalidade? 'Neither the manager nor the employees ____ aware of the impending changes.'",
+   "options": [
+    "were",
+    "is",
+    "are",
+    "was"
+   ],
+   "answer": 0,
+   "explanation": "Com 'neither... nor', o verbo concorda com o sujeito mais próximo (employees - plural, portanto 'were')."
+  },
+  {
+   "id": "x-en-c2-vocab-1",
+   "level": "C2",
+   "skill": "vocab",
+   "prompt": "Qual adjetivo descreve algo vago ou impreciso? 'His answer was ____, failing to address the core issue.'",
+   "options": [
+    "coherent",
+    "lucid",
+    "nebulous",
+    "explicit"
+   ],
+   "answer": 2,
+   "explanation": "'Nebulous' significa nebuloso, vago ou impreciso."
+  },
+  {
+   "id": "x-en-c2-vocab-2",
+   "level": "C2",
+   "skill": "vocab",
+   "prompt": "Complete: The theory was ____ when new experiments proved it wrong.",
+   "options": [
+    "corroborated",
+    "upheld",
+    "substantiated",
+    "refuted"
+   ],
+   "answer": 3,
+   "explanation": "'Refuted' significa refutar ou provar que uma teoria ou argumento está incorreto."
+  },
+  {
+   "id": "x-en-c2-vocab-3",
+   "level": "C2",
+   "skill": "vocab",
+   "prompt": "Qual palavra significa 'propenso a mudar de ideia'? 'He is known for his ____ opinions, changing his stance frequently.'",
+   "options": [
+    "mercurial",
+    "constant",
+    "steadfast",
+    "resolute"
+   ],
+   "answer": 0,
+   "explanation": "'Mercurial' descreve alguém cujas opiniões ou temperamento mudam rápida e imprevisivelmente."
+  },
+  {
+   "id": "x-en-c2-vocab-4",
+   "level": "C2",
+   "skill": "vocab",
+   "prompt": "Escolha a melhor colocação: 'The company needs to ____ its efforts to improve customer satisfaction.'",
+   "options": [
+    "redouble",
+    "reduplicate",
+    "repeat",
+    "rewind"
+   ],
+   "answer": 0,
+   "explanation": "'Redouble' é frequentemente usado com 'efforts' para significar dobrar, intensificar ou reforçar esforços."
+  },
+  {
+   "id": "x-en-c2-read-1",
+   "level": "C2",
+   "skill": "read",
+   "prompt": "Qual é a visão atual dos cientistas sobre o determinismo linguístico extremo?",
+   "text": "The linguistic hypothesis of 'determinism' suggests that the structure of a language dictates the limits of thought itself. While extreme versions are largely dismissed by contemporary cognitive scientists, the idea that language subtly shapes perception remains a vibrant area of research. It is a testament to the complexity of human cognition, where the boundaries between biological capacity and cultural environment remain perpetually blurred.",
+   "options": [
+    "É a base do pensamento moderno",
+    "É considerado a verdade absoluta",
+    "É em grande parte descartado",
+    "É impossível de ser estudado"
+   ],
+   "answer": 2,
+   "explanation": "O texto afirma que as versões extremas são amplamente descartadas (largely dismissed)."
+  },
+  {
+   "id": "x-en-c2-read-2",
+   "level": "C2",
+   "skill": "read",
+   "prompt": "O que o texto sugere sobre a aceleração tecnológica nos mercados?",
+   "text": "In the realm of high-frequency trading, milliseconds translate into millions. The algorithmic race to shave microseconds off transaction times has led to investments in direct fiber-optic lines and specialized hardware. Yet, as systems become faster, the market grows increasingly prone to 'flash crashes', where automated interactions trigger cascading sell-offs, highlighting the latent risks of unchecked technological acceleration.",
+   "options": [
+    "Reduz a importância da hardware",
+    "Aumenta o risco de instabilidade",
+    "Elimina a necessidade de intervenção humana",
+    "Garante estabilidade ao mercado"
+   ],
+   "answer": 1,
+   "explanation": "O texto destaca os riscos latentes e a possibilidade de 'flash crashes' devido à aceleração."
+  },
+  {
+   "id": "x-en-c2-read-3",
+   "level": "C2",
+   "skill": "read",
+   "prompt": "Como o texto define 'solastalgia'?",
+   "text": "The concept of 'solastalgia', a neologism describing the psychological distress caused by environmental degradation in one's home environment, is gaining traction in psychiatric literature. Unlike traditional notions of displacement, solastalgia refers to a sense of 'homesickness when you are still at home'. It encapsulates the profound, often quiet, agony of watching a familiar landscape crumble under the pressure of climatic or industrial transformation.",
+   "options": [
+    "Doença física causada pela poluição",
+    "Sentimento de euforia na natureza",
+    "Angústia por mudanças ambientais em casa",
+    "Saudade de lugares distantes"
+   ],
+   "answer": 2,
+   "explanation": "'Solastalgia' é definida como angústia causada pela degradação ambiental no próprio ambiente de casa."
+  },
+  {
+   "id": "x-en-c2-read-4",
+   "level": "C2",
+   "skill": "read",
+   "prompt": "O que o texto afirma sobre o 'post-truth' (pós-verdade)?",
+   "text": "The paradigm of 'post-truth' politics often obscures the distinction between objective reality and manufactured narratives. By leveraging emotive language and cognitive biases, such narratives bypass rational scrutiny and resonate directly with deeply held beliefs. Consequently, the pursuit of consensus becomes an elusive goal, as the shared framework required for debate is eroded by partisan fragmentation and informational siloing.",
+   "options": [
+    "Baseia-se em fatos objetivos",
+    "Facilita o consenso entre grupos",
+    "Fortalece o discurso racional",
+    "Erode a estrutura compartilhada para debate"
+   ],
+   "answer": 3,
+   "explanation": "O texto afirma que a pós-verdade corrói (eroded) a estrutura compartilhada necessária para o debate."
+  },
+  {
+   "id": "x-en-c2-listen-1",
+   "level": "C2",
+   "skill": "listen",
+   "prompt": "Qual foi a dificuldade mencionada pelo falante?",
+   "tts": "The professor’s lecture was so profoundly dense that I struggled to synthesize the key concepts, let alone critique the underlying assumptions of his argument.",
+   "options": [
+    "Criticar o argumento",
+    "Faltar à aula",
+    "Sintetizar os conceitos",
+    "Entender o professor"
+   ],
+   "answer": 2,
+   "explanation": "O falante diz que teve dificuldade em sintetizar (struggled to synthesize) os conceitos."
+  },
+  {
+   "id": "x-en-c2-listen-2",
+   "level": "C2",
+   "skill": "listen",
+   "prompt": "O que o falante admite sobre si mesmo?",
+   "tts": "It would be disingenuous of me to claim total impartiality, given my longstanding professional association with the entity under investigation.",
+   "options": [
+    "Total imparcialidade",
+    "Que é o investigador",
+    "Falta de imparcialidade",
+    "Que não tem associações"
+   ],
+   "answer": 2,
+   "explanation": "O falante diz ser desonesto (disingenuous) alegar imparcialidade total."
+  },
+  {
+   "id": "x-en-c2-listen-3",
+   "level": "C2",
+   "skill": "listen",
+   "prompt": "Qual é a situação atual da análise de dados?",
+   "tts": "Despite the plethora of data, we have yet to discern any meaningful patterns that would allow us to predict the outcome with any degree of certainty.",
+   "options": [
+    "Resultados confirmados",
+    "Nenhum padrão detectado",
+    "Certeza na previsão",
+    "Muitos padrões detectados"
+   ],
+   "answer": 1,
+   "explanation": "O falante diz que ainda não detectaram (yet to discern) padrões significativos."
+  },
+  {
+   "id": "x-en-c2-listen-4",
+   "level": "C2",
+   "skill": "listen",
+   "prompt": "O que o falante recomenda evitar?",
+   "tts": "We must eschew simplistic interpretations and embrace the nuance inherent in such a multifaceted issue, lest we inadvertently exacerbate the very problem we aim to solve.",
+   "options": [
+    "Resolver o problema",
+    "A nuance do problema",
+    "Aprofundar a análise",
+    "Interpretações simplistas"
+   ],
+   "answer": 3,
+   "explanation": "O falante recomenda evitar (eschew) interpretações simplistas."
+  },
+  {
+   "id": "x-en-c2-write-1",
+   "level": "C2",
+   "skill": "write",
+   "prompt": "Reescreva a frase usando uma estrutura de inversão (começando com 'Never'): 'I have never witnessed such audacity.'",
+   "accept": [
+    "Never have I witnessed such audacity"
+   ],
+   "explanation": "'Never' no início da frase exige a inversão sujeito-auxiliar."
+  },
+  {
+   "id": "x-en-c2-write-2",
+   "level": "C2",
+   "skill": "write",
+   "prompt": "Use um verbo erudito para substituir 'to think about': 'We must ____ the implications of this decision.' (Use o verbo começar com 'C')",
+   "accept": [
+    "contemplate",
+    "consider"
+   ],
+   "explanation": "'Contemplate' é um verbo sofisticado para pensar profundamente sobre algo."
+  },
+  {
+   "id": "x-en-c2-write-3",
+   "level": "C2",
+   "skill": "write",
+   "prompt": "Complete a frase com uma conjunção formal: '____ the risks, the venture proved to be a success.' (Use uma conjunção que significa 'apesar de')",
+   "accept": [
+    "Notwithstanding",
+    "Despite"
+   ],
+   "explanation": "'Notwithstanding' é uma forma muito formal de 'despite' ou 'in spite of'."
+  },
+  {
+   "id": "x-en-c2-write-4",
+   "level": "C2",
+   "skill": "write",
+   "prompt": "Reescreva usando 'The very': 'It was the exact thing that I needed.'",
+   "accept": [
+    "It was the very thing that I needed"
+   ],
+   "explanation": "'The very' é usado para enfatizar que algo é exatamente o que se precisa."
+  }
+ ]
+}

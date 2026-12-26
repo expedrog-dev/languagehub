@@ -1,0 +1,14 @@
+{
+  "name": "languageHub mini-painel",
+  "short_name": "Hub mini",
+  "id": "/widget.html",
+  "start_url": "/widget.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#DFE8D7",
+  "theme_color": "#DFE8D7",
+  "icons": [
+    { "src": "data/media/icone-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "data/media/icone-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

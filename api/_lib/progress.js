@@ -1,12 +1,31 @@
 // Validação do progresso e cálculo do placar no servidor (o placar sai do histórico de XP, não do que o navegador diz).
 import { fail } from "./http.js";
 
-const MAX_BYTES = 250 * 1024;
+const MAX_BYTES = 600 * 1024; // três línguas de conteúdo + histórico de provas
 const DAY = 86400000;
 const isObj = v => v && typeof v === "object" && !Array.isArray(v);
 const num = (v, d = 0) => (Number.isFinite(v) ? v : d);
-const REASONS = new Set(["flashcard", "quiz-correct", "quiz-wrong", "speed", "accuracy", "archive"]);
+const REASONS = new Set(["flashcard", "quiz-correct", "quiz-wrong", "speed", "accuracy", "exam", "archive"]);
 const MAX_XP_PER_EVENT = 200; // archive soma um dia inteiro; o resto é bem menor
+
+const LANGS = new Set(["en", "es", "de"]);
+const LEVELS = new Set(["Pré-A1", "A1", "A2", "B1", "B2", "C1", "C2"]);
+const SKILLS = ["gram", "vocab", "read", "listen", "write"];
+const count = v => Math.max(0, Math.min(500, Math.round(num(v))));
+
+function cleanExams(raw) {
+  if (!Array.isArray(raw)) return [];
+  return raw.filter(e => isObj(e) && typeof e.id === "string" && LANGS.has(e.lang) && LEVELS.has(e.level) && Number.isFinite(e.t) && e.t < Date.now() + DAY)
+    .slice(-60)
+    .map(e => {
+      const out = { id: e.id.slice(0, 40), lang: e.lang, t: Math.round(e.t), level: e.level, secs: Math.max(0, Math.round(num(e.secs))), stages: [], skills: {} };
+      for (const s of Array.isArray(e.stages) ? e.stages.slice(0, 6) : []) if (isObj(s) && LEVELS.has(s.lv)) out.stages.push({ lv: s.lv, ok: count(s.ok), n: count(s.n) });
+      for (const k of SKILLS) { const v = isObj(e.skills) && e.skills[k]; if (Array.isArray(v)) out.skills[k] = [count(v[0]), count(v[1])]; }
+      if (Number.isFinite(e.speak)) out.speak = Math.max(0, Math.min(1, e.speak));
+      if (Array.isArray(e.used)) out.used = e.used.filter(u => typeof u === "string").slice(0, 80).map(u => u.slice(0, 24));
+      return out;
+    });
+}
 
 export function cleanProgress(raw) {
   if (!isObj(raw)) throw fail(400, "Progresso inválido.");
@@ -27,6 +46,7 @@ export function cleanProgress(raw) {
     xpLog: cleanLog,
     streak: isObj(raw.streak) ? { count: num(raw.streak.count), lastDay: typeof raw.streak.lastDay === "string" ? raw.streak.lastDay.slice(0, 10) : null } : { count: 0, lastDay: null },
     daily: isObj(raw.daily) ? { day: typeof raw.daily.day === "string" ? raw.daily.day.slice(0, 10) : null, correct: num(raw.daily.correct) } : { day: null, correct: 0 },
+    exams: cleanExams(raw.exams),
     prefs: isObj(raw.prefs) ? raw.prefs : {},
     updatedAt: num(raw.updatedAt, Date.now()),
   };

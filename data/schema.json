@@ -1,7 +1,7 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
  "title": "languageHub – modelo de dados",
- "description": "content.json guarda o conteúdo (temas, flashcards, quizzes). O progresso do aluno fica no navegador (localStorage, chave languagehub:v1) e, com login, no MongoDB Atlas: coleção progress ({ _id: userId, data: UserProgress }). O ranking usa a coleção leaderboard (LeaderboardEntry), calculada pelo servidor a partir do xpLog. As contas ficam em users (e-mail, nome e hash da senha).",
+ "description": "content.json (inglês), es.json (espanhol) e de.json (alemão) guardam o conteúdo de cada língua (temas, flashcards, quizzes). As provas ficam em data/exams/ (ExamBank). O progresso do aluno fica no navegador (localStorage, chave languagehub:v1) e, com login, no MongoDB Atlas: coleção progress ({ _id: userId, data: UserProgress }). O ranking usa a coleção leaderboard (LeaderboardEntry), calculada pelo servidor a partir do xpLog. As contas ficam em users (e-mail, nome e hash da senha).",
  "$defs": {
   "Content": {
    "type": "object",
@@ -424,6 +424,13 @@
     "updatedAt": {
      "type": "integer",
      "description": "Último salvamento (ms)"
+    },
+    "exams": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ExamResult"
+     },
+     "description": "provas de proficiência feitas, da mais antiga para a mais nova"
     }
    },
    "description": "Campo data do documento progress/<userId> no MongoDB e cópia no localStorage"
@@ -517,6 +524,143 @@
     "tip": {
      "type": "string",
      "description": "Dica curta mostrada no post-it do ponto fraco"
+    }
+   }
+  },
+  "ExamResult": {
+   "type": "object",
+   "required": [
+    "id",
+    "lang",
+    "t",
+    "level"
+   ],
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "lang": {
+     "enum": [
+      "en",
+      "es",
+      "de"
+     ]
+    },
+    "t": {
+     "type": "integer"
+    },
+    "level": {
+     "enum": [
+      "Pré-A1",
+      "A1",
+      "A2",
+      "B1",
+      "B2",
+      "C1",
+      "C2"
+     ]
+    },
+    "secs": {
+     "type": "integer"
+    },
+    "stages": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "lv": {
+        "enum": [
+         "A1",
+         "A2",
+         "B1",
+         "B2",
+         "C1",
+         "C2"
+        ]
+       },
+       "ok": {
+        "type": "integer"
+       },
+       "n": {
+        "type": "integer"
+       }
+      }
+     }
+    },
+    "skills": {
+     "type": "object",
+     "description": "habilidade → [acertos, questões]"
+    }
+   }
+  },
+  "ExamBank": {
+   "type": "object",
+   "required": [
+    "items"
+   ],
+   "properties": {
+    "items": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "id",
+       "level",
+       "skill",
+       "prompt"
+      ],
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "level": {
+        "enum": [
+         "A1",
+         "A2",
+         "B1",
+         "B2",
+         "C1",
+         "C2"
+        ]
+       },
+       "skill": {
+        "enum": [
+         "gram",
+         "vocab",
+         "read",
+         "listen",
+         "write"
+        ]
+       },
+       "prompt": {
+        "type": "string"
+       },
+       "text": {
+        "type": "string"
+       },
+       "tts": {
+        "type": "string"
+       },
+       "options": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        },
+        "minItems": 4,
+        "maxItems": 4
+       },
+       "answer": {
+        "type": "integer"
+       },
+       "accept": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        },
+        "description": "respostas aceitas na escrita"
+       }
+      }
+     }
     }
    }
   }

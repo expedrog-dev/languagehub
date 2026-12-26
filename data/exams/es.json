@@ -1,0 +1,1650 @@
+{
+ "version": 1,
+ "lang": "es",
+ "items": [
+  {
+   "id": "x-es-a1-gram-1",
+   "level": "A1",
+   "skill": "gram",
+   "prompt": "Complete: Yo ____ estudiante de español.",
+   "options": [
+    "soy",
+    "estoy",
+    "eres",
+    "es"
+   ],
+   "answer": 0,
+   "explanation": "Identidade e ocupação: ser."
+  },
+  {
+   "id": "x-es-a1-gram-2",
+   "level": "A1",
+   "skill": "gram",
+   "prompt": "Complete: Mis hermanos ____ en Sevilla.",
+   "options": [
+    "vivimos",
+    "vive",
+    "viven",
+    "vivo"
+   ],
+   "answer": 2,
+   "explanation": "Ellos em -ir: -en."
+  },
+  {
+   "id": "x-es-a1-gram-3",
+   "level": "A1",
+   "skill": "gram",
+   "prompt": "Complete: En la mesa ____ dos vasos.",
+   "options": [
+    "están",
+    "tiene",
+    "son",
+    "hay"
+   ],
+   "answer": 3,
+   "explanation": "Existência: hay."
+  },
+  {
+   "id": "x-es-a1-gram-4",
+   "level": "A1",
+   "skill": "gram",
+   "prompt": "Complete: ____ leche está en la nevera.",
+   "options": [
+    "El",
+    "Lo",
+    "La",
+    "Los"
+   ],
+   "answer": 2,
+   "explanation": "Leche é feminina em espanhol."
+  },
+  {
+   "id": "x-es-a1-vocab-1",
+   "level": "A1",
+   "skill": "vocab",
+   "prompt": "Como se diz 'café da manhã' em espanhol?",
+   "options": [
+    "comida",
+    "almuerzo",
+    "cena",
+    "desayuno"
+   ],
+   "answer": 3,
+   "explanation": "Desayuno é a refeição matinal."
+  },
+  {
+   "id": "x-es-a1-vocab-2",
+   "level": "A1",
+   "skill": "vocab",
+   "prompt": "Qual é a tradução correta para 'coche'?",
+   "options": [
+    "carro",
+    "ônibus",
+    "trem",
+    "bicicleta"
+   ],
+   "answer": 0,
+   "explanation": "Coche significa carro."
+  },
+  {
+   "id": "x-es-a1-vocab-3",
+   "level": "A1",
+   "skill": "vocab",
+   "prompt": "Qual destas palavras não é um membro da família?",
+   "options": [
+    "padre",
+    "hermana",
+    "vecino",
+    "abuelo"
+   ],
+   "answer": 2,
+   "explanation": "Vecino significa vizinho."
+  },
+  {
+   "id": "x-es-a1-vocab-4",
+   "level": "A1",
+   "skill": "vocab",
+   "prompt": "Como se diz 'segunda-feira' em espanhol?",
+   "options": [
+    "miércoles",
+    "lunes",
+    "martes",
+    "jueves"
+   ],
+   "answer": 1,
+   "explanation": "Lunes é o primeiro dia da semana de trabalho."
+  },
+  {
+   "id": "x-es-a1-read-1",
+   "level": "A1",
+   "skill": "read",
+   "prompt": "De onde é Juan?",
+   "text": "Hola, me llamo Juan. Tengo veinte años y soy de México. Vivo con mi familia en una casa pequeña. Estudio español en la universidad.",
+   "options": [
+    "Chile",
+    "Argentina",
+    "España",
+    "México"
+   ],
+   "answer": 3,
+   "explanation": "O texto diz explicitamente 'soy de México'."
+  },
+  {
+   "id": "x-es-a1-read-2",
+   "level": "A1",
+   "skill": "read",
+   "prompt": "O que María vai fazer?",
+   "text": "Hoy es lunes. María va al supermercado para comprar leche, pan y manzanas. Ella necesita cocinar una cena rica para sus amigos.",
+   "options": [
+    "dormir",
+    "correr",
+    "ler",
+    "cozinhar"
+   ],
+   "answer": 3,
+   "explanation": "O texto menciona que ela precisa cozinhar para os amigos."
+  },
+  {
+   "id": "x-es-a1-read-3",
+   "level": "A1",
+   "skill": "read",
+   "prompt": "Como é o gato?",
+   "text": "Mi gato es blanco y negro. Él duerme mucho todo el día. Es muy simpático y le gusta jugar con una pelota roja.",
+   "options": [
+    "triste",
+    "agressivo",
+    "simpático",
+    "grande"
+   ],
+   "answer": 2,
+   "explanation": "O texto descreve o gato como simpático."
+  },
+  {
+   "id": "x-es-a1-read-4",
+   "level": "A1",
+   "skill": "read",
+   "prompt": "A que horas começa a aula?",
+   "text": "La clase de español empieza a las nueve de la mañana. Los alumnos llegan puntuales y traen sus libros y cuadernos para escribir.",
+   "options": [
+    "nove",
+    "dez",
+    "onze",
+    "oito"
+   ],
+   "answer": 0,
+   "explanation": "O texto diz 'a las nueve'."
+  },
+  {
+   "id": "x-es-a1-listen-1",
+   "level": "A1",
+   "skill": "listen",
+   "prompt": "Como está a pessoa que fala?",
+   "tts": "Hola, ¿cómo estás? Yo estoy muy bien, gracias.",
+   "options": [
+    "enferma",
+    "muy bien",
+    "cansada",
+    "mal"
+   ],
+   "answer": 1,
+   "explanation": "A frase diz 'Yo estoy muy bien'."
+  },
+  {
+   "id": "x-es-a1-listen-2",
+   "level": "A1",
+   "skill": "listen",
+   "prompt": "Quantos cachorros a pessoa tem?",
+   "tts": "Tengo tres perros en casa y son muy juguetones.",
+   "options": [
+    "cuatro",
+    "cinco",
+    "dos",
+    "tres"
+   ],
+   "answer": 3,
+   "explanation": "A frase diz 'Tengo tres perros'."
+  },
+  {
+   "id": "x-es-a1-listen-3",
+   "level": "A1",
+   "skill": "listen",
+   "prompt": "Quando a pessoa gosta de comer pizza?",
+   "tts": "Me gusta comer pizza los viernes por la noche.",
+   "options": [
+    "martes",
+    "miércoles",
+    "viernes",
+    "lunes"
+   ],
+   "answer": 2,
+   "explanation": "A frase diz 'los viernes'."
+  },
+  {
+   "id": "x-es-a1-listen-4",
+   "level": "A1",
+   "skill": "listen",
+   "prompt": "Onde a mãe trabalha?",
+   "tts": "Mi madre trabaja en un hospital cerca de aquí.",
+   "options": [
+    "oficina",
+    "escuela",
+    "hospital",
+    "banco"
+   ],
+   "answer": 2,
+   "explanation": "A frase diz 'en un hospital'."
+  },
+  {
+   "id": "x-es-a1-write-1",
+   "level": "A1",
+   "skill": "write",
+   "prompt": "Traduza: Eu me chamo Ana.",
+   "accept": [
+    "Me llamo Ana",
+    "Yo me llamo Ana"
+   ],
+   "explanation": "Llamarse."
+  },
+  {
+   "id": "x-es-a1-write-2",
+   "level": "A1",
+   "skill": "write",
+   "prompt": "Traduza: Tenho vinte anos.",
+   "accept": [
+    "Tengo veinte años",
+    "Tengo 20 años",
+    "Yo tengo veinte años"
+   ],
+   "explanation": "Idade com tener."
+  },
+  {
+   "id": "x-es-a1-write-3",
+   "level": "A1",
+   "skill": "write",
+   "prompt": "Escreva por extenso: São duas horas.",
+   "accept": [
+    "Son las dos",
+    "Son las dos en punto"
+   ],
+   "explanation": "Plural: son las."
+  },
+  {
+   "id": "x-es-a1-write-4",
+   "level": "A1",
+   "skill": "write",
+   "prompt": "Traduza: Eu moro no Brasil.",
+   "accept": [
+    "Vivo en Brasil",
+    "Yo vivo en Brasil",
+    "Vivo en el Brasil"
+   ],
+   "explanation": "Lugar: en."
+  },
+  {
+   "id": "x-es-a2-gram-1",
+   "level": "A2",
+   "skill": "gram",
+   "prompt": "Complete: Ayer ____ (yo, ir) al cine.",
+   "options": [
+    "he ido",
+    "fui",
+    "voy",
+    "iba"
+   ],
+   "answer": 1,
+   "explanation": "Ação terminada com ayer: indefinido."
+  },
+  {
+   "id": "x-es-a2-gram-2",
+   "level": "A2",
+   "skill": "gram",
+   "prompt": "Complete: A mí me ____ las películas de terror.",
+   "options": [
+    "gusta",
+    "gusto",
+    "gustan",
+    "gustamos"
+   ],
+   "answer": 2,
+   "explanation": "O verbo concorda com las películas."
+  },
+  {
+   "id": "x-es-a2-gram-3",
+   "level": "A2",
+   "skill": "gram",
+   "prompt": "Complete: Cuando era niña, ____ mucho con mis primos.",
+   "options": [
+    "jugaré",
+    "jugó",
+    "juego",
+    "jugaba"
+   ],
+   "answer": 3,
+   "explanation": "Hábito no passado: imperfecto."
+  },
+  {
+   "id": "x-es-a2-gram-4",
+   "level": "A2",
+   "skill": "gram",
+   "prompt": "Complete: Este regalo es ____ ti.",
+   "options": [
+    "en",
+    "por",
+    "a",
+    "para"
+   ],
+   "answer": 3,
+   "explanation": "Destinatário: para."
+  },
+  {
+   "id": "x-es-a2-vocab-1",
+   "level": "A2",
+   "skill": "vocab",
+   "prompt": "Como se diz 'férias' em espanhol?",
+   "options": [
+    "descanso",
+    "tiempo libre",
+    "viaje",
+    "vacaciones"
+   ],
+   "answer": 3,
+   "explanation": "Vacaciones é o termo padrão para o período de descanso."
+  },
+  {
+   "id": "x-es-a2-vocab-2",
+   "level": "A2",
+   "skill": "vocab",
+   "prompt": "O que significa 'desayunar'?",
+   "options": [
+    "tomar café da manhã",
+    "lanchar",
+    "jantar",
+    "almoçar"
+   ],
+   "answer": 0,
+   "explanation": "Desayunar é o verbo para tomar o café da manhã."
+  },
+  {
+   "id": "x-es-a2-vocab-3",
+   "level": "A2",
+   "skill": "vocab",
+   "prompt": "Qual destas palavras refere-se a um local de compras?",
+   "options": [
+    "cine",
+    "ciudad",
+    "tienda",
+    "parque"
+   ],
+   "answer": 2,
+   "explanation": "Tienda significa loja."
+  },
+  {
+   "id": "x-es-a2-vocab-4",
+   "level": "A2",
+   "skill": "vocab",
+   "prompt": "O que é 'una sequía'?",
+   "options": [
+    "tempestade",
+    "enchente",
+    "seca",
+    "terremoto"
+   ],
+   "answer": 2,
+   "explanation": "Sequía = falta prolongada de chuva."
+  },
+  {
+   "id": "x-es-a2-read-1",
+   "level": "A2",
+   "skill": "read",
+   "prompt": "Onde os amigos foram no verão passado?",
+   "text": "El verano pasado viajé a Barcelona con mis amigos. Visitamos la Sagrada Familia y comimos tapas en el Barrio Gótico. Fue una experiencia inolvidable y el clima estuvo perfecto.",
+   "options": [
+    "Sevilla",
+    "Barcelona",
+    "Valencia",
+    "Madrid"
+   ],
+   "answer": 1,
+   "explanation": "O texto menciona que viajaram para Barcelona."
+  },
+  {
+   "id": "x-es-a2-read-2",
+   "level": "A2",
+   "skill": "read",
+   "prompt": "O que a pessoa sente falta?",
+   "text": "Cuando vivía en la costa, solía nadar en el mar todas las mañanas antes de trabajar. Ahora vivo en la ciudad y extraño mucho el sonido de las olas.",
+   "options": [
+    "da comida",
+    "do som das ondas",
+    "do trabalho",
+    "dos amigos"
+   ],
+   "answer": 1,
+   "explanation": "O texto diz 'extraño mucho el sonido de las olas'."
+  },
+  {
+   "id": "x-es-a2-read-3",
+   "level": "A2",
+   "skill": "read",
+   "prompt": "Qual é o primeiro passo?",
+   "text": "Para preparar esta receta, primero necesitas cortar las verduras. Después, calienta un poco de aceite en la sartén y añade todo. Cocina por diez minutos.",
+   "options": [
+    "cortar os vegetais",
+    "aquecer o óleo",
+    "adicionar tudo",
+    "cozinhar"
+   ],
+   "answer": 0,
+   "explanation": "O texto começa com 'primero necesitas cortar las verduras'."
+  },
+  {
+   "id": "x-es-a2-read-4",
+   "level": "A2",
+   "skill": "read",
+   "prompt": "Por que Elena está nerviosa?",
+   "text": "Elena tiene una cita a las siete de la tarde. Ella está un poco nerviosa porque quiere causar una buena impresión. Se ha probado tres vestidos diferentes.",
+   "options": [
+    "porque não gosta de vestidos",
+    "porque está atrasada",
+    "porque tem um encontro",
+    "porque perdeu o ônibus"
+   ],
+   "answer": 2,
+   "explanation": "O texto diz 'tiene una cita' e 'quiere causar una buena impresión'."
+  },
+  {
+   "id": "x-es-a2-listen-1",
+   "level": "A2",
+   "skill": "listen",
+   "prompt": "O que estava acontecendo na festa?",
+   "tts": "Cuando llegué a la fiesta, todos estaban bailando y la música sonaba muy fuerte.",
+   "options": [
+    "estavam dormindo",
+    "estavam jantando",
+    "estavam conversando",
+    "estavam dançando"
+   ],
+   "answer": 3,
+   "explanation": "A frase diz 'todos estaban bailando'."
+  },
+  {
+   "id": "x-es-a2-listen-2",
+   "level": "A2",
+   "skill": "listen",
+   "prompt": "Por que a pessoa não foi ao cinema?",
+   "tts": "No pude ir al cine ayer porque tenía mucho trabajo que terminar.",
+   "options": [
+    "não tinha dinheiro",
+    "estava doente",
+    "estava chovendo",
+    "tinha muito trabalho"
+   ],
+   "answer": 3,
+   "explanation": "A frase diz 'porque tenía mucho trabajo'."
+  },
+  {
+   "id": "x-es-a2-listen-3",
+   "level": "A2",
+   "skill": "listen",
+   "prompt": "Por que a pessoa prefere viajar de trem?",
+   "tts": "Prefiero viajar en tren porque es más cómodo y puedo ver el paisaje.",
+   "options": [
+    "é mais rápido",
+    "é mais barato",
+    "é mais seguro",
+    "é mais confortável"
+   ],
+   "answer": 3,
+   "explanation": "A frase diz 'es más cómodo'."
+  },
+  {
+   "id": "x-es-a2-listen-4",
+   "level": "A2",
+   "skill": "listen",
+   "prompt": "O que eles vão fazer esta tarde?",
+   "tts": "Aunque llueve mucho, saldremos a caminar por el centro esta tarde.",
+   "options": [
+    "trabalhar",
+    "caminhar",
+    "ficar em casa",
+    "comer"
+   ],
+   "answer": 1,
+   "explanation": "A frase diz 'saldremos a caminar'."
+  },
+  {
+   "id": "x-es-a2-write-1",
+   "level": "A2",
+   "skill": "write",
+   "prompt": "Traduza: Gosto de café.",
+   "accept": [
+    "Me gusta el café",
+    "A mí me gusta el café"
+   ],
+   "explanation": "Gustar com artigo."
+  },
+  {
+   "id": "x-es-a2-write-2",
+   "level": "A2",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: ¿Las llaves? No ____ encuentro.",
+   "accept": [
+    "las"
+   ],
+   "explanation": "Objeto direto feminino plural."
+  },
+  {
+   "id": "x-es-a2-write-3",
+   "level": "A2",
+   "skill": "write",
+   "prompt": "Passe para o indefinido (yo, hacer): Ayer ____ la compra.",
+   "accept": [
+    "hice"
+   ],
+   "explanation": "Hacer: hice."
+  },
+  {
+   "id": "x-es-a2-write-4",
+   "level": "A2",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Mi casa es ____ grande que la tuya. (+)",
+   "accept": [
+    "más"
+   ],
+   "explanation": "Superioridade: más... que."
+  },
+  {
+   "id": "x-es-b1-gram-1",
+   "level": "B1",
+   "skill": "gram",
+   "prompt": "Complete: Quiero que tú ____ conmigo.",
+   "options": [
+    "vendrás",
+    "vengas",
+    "venir",
+    "vienes"
+   ],
+   "answer": 1,
+   "explanation": "Querer que + subjuntivo."
+  },
+  {
+   "id": "x-es-b1-gram-2",
+   "level": "B1",
+   "skill": "gram",
+   "prompt": "Complete: Cuando ____ a casa, te llamaré.",
+   "options": [
+    "llegaré",
+    "llegue",
+    "llego",
+    "llegaba"
+   ],
+   "answer": 1,
+   "explanation": "Cuando + futuro: subjuntivo."
+  },
+  {
+   "id": "x-es-b1-gram-3",
+   "level": "B1",
+   "skill": "gram",
+   "prompt": "Complete: No me ____ mentiras, por favor.",
+   "options": [
+    "dices",
+    "digas",
+    "dirás",
+    "di"
+   ],
+   "answer": 1,
+   "explanation": "Imperativo negativo: subjuntivo."
+  },
+  {
+   "id": "x-es-b1-gram-4",
+   "level": "B1",
+   "skill": "gram",
+   "prompt": "Complete: ¿El libro? Ya ____ di a María.",
+   "options": [
+    "se lo",
+    "lo le",
+    "le lo",
+    "se le"
+   ],
+   "answer": 0,
+   "explanation": "Le + lo = se lo."
+  },
+  {
+   "id": "x-es-b1-vocab-1",
+   "level": "B1",
+   "skill": "vocab",
+   "prompt": "O que significa 'echar de menos'?",
+   "options": [
+    "desistir",
+    "ter pressa",
+    "jogar fora",
+    "sentir saudade"
+   ],
+   "answer": 3,
+   "explanation": "Echar de menos é a expressão idiomática para sentir saudade."
+  },
+  {
+   "id": "x-es-b1-vocab-2",
+   "level": "B1",
+   "skill": "vocab",
+   "prompt": "Qual é a tradução de 'aprovechar'?",
+   "options": [
+    "apreciar",
+    "aproveitar",
+    "alcançar",
+    "ajustar"
+   ],
+   "answer": 1,
+   "explanation": "Aprovechar significa tirar proveito ou aproveitar uma oportunidade."
+  },
+  {
+   "id": "x-es-b1-vocab-3",
+   "level": "B1",
+   "skill": "vocab",
+   "prompt": "O que significa 'quedar con alguien'?",
+   "options": [
+    "combinar de se encontrar com alguém",
+    "despedir-se de alguém",
+    "ficar bravo com alguém",
+    "parecer-se com alguém"
+   ],
+   "answer": 0,
+   "explanation": "Quedar con = marcar um encontro."
+  },
+  {
+   "id": "x-es-b1-vocab-4",
+   "level": "B1",
+   "skill": "vocab",
+   "prompt": "Como se diz 'engraçado' em espanhol?",
+   "options": [
+    "gracioso",
+    "serio",
+    "triste",
+    "aburrido"
+   ],
+   "answer": 0,
+   "explanation": "Gracioso descreve alguém que faz rir."
+  },
+  {
+   "id": "x-es-b1-read-1",
+   "level": "B1",
+   "skill": "read",
+   "prompt": "O que permitiu a inovação das empresas?",
+   "text": "A pesar de las dificultades económicas, muchas pequeñas empresas han logrado innovar en el sector tecnológico. La clave ha sido la inversión en formación continua y la adaptación rápida a las nuevas demandas del mercado global, lo que permite una mayor resiliencia ante las crisis inesperadas.",
+   "options": [
+    "aumento de preços",
+    "investimento em formação",
+    "redução de funcionários",
+    "fechamento de lojas"
+   ],
+   "answer": 1,
+   "explanation": "O texto cita 'la inversión en formación continua'."
+  },
+  {
+   "id": "x-es-b1-read-2",
+   "level": "B1",
+   "skill": "read",
+   "prompt": "O que é necessário contra a crise climática?",
+   "text": "La crisis climática requiere acciones urgentes por parte de todos los gobiernos. No basta con compromisos a largo plazo; se necesitan medidas concretas ahora. La transición hacia energías renovables debe acelerarse para reducir la dependencia de combustibles fósiles y mitigar los daños ambientales ya visibles.",
+   "options": [
+    "mais impostos",
+    "medidas concretas imediatas",
+    "limitar o turismo",
+    "mais estudos científicos"
+   ],
+   "answer": 1,
+   "explanation": "O texto diz 'se necesitan medidas concretas ahora'."
+  },
+  {
+   "id": "x-es-b1-read-3",
+   "level": "B1",
+   "skill": "read",
+   "prompt": "Qual é um objetivo da arquitetura moderna?",
+   "text": "La arquitectura moderna intenta integrar los espacios urbanos con la naturaleza, creando entornos más sostenibles y humanos. Los arquitectos actuales valoran el uso de materiales reciclables y la optimización de la luz natural para reducir el consumo energético, mejorando así la calidad de vida de los habitantes.",
+   "options": [
+    "usar materiais luxuosos",
+    "integrar espaços urbanos e natureza",
+    "reduzir o espaço das casas",
+    "construir edifícios muito altos"
+   ],
+   "answer": 1,
+   "explanation": "O texto menciona 'intentar integrar los espacios urbanos con la naturaleza'."
+  },
+  {
+   "id": "x-es-b1-read-4",
+   "level": "B1",
+   "skill": "read",
+   "prompt": "Qual é um benefício da leitura?",
+   "text": "Leer libros de ficción ayuda a desarrollar la empatía y la capacidad de comprender puntos de vista diferentes a los propios. Al sumergirnos en la vida de los personajes, vivimos experiencias ajenas que enriquecen nuestra visión del mundo y fomentan el pensamiento crítico.",
+   "options": [
+    "estudar história",
+    "melhorar a memória",
+    "desenvolver a empatia",
+    "aprender idiomas"
+   ],
+   "answer": 2,
+   "explanation": "O texto afirma 'ayuda a desarrollar la empatía'."
+  },
+  {
+   "id": "x-es-b1-listen-1",
+   "level": "B1",
+   "skill": "listen",
+   "prompt": "Como a pessoa prefere resolver o problema?",
+   "tts": "No me gusta que me griten, prefiero que hablemos tranquilamente para solucionar el problema.",
+   "options": [
+    "falando tranquilamente",
+    "ignorando",
+    "gritando",
+    "escrevendo"
+   ],
+   "answer": 0,
+   "explanation": "A frase diz 'prefiero que hablemos tranquilamente'."
+  },
+  {
+   "id": "x-es-b1-listen-2",
+   "level": "B1",
+   "skill": "listen",
+   "prompt": "Qual é a atitude da pessoa?",
+   "tts": "Aunque no tengo experiencia previa, estoy muy motivado para aprender y trabajar duro.",
+   "options": [
+    "motivada para aprender",
+    "preocupada com o salário",
+    "desinteressada",
+    "orgulhosa"
+   ],
+   "answer": 0,
+   "explanation": "A frase diz 'estoy muy motivado para aprender'."
+  },
+  {
+   "id": "x-es-b1-listen-3",
+   "level": "B1",
+   "skill": "listen",
+   "prompt": "O que a pessoa teria feito?",
+   "tts": "Si hubiera sabido que iba a llover tanto, habría traído un paraguas.",
+   "options": [
+    "comprado uma capa",
+    "ficado em casa",
+    "trazido um guarda-chuva",
+    "cancelado o passeio"
+   ],
+   "answer": 2,
+   "explanation": "A frase diz 'habría traído un paraguas'."
+  },
+  {
+   "id": "x-es-b1-listen-4",
+   "level": "B1",
+   "skill": "listen",
+   "prompt": "Qual é a recomendação?",
+   "tts": "Te recomiendo que leas este libro, es fascinante y te cambiará la perspectiva.",
+   "options": [
+    "ler o livro",
+    "escrever um livro",
+    "ver um filme",
+    "estudar literatura"
+   ],
+   "answer": 0,
+   "explanation": "A frase diz 'Te recomiendo que leas este libro'."
+  },
+  {
+   "id": "x-es-b1-write-1",
+   "level": "B1",
+   "skill": "write",
+   "prompt": "Complete (hacer, yo): Mañana ____ la cena. (futuro simple)",
+   "accept": [
+    "haré"
+   ],
+   "explanation": "Hacer: raiz har-."
+  },
+  {
+   "id": "x-es-b1-write-2",
+   "level": "B1",
+   "skill": "write",
+   "prompt": "Complete (tener, tú): Es importante que ____ paciencia.",
+   "accept": [
+    "tengas"
+   ],
+   "explanation": "Es importante que + subjuntivo."
+  },
+  {
+   "id": "x-es-b1-write-3",
+   "level": "B1",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Sueño ____ viajar por el mundo.",
+   "accept": [
+    "con"
+   ],
+   "explanation": "Soñar con."
+  },
+  {
+   "id": "x-es-b1-write-4",
+   "level": "B1",
+   "skill": "write",
+   "prompt": "Una em uma palavra (levantar + te, ordem afirmativa a tú): ¡____ ya!",
+   "accept": [
+    "levántate"
+   ],
+   "explanation": "O pronome vai junto do verbo no afirmativo."
+  },
+  {
+   "id": "x-es-b2-gram-1",
+   "level": "B2",
+   "skill": "gram",
+   "prompt": "Complete: Si ____ más tiempo, aprendería alemán.",
+   "options": [
+    "tuviera",
+    "tuve",
+    "tendría",
+    "tengo"
+   ],
+   "answer": 0,
+   "explanation": "Hipótese no presente: imperfecto de subjuntivo."
+  },
+  {
+   "id": "x-es-b2-gram-2",
+   "level": "B2",
+   "skill": "gram",
+   "prompt": "Complete: Me pidió que lo ____ al aeropuerto.",
+   "options": [
+    "llevaba",
+    "llevaría",
+    "lleve",
+    "llevara"
+   ],
+   "answer": 3,
+   "explanation": "Pedido no passado: imperfecto de subjuntivo."
+  },
+  {
+   "id": "x-es-b2-gram-3",
+   "level": "B2",
+   "skill": "gram",
+   "prompt": "Complete: No creo que el tren ____ salido todavía.",
+   "options": [
+    "ha",
+    "habrá",
+    "haya",
+    "había"
+   ],
+   "answer": 2,
+   "explanation": "Dúvida: perfecto de subjuntivo."
+  },
+  {
+   "id": "x-es-b2-gram-4",
+   "level": "B2",
+   "skill": "gram",
+   "prompt": "Complete: Llevo tres años ____ en esta empresa.",
+   "options": [
+    "a trabajar",
+    "trabajar",
+    "trabajado",
+    "trabajando"
+   ],
+   "answer": 3,
+   "explanation": "Llevar + gerúndio: há quanto tempo."
+  },
+  {
+   "id": "x-es-b2-vocab-1",
+   "level": "B2",
+   "skill": "vocab",
+   "prompt": "O que significa a expressão 'ponerse las pilas' no contexto de trabalho?",
+   "options": [
+    "Terminar a tarefa antes do tempo",
+    "Trabalhar em silêncio absoluto",
+    "Descansar após um dia longo",
+    "Esforçar-se mais e ser mais ativo"
+   ],
+   "answer": 3,
+   "explanation": "A expressão idiomática 'ponerse las pilas' significa aumentar o esforço, tornar-se mais ativo ou diligente."
+  },
+  {
+   "id": "x-es-b2-vocab-2",
+   "level": "B2",
+   "skill": "vocab",
+   "prompt": "Qual palavra melhor substitui 'muy cansado' em um registro um pouco mais formal?",
+   "options": [
+    "aburrido",
+    "extrañado",
+    "agotado",
+    "pesado"
+   ],
+   "answer": 2,
+   "explanation": "Agotado é o sinônimo mais apropriado para expressar extremo cansaço em contextos formais ou semiformais."
+  },
+  {
+   "id": "x-es-b2-vocab-3",
+   "level": "B2",
+   "skill": "vocab",
+   "prompt": "Se alguém diz 'he echado un vistazo al informe', o que a pessoa fez?",
+   "options": [
+    "Olhou rapidamente",
+    "Jogou fora o papel",
+    "Leu detalhadamente",
+    "Escondeu o relatório"
+   ],
+   "answer": 0,
+   "explanation": "Echar un vistazo significa olhar de forma superficial ou rápida."
+  },
+  {
+   "id": "x-es-b2-vocab-4",
+   "level": "B2",
+   "skill": "vocab",
+   "prompt": "Qual destas palavras descreve uma pessoa que sempre vê o lado positivo das coisas?",
+   "options": [
+    "Optimista",
+    "Pesimista",
+    "Realista",
+    "Egoísta"
+   ],
+   "answer": 0,
+   "explanation": "Optimista é a pessoa que foca nos aspectos positivos de qualquer situação."
+  },
+  {
+   "id": "x-es-b2-read-1",
+   "level": "B2",
+   "skill": "read",
+   "prompt": "Qual é a ideia central do texto?",
+   "text": "La crisis económica ha obligado a muchas empresas a reestructurar sus departamentos. A pesar de los esfuerzos por mantener la plantilla, algunos puestos han sido eliminados. Los expertos sugieren que la innovación es la clave para la supervivencia en el mercado actual, ya que el modelo tradicional de negocio está perdiendo eficacia rápidamente frente a la competencia global.",
+   "options": [
+    "As empresas devem manter todos os funcionários a qualquer custo.",
+    "A competição global não afeta as empresas locais.",
+    "A economia mundial está melhorando rapidamente.",
+    "As empresas precisam inovar para sobreviver diante da crise."
+   ],
+   "answer": 3,
+   "explanation": "O texto enfatiza que a inovação é a chave para a sobrevivência em um mercado onde os modelos tradicionais perdem eficácia."
+  },
+  {
+   "id": "x-es-b2-read-2",
+   "level": "B2",
+   "skill": "read",
+   "prompt": "Segundo o texto, o que melhora a qualidade do descanso?",
+   "text": "El uso excesivo de dispositivos móviles está cambiando nuestros hábitos de sueño. Muchos jóvenes revisan sus redes sociales antes de dormir, lo que genera una sobreestimulación cerebral. Los estudios indican que reducir el tiempo de pantalla una hora antes de acostarse mejora significativamente la calidad del descanso y la concentración durante el día siguiente.",
+   "options": [
+    "Revisar as redes sociais rapidamente.",
+    "Usar o celular para ler antes de dormir.",
+    "Evitar telas uma hora antes de dormir.",
+    "Dormir menos horas durante a noite."
+   ],
+   "answer": 2,
+   "explanation": "O texto sugere explicitamente reduzir o tempo de tela uma hora antes de deitar para melhorar o descanso."
+  },
+  {
+   "id": "x-es-b2-read-3",
+   "level": "B2",
+   "skill": "read",
+   "prompt": "Qual é um dos benefícios de aprender um idioma segundo o texto?",
+   "text": "Aprender un nuevo idioma no solo facilita los viajes, sino que también mejora las funciones cognitivas. Los estudios demuestran que las personas bilingües tienen mejor capacidad de resolución de problemas y mayor flexibilidad mental. Además, el esfuerzo constante por memorizar vocabulario fortalece la memoria a largo plazo, lo que beneficia la salud cerebral en la vejez.",
+   "options": [
+    "A diminuição da necessidade de dormir.",
+    "O fortalecimento da memória a longo prazo.",
+    "A garantia de um salário maior.",
+    "O aprendizado instantâneo de novas habilidades."
+   ],
+   "answer": 1,
+   "explanation": "O texto menciona que aprender um idioma fortalece a memória a longo prazo."
+  },
+  {
+   "id": "x-es-b2-read-4",
+   "level": "B2",
+   "skill": "read",
+   "prompt": "Qual é uma dificuldade apontada sobre o teletrabalho?",
+   "text": "El teletrabajo ha ganado popularidad en los últimos años debido a la flexibilidad que ofrece a los empleados. Sin embargo, requiere una autodisciplina considerable para separar la vida laboral de la personal. Muchos trabajadores encuentran dificultades para desconectarse al finalizar la jornada, lo que puede provocar estrés y agotamiento a medio plazo si no se establecen límites claros.",
+   "options": [
+    "A falta de flexibilidade de horário.",
+    "O excesso de reuniões presenciais.",
+    "A dificuldade de desconectar-se ao fim da jornada.",
+    "A proibição de trabalhar em casa."
+   ],
+   "answer": 2,
+   "explanation": "O texto menciona explicitamente a dificuldade de desconectar-se ao finalizar a jornada como um desafio do teletrabalho."
+  },
+  {
+   "id": "x-es-b2-listen-1",
+   "level": "B2",
+   "skill": "listen",
+   "prompt": "Qual é a situação descrita na frase?",
+   "tts": "Si hubieras terminado el informe a tiempo, no estaríamos ahora bajo tanta presión para entregarlo al cliente mañana por la mañana.",
+   "options": [
+    "O cliente pediu um relatório novo.",
+    "O relatório foi entregue com antecedência.",
+    "O relatório não foi terminado no prazo.",
+    "A pressão é causada pelo próprio cliente."
+   ],
+   "answer": 2,
+   "explanation": "A frase usa uma estrutura condicional no passado (hubieras terminado), implicando que o relatório não foi terminado."
+  },
+  {
+   "id": "x-es-b2-listen-2",
+   "level": "B2",
+   "skill": "listen",
+   "prompt": "Qual foi o resultado do trabalho?",
+   "tts": "A pesar de que el clima ha sido muy inestable durante toda la semana, hemos logrado terminar las obras del parque municipal.",
+   "options": [
+    "O parque municipal não foi concluído.",
+    "As obras foram suspensas pelo clima.",
+    "O clima ajudou a terminar as obras.",
+    "As obras foram finalizadas."
+   ],
+   "answer": 3,
+   "explanation": "A frase diz que 'hemos logrado terminar', ou seja, conseguiram concluir."
+  },
+  {
+   "id": "x-es-b2-listen-3",
+   "level": "B2",
+   "skill": "listen",
+   "prompt": "O que a pessoa está sugerindo?",
+   "tts": "No te preocupes por el cambio de planes, lo más importante es que todos estemos de acuerdo antes de tomar una decisión final.",
+   "options": [
+    "Tomar a decisão final imediatamente.",
+    "Ter consenso antes da decisão final.",
+    "Preocupar-se com os planos de todos.",
+    "Ignorar o fato de que os planos mudaram."
+   ],
+   "answer": 1,
+   "explanation": "A sugestão é focar em estar todos de acordo (consenso) antes de decidir."
+  },
+  {
+   "id": "x-es-b2-listen-4",
+   "level": "B2",
+   "skill": "listen",
+   "prompt": "Qual é a opinião da pessoa sobre o projeto?",
+   "tts": "Aunque reconozco que el proyecto es arriesgado, creo que el potencial de crecimiento supera los obstáculos que podamos enfrentar.",
+   "options": [
+    "Os obstáculos são maiores que o potencial.",
+    "Vale a pena apesar dos riscos.",
+    "É um projeto que deve ser cancelado.",
+    "Não há nenhum risco envolvido."
+   ],
+   "answer": 1,
+   "explanation": "A pessoa reconhece o risco, mas afirma que o potencial supera os obstáculos."
+  },
+  {
+   "id": "x-es-b2-write-1",
+   "level": "B2",
+   "skill": "write",
+   "prompt": "Complete (saber, yo; condicional composto): Si hubiera sabido la verdad, te la ____ dicho.",
+   "accept": [
+    "habría",
+    "hubiera"
+   ],
+   "explanation": "Habría dicho (também hubiera dicho)."
+  },
+  {
+   "id": "x-es-b2-write-2",
+   "level": "B2",
+   "skill": "write",
+   "prompt": "Complete (ser, yo): Si yo ____ tú, no lo haría.",
+   "accept": [
+    "fuera",
+    "fuese"
+   ],
+   "explanation": "Imperfecto de subjuntivo de ser."
+  },
+  {
+   "id": "x-es-b2-write-3",
+   "level": "B2",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Busco un piso que ____ (tener) terraza.",
+   "accept": [
+    "tenga"
+   ],
+   "explanation": "Antecedente desconhecido: subjuntivo."
+  },
+  {
+   "id": "x-es-b2-write-4",
+   "level": "B2",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Por mucho que ____ (insistir, tú), no iré.",
+   "accept": [
+    "insistas"
+   ],
+   "explanation": "Por mucho que + subjuntivo."
+  },
+  {
+   "id": "x-es-c1-gram-1",
+   "level": "C1",
+   "skill": "gram",
+   "prompt": "Complete: De haberlo sabido, no ____ venido.",
+   "options": [
+    "he",
+    "habría",
+    "haya",
+    "habré"
+   ],
+   "answer": 1,
+   "explanation": "De + infinitivo composto = si lo hubiera sabido."
+  },
+  {
+   "id": "x-es-c1-gram-2",
+   "level": "C1",
+   "skill": "gram",
+   "prompt": "Complete: Habló como si lo ____ todo.",
+   "options": [
+    "sabría",
+    "sabe",
+    "sepa",
+    "supiera"
+   ],
+   "answer": 3,
+   "explanation": "Como si + imperfecto de subjuntivo."
+  },
+  {
+   "id": "x-es-c1-gram-3",
+   "level": "C1",
+   "skill": "gram",
+   "prompt": "Complete: Sea ____ sea el resultado, seguiremos adelante.",
+   "options": [
+    "lo",
+    "que",
+    "cual",
+    "cuyo"
+   ],
+   "answer": 2,
+   "explanation": "Sea cual sea = seja qual for."
+  },
+  {
+   "id": "x-es-c1-gram-4",
+   "level": "C1",
+   "skill": "gram",
+   "prompt": "Complete: Es un autor ____ novelas se han traducido a veinte idiomas.",
+   "options": [
+    "cuyo",
+    "las cuales",
+    "que sus",
+    "cuyas"
+   ],
+   "answer": 3,
+   "explanation": "Cuyo concorda com a coisa possuída."
+  },
+  {
+   "id": "x-es-c1-vocab-1",
+   "level": "C1",
+   "skill": "vocab",
+   "prompt": "Qual é o sentido de 'preponderante' em: 'Su papel fue preponderante en la negociación'?",
+   "options": [
+    "Totalmente secundário",
+    "De poca relevancia",
+    "Completamente ignorado",
+    "De mayor importancia"
+   ],
+   "answer": 3,
+   "explanation": "Preponderante significa ter mais peso ou importância."
+  },
+  {
+   "id": "x-es-c1-vocab-2",
+   "level": "C1",
+   "skill": "vocab",
+   "prompt": "Qual destas palavras denota uma mudança brusca e total?",
+   "options": [
+    "Radical",
+    "Gradual",
+    "Sutil",
+    "Latente"
+   ],
+   "answer": 0,
+   "explanation": "Radical implica mudança profunda e drástica."
+  },
+  {
+   "id": "x-es-c1-vocab-3",
+   "level": "C1",
+   "skill": "vocab",
+   "prompt": "Qual termo melhor descreve um comportamento que não segue normas sociais?",
+   "options": [
+    "Transgresor",
+    "Metódico",
+    "Sistemático",
+    "Convencional"
+   ],
+   "answer": 0,
+   "explanation": "Transgresor é quem viola ou não segue normas estabelecidas."
+  },
+  {
+   "id": "x-es-c1-vocab-4",
+   "level": "C1",
+   "skill": "vocab",
+   "prompt": "O que significa dizer que uma proposta é 'inviable'?",
+   "options": [
+    "Que é muito popular",
+    "Que não pode ser realizada",
+    "Que já foi aceita",
+    "Que é muito barata"
+   ],
+   "answer": 1,
+   "explanation": "Inviable significa que não tem viabilidade, não pode ser feita."
+  },
+  {
+   "id": "x-es-c1-read-1",
+   "level": "C1",
+   "skill": "read",
+   "prompt": "Qual é a principal barreira para a arquitetura sustentável segundo o texto?",
+   "text": "La arquitectura sostenible ha dejado de ser una tendencia para convertirse en un imperativo ético en las ciudades modernas. El diseño de edificios que minimizan el consumo energético y utilizan materiales de bajo impacto ambiental ya no es opcional. Sin embargo, la implementación de estas tecnologías enfrenta barreras económicas y regulatorias que dificultan su adopción masiva, a pesar de los innegables beneficios a largo plazo.",
+   "options": [
+    "A inexistência de materiais adequados.",
+    "Barreiras econômicas e regulatórias.",
+    "A falta de interesse dos arquitetos.",
+    "Os benefícios são pequenos a longo prazo."
+   ],
+   "answer": 1,
+   "explanation": "O texto afirma explicitamente que a implementação enfrenta barreiras econômicas e regulatórias."
+  },
+  {
+   "id": "x-es-c1-read-2",
+   "level": "C1",
+   "skill": "read",
+   "prompt": "Qual é o objetivo principal da alfabetização mediática, segundo o texto?",
+   "text": "La alfabetización mediática es una herramienta fundamental en la era de la desinformación. No se trata solo de saber leer, sino de desarrollar un pensamiento crítico frente a la sobreabundancia de datos. Aquellos ciudadanos capaces de discernir fuentes fiables de noticias falsas están mejor equipados para participar en debates democráticos informados, protegiendo así la integridad del espacio público digital.",
+   "options": [
+    "Fomentar a criação de mais notícias falsas.",
+    "Eliminar o uso de redes sociais na internet.",
+    "Aumentar a velocidade de leitura de textos.",
+    "Desenvolver pensamento crítico frente à informação."
+   ],
+   "answer": 3,
+   "explanation": "O texto foca na importância do pensamento crítico para discernir fontes fiáveis em um cenário de desinformação."
+  },
+  {
+   "id": "x-es-c1-read-3",
+   "level": "C1",
+   "skill": "read",
+   "prompt": "Segundo o texto, qual é o verdadeiro desafio frente à IA?",
+   "text": "A menudo, el crecimiento exponencial de la inteligencia artificial genera temores sobre la automatización laboral. Si bien es cierto que ciertos empleos desaparecerán, la historia demuestra que la tecnología también crea nuevas oportunidades que antes eran inimaginables. El desafío real no es la obsolescencia humana, sino la capacidad de adaptación y la necesidad de una formación continua para los trabajadores del futuro.",
+   "options": [
+    "A inevitável obsolescência de todo ser humano.",
+    "A necessidade de proibir a IA no mercado.",
+    "A capacidade de adaptação e formação contínua.",
+    "O medo da automatização ser infundado."
+   ],
+   "answer": 2,
+   "explanation": "O texto destaca a adaptação e a formação contínua como os desafios reais, e não a obsolescência humana absoluta."
+  },
+  {
+   "id": "x-es-c1-read-4",
+   "level": "C1",
+   "skill": "read",
+   "prompt": "O que o sistema educativo deve fomentar, segundo o texto?",
+   "text": "El sistema educativo debe evolucionar para fomentar la creatividad en lugar de la memorización mecánica. La capacidad de innovar y resolver problemas complejos es lo que realmente valorarán los mercados del futuro. En este contexto, las humanidades y el arte son tan cruciales como las ciencias técnicas para formar ciudadanos versátiles, capaces de navegar en la incertidumbre con resiliencia.",
+   "options": [
+    "A especialização exclusiva em áreas técnicas.",
+    "O foco único em competências científicas.",
+    "A criatividade e a capacidade de resolver problemas.",
+    "A memorização mecânica de fatos históricos."
+   ],
+   "answer": 2,
+   "explanation": "O texto enfatiza a necessidade de fomentar a criatividade e a resolução de problemas em vez da memorização mecânica."
+  },
+  {
+   "id": "x-es-c1-listen-1",
+   "level": "C1",
+   "skill": "listen",
+   "prompt": "Qual é o problema principal mencionado?",
+   "tts": "Siendo francos, el presupuesto que nos han asignado es insuficiente para cubrir la magnitud de las reformas que requiere el edificio histórico.",
+   "options": [
+    "O edifício histórico não precisa de reparos.",
+    "O orçamento é excessivo para o projeto.",
+    "As reformas não são necessárias.",
+    "O orçamento é insuficiente para as reformas."
+   ],
+   "answer": 3,
+   "explanation": "A frase afirma claramente que o orçamento é insuficiente."
+  },
+  {
+   "id": "x-es-c1-listen-2",
+   "level": "C1",
+   "skill": "listen",
+   "prompt": "O que a pessoa propõe como prioridade?",
+   "tts": "Independientemente de quién tenga la razón en esta disputa, lo que urge ahora es restablecer el diálogo para evitar daños mayores a la organización.",
+   "options": [
+    "Restabelecer o diálogo.",
+    "Proteger a reputação pessoal.",
+    "Evitar o diálogo a todo custo.",
+    "Identificar o culpado da disputa."
+   ],
+   "answer": 0,
+   "explanation": "A pessoa afirma que o que urge (é urgente) é restablecer el diálogo."
+  },
+  {
+   "id": "x-es-c1-listen-3",
+   "level": "C1",
+   "skill": "listen",
+   "prompt": "O que a pessoa está dizendo sobre o passado?",
+   "tts": "De no haberse tomado medidas drásticas en su momento, hoy estaríamos lamentando una situación financiera mucho más precaria.",
+   "options": [
+    "As medidas tomadas evitaram um cenário pior.",
+    "Nenhuma medida foi tomada a tempo.",
+    "A situação financeira piorou devido às medidas.",
+    "As medidas drásticas foram desnecessárias."
+   ],
+   "answer": 0,
+   "explanation": "A condicional negativa no passado implica que as medidas evitaram um cenário pior."
+  },
+  {
+   "id": "x-es-c1-listen-4",
+   "level": "C1",
+   "skill": "listen",
+   "prompt": "Qual é a recomendação da pessoa?",
+   "tts": "Es imperativo que asumamos nuestra responsabilidad, sin buscar excusas en factores externos que, a decir verdad, poco tienen que ver con el resultado.",
+   "options": [
+    "Culpar terceiros pelo insucesso.",
+    "Procurar desculpas em fatores externos.",
+    "Assumir a responsabilidade.",
+    "Ignorar o resultado final."
+   ],
+   "answer": 2,
+   "explanation": "A pessoa usa 'es imperativo que asumamos nuestra responsabilidad'."
+  },
+  {
+   "id": "x-es-c1-write-1",
+   "level": "C1",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: No es que no quiera, ____ que no puedo.",
+   "accept": [
+    "sino"
+   ],
+   "explanation": "No es que..., sino que..."
+  },
+  {
+   "id": "x-es-c1-write-2",
+   "level": "C1",
+   "skill": "write",
+   "prompt": "Complete (haber): Me extraña que no ____ llegado aún.",
+   "accept": [
+    "haya",
+    "hayan",
+    "hayas"
+   ],
+   "explanation": "Me extraña que + subjuntivo."
+  },
+  {
+   "id": "x-es-c1-write-3",
+   "level": "C1",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: El proyecto está ____ terminar. (ainda não foi terminado)",
+   "accept": [
+    "por",
+    "sin"
+   ],
+   "explanation": "Estar por / sin + infinitivo."
+  },
+  {
+   "id": "x-es-c1-write-4",
+   "level": "C1",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Se ha vuelto muy exigente a medida ____ crece.",
+   "accept": [
+    "que"
+   ],
+   "explanation": "A medida que = à medida que."
+  },
+  {
+   "id": "x-es-c2-gram-1",
+   "level": "C2",
+   "skill": "gram",
+   "prompt": "Complete: No bien ____ la noticia, salió corriendo.",
+   "options": [
+    "oirá",
+    "oyó",
+    "oiría",
+    "oiga"
+   ],
+   "answer": 1,
+   "explanation": "No bien + indefinido = assim que."
+  },
+  {
+   "id": "x-es-c2-gram-2",
+   "level": "C2",
+   "skill": "gram",
+   "prompt": "Complete: Por más que lo intentó, no ____ con la solución.",
+   "options": [
+    "daría",
+    "dé",
+    "dio",
+    "diera"
+   ],
+   "answer": 2,
+   "explanation": "Dar con = encontrar; fato real: indicativo."
+  },
+  {
+   "id": "x-es-c2-gram-3",
+   "level": "C2",
+   "skill": "gram",
+   "prompt": "Complete: ____ lo que digan, mantendré mi postura.",
+   "options": [
+    "Dirán",
+    "Dicen",
+    "Dijeron",
+    "Digan"
+   ],
+   "answer": 3,
+   "explanation": "Digan lo que digan: subjuntivo reduplicado."
+  },
+  {
+   "id": "x-es-c2-gram-4",
+   "level": "C2",
+   "skill": "gram",
+   "prompt": "Complete: Quien ____ alguna objeción, que hable ahora.",
+   "options": [
+    "tendrá",
+    "tuvo",
+    "tenga",
+    "tiene"
+   ],
+   "answer": 2,
+   "explanation": "Antecedente indefinido com ordem: subjuntivo."
+  },
+  {
+   "id": "x-es-c2-vocab-1",
+   "level": "C2",
+   "skill": "vocab",
+   "prompt": "O que significa dizer que uma situação é 'inexorable'?",
+   "options": [
+    "Que pode ser resolvida",
+    "Que é temporária",
+    "Que é muito complexa",
+    "Que não pode ser evitada"
+   ],
+   "answer": 3,
+   "explanation": "Inexorable significa que não cede a súplicas, que não pode ser evitado ou impedido."
+  },
+  {
+   "id": "x-es-c2-vocab-2",
+   "level": "C2",
+   "skill": "vocab",
+   "prompt": "Qual termo descreve algo sem substância, vazio ou fútil?",
+   "options": [
+    "Indómito",
+    "Inane",
+    "Inerte",
+    "Inminente"
+   ],
+   "answer": 1,
+   "explanation": "Inane refere-se a algo vago, fútil ou sem conteúdo."
+  },
+  {
+   "id": "x-es-c2-vocab-3",
+   "level": "C2",
+   "skill": "vocab",
+   "prompt": "O que significa 'a la sazón'?",
+   "options": [
+    "por acaso",
+    "naquela época",
+    "bem temperado",
+    "fora de hora"
+   ],
+   "answer": 1,
+   "explanation": "A la sazón = naquele tempo; expressão literária."
+  },
+  {
+   "id": "x-es-c2-vocab-4",
+   "level": "C2",
+   "skill": "vocab",
+   "prompt": "O que é 'una victoria pírrica'?",
+   "options": [
+    "uma vitória roubada",
+    "uma vitória por sorte",
+    "uma vitória que custou caro demais",
+    "uma vitória fácil"
+   ],
+   "answer": 2,
+   "explanation": "Vem do rei Pirro, que venceu com perdas enormes."
+  },
+  {
+   "id": "x-es-c2-read-1",
+   "level": "C2",
+   "skill": "read",
+   "prompt": "Qual é o problema dos algoritmos de caixa negra segundo o texto?",
+   "text": "La proliferación de algoritmos de caja negra en la toma de decisiones judiciales plantea interrogantes éticos de gran calado. Si bien la opacidad de estos sistemas promete una imparcialidad técnica, el riesgo de perpetuar sesgos algorítmicos es latente. La justicia, en su vertiente más humana, requiere una ponderación que trasciende el cómputo lógico, exigiendo una justificación argumentada que la mera eficiencia procedimental no puede replicar.",
+   "options": [
+    "A opacidade e o risco de perpetuar vieses.",
+    "A falta de eficiência computacional.",
+    "A incapacidade de resolver problemas jurídicos.",
+    "A excessiva transparência dos sistemas."
+   ],
+   "answer": 0,
+   "explanation": "O texto aponta a opacidade e o risco de sesgos como problemas éticos fundamentais."
+  },
+  {
+   "id": "x-es-c2-read-2",
+   "level": "C2",
+   "skill": "read",
+   "prompt": "Qual é o objetivo principal do estoicismo, segundo o texto?",
+   "text": "El estoicismo contemporáneo ha experimentado un resurgimiento notable como respuesta a la aceleración incesante de la vida moderna. Al diferenciar entre lo que está bajo nuestro control y lo que escapa a nuestra voluntad, los individuos buscan un anclaje de serenidad frente a la incertidumbre. Esta disciplina no busca la insensibilidad, sino una gestión lúcida de las emociones para evitar la reactividad ante eventos fortuitos.",
+   "options": [
+    "A aceleração ainda maior da vida moderna.",
+    "A gestão lúcida das emoções ante a incerteza.",
+    "A busca pela insensibilidade total.",
+    "O controle absoluto de todos os eventos da vida."
+   ],
+   "answer": 1,
+   "explanation": "O texto descreve o estoicismo como uma disciplina para a gestão lúcida das emoções."
+  },
+  {
+   "id": "x-es-c2-read-3",
+   "level": "C2",
+   "skill": "read",
+   "prompt": "Como a tradução literária é descrita no texto?",
+   "text": "La soberanía lingüística en un mundo globalizado es una lucha constante por la preservación de la identidad cultural. Mientras el inglés se consolida como lengua franca, otras lenguas corren el riesgo de marginación, perdiendo así una riqueza semántica irreemplazable. La traducción literaria, en este sentido, se erige no solo como un puente, sino como una defensa frente a la uniformización del pensamiento crítico.",
+   "options": [
+    "Como a principal causa da perda de línguas.",
+    "Como um elemento que promove a marginalização.",
+    "Como um processo mecânico e desnecessário.",
+    "Como uma defesa contra a uniformização do pensamento."
+   ],
+   "answer": 3,
+   "explanation": "O texto coloca a tradução literária como uma defesa contra a uniformização."
+  },
+  {
+   "id": "x-es-c2-read-4",
+   "level": "C2",
+   "skill": "read",
+   "prompt": "Qual é a base da 'posverdad' segundo o texto?",
+   "text": "La epistemología de la posverdad descansa sobre la erosión de los hechos objetivos. Al privilegiar la carga emocional y la convicción personal sobre la evidencia empírica, se desmantela el terreno común necesario para el diálogo político. Esta tendencia no es un fenómeno meramente tecnológico, sino un síntoma de una profunda desconfianza en las instituciones que tradicionalmente han actuado como árbitros de la verdad.",
+   "options": [
+    "A erosão dos fatos objetivos.",
+    "A confiança absoluta nas instituições.",
+    "O uso excessivo de evidência empírica.",
+    "O fortalecimento do diálogo político."
+   ],
+   "answer": 0,
+   "explanation": "O texto afirma explicitamente que a posverdad baseia-se na erosão dos fatos objetivos."
+  },
+  {
+   "id": "x-es-c2-listen-1",
+   "level": "C2",
+   "skill": "listen",
+   "prompt": "Qual é o tom da pessoa ao falar?",
+   "tts": "Dado que la resolución ha sido aprobada por unanimidad, cabría preguntarse si se han ponderado lo suficiente las posibles repercusiones a largo plazo.",
+   "options": [
+    "Entusiasta/concordante.",
+    "Cético/reflexivo.",
+    "Indiferente/apático.",
+    "Raivoso/impaciente."
+   ],
+   "answer": 1,
+   "explanation": "A expressão 'cabría preguntarse' denota ceticismo e reflexão."
+  },
+  {
+   "id": "x-es-c2-listen-2",
+   "level": "C2",
+   "skill": "listen",
+   "prompt": "Qual é a opinião da pessoa sobre a medida?",
+   "tts": "Lejos de ser una solución definitiva, la medida propuesta parece más bien un paliativo temporal que no ataca la raíz del problema.",
+   "options": [
+    "É apenas um paliativo temporário.",
+    "Ataca a raiz do problema diretamente.",
+    "É a solução mais completa encontrada.",
+    "Resolve o problema definitivamente."
+   ],
+   "answer": 0,
+   "explanation": "A pessoa usa 'paliativo temporal que no ataca la raíz'."
+  },
+  {
+   "id": "x-es-c2-listen-3",
+   "level": "C2",
+   "skill": "listen",
+   "prompt": "O que a pessoa sente sobre a situação?",
+   "tts": "Resulta, cuando menos, sorprendente que, tras tantos años de deliberación, no se haya alcanzado un consenso mínimo sobre puntos tan básicos.",
+   "options": [
+    "Surpresa e decepção.",
+    "Indiferença.",
+    "Entusiasmo.",
+    "Satisfação total."
+   ],
+   "answer": 0,
+   "explanation": "A pessoa descreve a situação como 'sorprendente' e o contexto mostra decepção pela falta de consenso."
+  },
+  {
+   "id": "x-es-c2-listen-4",
+   "level": "C2",
+   "skill": "listen",
+   "prompt": "O que a pessoa está criticando?",
+   "tts": "Al final, el debate se ha reducido a una cuestión puramente nominal, sin relevancia práctica alguna.",
+   "options": [
+    "A falta de palavras no debate.",
+    "A importância nominal dos conceitos.",
+    "A profundidade do debate.",
+    "A irrelevância prática do debate."
+   ],
+   "answer": 3,
+   "explanation": "A pessoa critica que o debate se reduziu a algo sem relevância prática."
+  },
+  {
+   "id": "x-es-c2-write-1",
+   "level": "C2",
+   "skill": "write",
+   "prompt": "Complete a expressão reduplicada: Pase lo que ____, estaré contigo.",
+   "accept": [
+    "pase"
+   ],
+   "explanation": "Subjuntivo reduplicado."
+  },
+  {
+   "id": "x-es-c2-write-2",
+   "level": "C2",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Hizo caso ____ de mis advertencias. (ignorou)",
+   "accept": [
+    "omiso"
+   ],
+   "explanation": "Hacer caso omiso de = ignorar."
+  },
+  {
+   "id": "x-es-c2-write-3",
+   "level": "C2",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: La reforma se llevó a ____ sin consultar a nadie.",
+   "accept": [
+    "cabo"
+   ],
+   "explanation": "Llevar a cabo = realizar."
+  },
+  {
+   "id": "x-es-c2-write-4",
+   "level": "C2",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: A ____ de parecer pesado, insisto. (correndo o risco de)",
+   "accept": [
+    "riesgo"
+   ],
+   "explanation": "A riesgo de = correndo o risco de."
+  }
+ ]
+}

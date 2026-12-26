@@ -1,0 +1,5707 @@
+{
+ "version": 1,
+ "themes": [
+  {
+   "id": "de-begruessung",
+   "name": "Begrüßung und Vorstellung",
+   "summary": "Cumprimentar, se apresentar e se despedir. Du (informal) e Sie (formal).",
+   "kind": "grammar",
+   "group": "primeiros",
+   "level": "A1",
+   "icon": "bubble",
+   "accent": "#E8665B"
+  },
+  {
+   "id": "de-aussprache",
+   "name": "Alphabet und Aussprache",
+   "summary": "Regras de leitura: ei, ie, eu, w, v, z, sch, ch, ß e o trema (ä, ö, ü).",
+   "kind": "grammar",
+   "group": "primeiros",
+   "level": "A1",
+   "icon": "quote",
+   "accent": "#F5814A"
+  },
+  {
+   "id": "de-zahlen-uhrzeit",
+   "name": "Zahlen, Uhrzeit und Datum",
+   "summary": "Números (einundzwanzig), horas (halb drei), dias, meses e datas.",
+   "kind": "grammar",
+   "group": "primeiros",
+   "level": "A1",
+   "icon": "clock",
+   "accent": "#8E6BD6"
+  },
+  {
+   "id": "de-praesens",
+   "name": "Präsens",
+   "summary": "Ich lerne, du lernst, er fährt: presente regular e com mudança de vogal; sein e haben.",
+   "kind": "grammar",
+   "group": "tempos",
+   "level": "A1",
+   "icon": "clock",
+   "accent": "#D0619F"
+  },
+  {
+   "id": "de-modalverben",
+   "name": "Modalverben",
+   "summary": "Können, müssen, wollen, dürfen, sollen, mögen, com o infinitivo no fim.",
+   "kind": "grammar",
+   "group": "tempos",
+   "level": "A1",
+   "icon": "key",
+   "accent": "#23A6C9"
+  },
+  {
+   "id": "de-trennbare-verben",
+   "name": "Trennbare Verben",
+   "summary": "Aufstehen, anrufen, einkaufen: o prefixo vai para o fim da frase.",
+   "kind": "grammar",
+   "group": "tempos",
+   "level": "A2",
+   "icon": "puzzle",
+   "accent": "#4C8FE0"
+  },
+  {
+   "id": "de-perfekt",
+   "name": "Perfekt",
+   "summary": "Ich habe gelernt, ich bin gegangen: o passado do dia a dia com haben ou sein.",
+   "kind": "grammar",
+   "group": "tempos",
+   "level": "A2",
+   "icon": "checkCircle",
+   "accent": "#F0AE1E"
+  },
+  {
+   "id": "de-praeteritum",
+   "name": "Präteritum",
+   "summary": "War, hatte, konnte, ging: o passado dos textos e dos verbos mais comuns.",
+   "kind": "grammar",
+   "group": "tempos",
+   "level": "B1",
+   "icon": "history",
+   "accent": "#3E9BD6"
+  },
+  {
+   "id": "de-futur",
+   "name": "Futur und Pläne",
+   "summary": "Presente com expressão de tempo e werden + infinitivo.",
+   "kind": "grammar",
+   "group": "tempos",
+   "level": "A2",
+   "icon": "forward",
+   "accent": "#B5A81E"
+  },
+  {
+   "id": "de-imperativ",
+   "name": "Imperativ",
+   "summary": "Komm! Kommt! Kommen Sie! Ordens, pedidos e conselhos.",
+   "kind": "grammar",
+   "group": "tempos",
+   "level": "A2",
+   "icon": "bubble",
+   "accent": "#EF7F62"
+  },
+  {
+   "id": "de-konjunktiv2",
+   "name": "Konjunktiv II",
+   "summary": "Würde, wäre, hätte, könnte: hipóteses, desejos e pedidos educados.",
+   "kind": "grammar",
+   "group": "tempos",
+   "level": "B1",
+   "icon": "branch",
+   "accent": "#4CAF7A"
+  },
+  {
+   "id": "de-passiv",
+   "name": "Passiv",
+   "summary": "Das Haus wird gebaut, wurde gebaut: foco na ação, não em quem faz.",
+   "kind": "grammar",
+   "group": "tempos",
+   "level": "B2",
+   "icon": "swap",
+   "accent": "#E05A87"
+  },
+  {
+   "id": "de-artikel-genus",
+   "name": "Artikel und Genus",
+   "summary": "Der, die, das; terminações que revelam o gênero e plurais.",
+   "kind": "grammar",
+   "group": "gramatica",
+   "level": "A1",
+   "icon": "stack",
+   "accent": "#F2C230"
+  },
+  {
+   "id": "de-nominativ-akkusativ",
+   "name": "Nominativ und Akkusativ",
+   "summary": "Sujeito e objeto direto: der vira den, ein vira einen.",
+   "kind": "grammar",
+   "group": "gramatica",
+   "level": "A1",
+   "icon": "link2",
+   "accent": "#2FB5A3"
+  },
+  {
+   "id": "de-dativ",
+   "name": "Dativ",
+   "summary": "Objeto indireto e preposições com dativo: mit, bei, von, zu, aus, nach, seit.",
+   "kind": "grammar",
+   "group": "gramatica",
+   "level": "A2",
+   "icon": "user",
+   "accent": "#9C7BE0"
+  },
+  {
+   "id": "de-genitiv",
+   "name": "Genitiv",
+   "summary": "Posse e preposições wegen, trotz, während: des Mannes, der Frau.",
+   "kind": "grammar",
+   "group": "gramatica",
+   "level": "B2",
+   "icon": "quote",
+   "accent": "#E8875A"
+  },
+  {
+   "id": "de-pronomen",
+   "name": "Pronomen und Possessive",
+   "summary": "Ich/mich/mir, mein, dein, sein, ihr e reflexivos.",
+   "kind": "grammar",
+   "group": "gramatica",
+   "level": "A2",
+   "icon": "user",
+   "accent": "#3BA3E3"
+  },
+  {
+   "id": "de-wechselpraepositionen",
+   "name": "Wechselpräpositionen",
+   "summary": "In, an, auf, unter: acusativo para onde (wohin), dativo onde (wo).",
+   "kind": "grammar",
+   "group": "gramatica",
+   "level": "A2",
+   "icon": "pin",
+   "accent": "#6BBF59"
+  },
+  {
+   "id": "de-adjektivdeklination",
+   "name": "Adjektivdeklination",
+   "summary": "Ein guter Mann, der gute Mann, mit gutem Wein: terminações do adjetivo.",
+   "kind": "grammar",
+   "group": "gramatica",
+   "level": "B1",
+   "icon": "pen",
+   "accent": "#EB6A6A"
+  },
+  {
+   "id": "de-komparativ",
+   "name": "Komparativ und Superlativ",
+   "summary": "Größer als, so groß wie, am größten; gut, besser, am besten.",
+   "kind": "grammar",
+   "group": "gramatica",
+   "level": "A2",
+   "icon": "scale",
+   "accent": "#8DB33A"
+  },
+  {
+   "id": "de-wortstellung",
+   "name": "Wortstellung",
+   "summary": "Verbo na 2ª posição, inversão, perguntas, nicht e kein.",
+   "kind": "grammar",
+   "group": "gramatica",
+   "level": "A1",
+   "icon": "loop",
+   "accent": "#B66BD6"
+  },
+  {
+   "id": "de-nebensaetze",
+   "name": "Nebensätze und Konnektoren",
+   "summary": "Weil, dass, wenn, obwohl, relativas: verbo no fim; deshalb e trotzdem.",
+   "kind": "grammar",
+   "group": "gramatica",
+   "level": "B1",
+   "icon": "chain",
+   "accent": "#EFA51F"
+  },
+  {
+   "id": "de-falsche-freunde",
+   "name": "Falsche Freunde",
+   "summary": "Bekommen, Gift, Chef, Mappe, Rock: palavras que enganam quem fala português ou inglês.",
+   "kind": "grammar",
+   "group": "vocabulario",
+   "level": "A2",
+   "icon": "mask",
+   "accent": "#F5B731"
+  },
+  {
+   "id": "de-familie-haus",
+   "name": "Familie und Haus",
+   "summary": "Parentes, cômodos, móveis e rotina de casa.",
+   "kind": "grammar",
+   "group": "vocabulario",
+   "level": "A1",
+   "icon": "user",
+   "accent": "#2FAE9B"
+  },
+  {
+   "id": "de-essen-trinken",
+   "name": "Essen und Trinken",
+   "summary": "Alimentos, restaurante, supermercado e como pedir.",
+   "kind": "grammar",
+   "group": "vocabulario",
+   "level": "A1",
+   "icon": "plus",
+   "accent": "#E8665B"
+  },
+  {
+   "id": "de-reisen-arbeit",
+   "name": "Reisen, Stadt und Arbeit",
+   "summary": "Transporte, direções, hotel, profissões, estudo e escritório.",
+   "kind": "grammar",
+   "group": "vocabulario",
+   "level": "A2",
+   "icon": "pin",
+   "accent": "#F5814A"
+  },
+  {
+   "id": "de-lesen",
+   "name": "Leseverstehen",
+   "summary": "Textos curtos: ideia central, detalhe, inferência e referência.",
+   "kind": "grammar",
+   "group": "leitura",
+   "level": "B1",
+   "icon": "book",
+   "accent": "#8E6BD6"
+  },
+  {
+   "id": "de-hoeren",
+   "name": "Hören: Alltag und Nachrichten",
+   "summary": "Ouça diálogos, avisos e notícias curtas e responda.",
+   "kind": "audio",
+   "group": "midia",
+   "level": "A2",
+   "icon": "headphones",
+   "accent": "#D0619F"
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "de-begruessung-c1",
+   "themeId": "de-begruessung",
+   "front": "Traduza (informal): Como você se chama?",
+   "back": "Wie heißt du? (heißen)",
+   "typeAnswer": [
+    "Wie heißt du?",
+    "Wie ist dein Name?"
+   ],
+   "skill": "de-begruessung-a"
+  },
+  {
+   "id": "de-begruessung-c2",
+   "themeId": "de-begruessung",
+   "front": "Traduza (informal): Tchau!",
+   "back": "Tschüss (formal: Auf Wiedersehen)",
+   "typeAnswer": [
+    "Tschüss",
+    "Tschüß",
+    "Tschau"
+   ],
+   "skill": "de-begruessung-a"
+  },
+  {
+   "id": "de-begruessung-c3",
+   "themeId": "de-begruessung",
+   "front": "Traduza (informal): Como vai você?",
+   "back": "Wie geht es dir? (dir é o dativo de du)",
+   "typeAnswer": [
+    "Wie geht es dir?",
+    "Wie geht's dir?",
+    "Wie gehts?",
+    "Wie geht's?"
+   ],
+   "skill": "de-begruessung-a"
+  },
+  {
+   "id": "de-begruessung-c4",
+   "themeId": "de-begruessung",
+   "front": "Complete: Guten ____, Frau Schmidt! (à noite, ao chegar)",
+   "back": "Abend (Gute Nacht é só para ir dormir)",
+   "typeAnswer": [
+    "Abend"
+   ],
+   "skill": "de-begruessung-b"
+  },
+  {
+   "id": "de-begruessung-c5",
+   "themeId": "de-begruessung",
+   "front": "Traduza (formal): Como vai o senhor?",
+   "back": "Wie geht es Ihnen? (Ihnen, com maiúscula)",
+   "typeAnswer": [
+    "Wie geht es Ihnen?",
+    "Wie geht's Ihnen?"
+   ],
+   "skill": "de-begruessung-b"
+  },
+  {
+   "id": "de-begruessung-c6",
+   "themeId": "de-begruessung",
+   "front": "Traduza: Até logo (formal).",
+   "back": "Auf Wiedersehen (literalmente \"até rever\")",
+   "typeAnswer": [
+    "Auf Wiedersehen"
+   ],
+   "skill": "de-begruessung-b"
+  },
+  {
+   "id": "de-aussprache-c1",
+   "themeId": "de-aussprache",
+   "front": "Como se lê \"ei\" em \"mein\"?",
+   "back": "ai, como em \"pai\" (mein soa \"main\")",
+   "skill": "de-aussprache-a"
+  },
+  {
+   "id": "de-aussprache-c2",
+   "themeId": "de-aussprache",
+   "front": "Como se lê \"ie\" em \"Liebe\"?",
+   "back": "i longo (Liebe = amor)",
+   "skill": "de-aussprache-a"
+  },
+  {
+   "id": "de-aussprache-c3",
+   "themeId": "de-aussprache",
+   "front": "Como se lê \"eu\" em \"Deutsch\"?",
+   "back": "ói, como em \"herói\" (äu tem o mesmo som: Häuser)",
+   "skill": "de-aussprache-a"
+  },
+  {
+   "id": "de-aussprache-c4",
+   "themeId": "de-aussprache",
+   "front": "Como se lê o w de \"Wasser\"?",
+   "back": "v, como em \"vaca\" (Wasser = água)",
+   "skill": "de-aussprache-b"
+  },
+  {
+   "id": "de-aussprache-c5",
+   "themeId": "de-aussprache",
+   "front": "Como se lê o z de \"Zeit\"?",
+   "back": "ts, como em \"tsunami\" (Zeit = tempo)",
+   "skill": "de-aussprache-b"
+  },
+  {
+   "id": "de-aussprache-c6",
+   "themeId": "de-aussprache",
+   "front": "Como se lê o v de \"Vater\"?",
+   "back": "f, como em \"faca\" (em palavras estrangeiras (Vase) soa v)",
+   "skill": "de-aussprache-b"
+  },
+  {
+   "id": "de-zahlen-uhrzeit-c1",
+   "themeId": "de-zahlen-uhrzeit",
+   "front": "Escreva por extenso: 21",
+   "back": "einundzwanzig (um-e-vinte)",
+   "typeAnswer": [
+    "einundzwanzig"
+   ],
+   "skill": "de-zahlen-uhrzeit-a"
+  },
+  {
+   "id": "de-zahlen-uhrzeit-c2",
+   "themeId": "de-zahlen-uhrzeit",
+   "front": "Escreva por extenso: 16",
+   "back": "sechzehn (perde o s de sechs)",
+   "typeAnswer": [
+    "sechzehn"
+   ],
+   "skill": "de-zahlen-uhrzeit-a"
+  },
+  {
+   "id": "de-zahlen-uhrzeit-c3",
+   "themeId": "de-zahlen-uhrzeit",
+   "front": "Escreva por extenso: 30",
+   "back": "dreißig (com ß, não z)",
+   "typeAnswer": [
+    "dreißig",
+    "dreissig"
+   ],
+   "skill": "de-zahlen-uhrzeit-a"
+  },
+  {
+   "id": "de-zahlen-uhrzeit-c4",
+   "themeId": "de-zahlen-uhrzeit",
+   "front": "Complete: 8h30 = halb ____",
+   "back": "neun (meia hora para as nove)",
+   "typeAnswer": [
+    "neun"
+   ],
+   "skill": "de-zahlen-uhrzeit-b"
+  },
+  {
+   "id": "de-zahlen-uhrzeit-c5",
+   "themeId": "de-zahlen-uhrzeit",
+   "front": "Complete: Der Kurs beginnt ____ neun Uhr.",
+   "back": "um (hora exata: um)",
+   "typeAnswer": [
+    "um"
+   ],
+   "skill": "de-zahlen-uhrzeit-b"
+  },
+  {
+   "id": "de-zahlen-uhrzeit-c6",
+   "themeId": "de-zahlen-uhrzeit",
+   "front": "Traduza: quarta-feira",
+   "back": "Mittwoch (\"meio da semana\")",
+   "typeAnswer": [
+    "Mittwoch",
+    "der Mittwoch"
+   ],
+   "skill": "de-zahlen-uhrzeit-b"
+  },
+  {
+   "id": "de-praesens-c1",
+   "themeId": "de-praesens",
+   "front": "Complete: Ich ____ Deutsch. (lernen)",
+   "back": "lerne (ich: -e)",
+   "typeAnswer": [
+    "lerne"
+   ],
+   "skill": "de-praesens-a"
+  },
+  {
+   "id": "de-praesens-c2",
+   "themeId": "de-praesens",
+   "front": "Complete: Du ____ in Berlin. (wohnen)",
+   "back": "wohnst (du: -st)",
+   "typeAnswer": [
+    "wohnst"
+   ],
+   "skill": "de-praesens-a"
+  },
+  {
+   "id": "de-praesens-c3",
+   "themeId": "de-praesens",
+   "front": "Complete: Ihr ____ Fußball. (spielen)",
+   "back": "spielt (ihr: -t)",
+   "typeAnswer": [
+    "spielt"
+   ],
+   "skill": "de-praesens-a"
+  },
+  {
+   "id": "de-praesens-c4",
+   "themeId": "de-praesens",
+   "front": "Complete: Er ____ ein Buch. (lesen)",
+   "back": "liest (e→ie)",
+   "typeAnswer": [
+    "liest"
+   ],
+   "skill": "de-praesens-b"
+  },
+  {
+   "id": "de-praesens-c5",
+   "themeId": "de-praesens",
+   "front": "Complete: Wir ____ müde. (sein)",
+   "back": "sind (sein)",
+   "typeAnswer": [
+    "sind"
+   ],
+   "skill": "de-praesens-b"
+  },
+  {
+   "id": "de-praesens-c6",
+   "themeId": "de-praesens",
+   "front": "Complete: Sie (ela) ____ zwei Brüder. (haben)",
+   "back": "hat (er/sie/es: hat)",
+   "typeAnswer": [
+    "hat"
+   ],
+   "skill": "de-praesens-b"
+  },
+  {
+   "id": "de-modalverben-c1",
+   "themeId": "de-modalverben",
+   "front": "Complete: Ich ____ gut schwimmen. (können)",
+   "back": "kann (ich kann, er kann)",
+   "typeAnswer": [
+    "kann"
+   ],
+   "skill": "de-modalverben-b"
+  },
+  {
+   "id": "de-modalverben-c2",
+   "themeId": "de-modalverben",
+   "front": "Complete: Du ____ heute lernen. (müssen)",
+   "back": "musst (du musst)",
+   "typeAnswer": [
+    "musst"
+   ],
+   "skill": "de-modalverben-b"
+  },
+  {
+   "id": "de-modalverben-c3",
+   "themeId": "de-modalverben",
+   "front": "Complete: Er ____ nach Hause gehen. (wollen)",
+   "back": "will (sem -t)",
+   "typeAnswer": [
+    "will"
+   ],
+   "skill": "de-modalverben-b"
+  },
+  {
+   "id": "de-modalverben-c4",
+   "themeId": "de-modalverben",
+   "front": "Traduza: Você sabe nadar? (du)",
+   "back": "Kannst du schwimmen? (habilidade: können)",
+   "typeAnswer": [
+    "Kannst du schwimmen?"
+   ],
+   "skill": "de-modalverben-a"
+  },
+  {
+   "id": "de-modalverben-c5",
+   "themeId": "de-modalverben",
+   "front": "Complete: Hier ____ man nicht rauchen. (é proibido)",
+   "back": "darf (dürfen = permissão)",
+   "typeAnswer": [
+    "darf"
+   ],
+   "skill": "de-modalverben-a"
+  },
+  {
+   "id": "de-modalverben-c6",
+   "themeId": "de-modalverben",
+   "front": "Complete: Ich ____ gern einen Tee. (gostaria)",
+   "back": "möchte (forma educada de mögen)",
+   "typeAnswer": [
+    "möchte"
+   ],
+   "skill": "de-modalverben-a"
+  },
+  {
+   "id": "de-trennbare-verben-c1",
+   "themeId": "de-trennbare-verben",
+   "front": "Complete: Ich stehe um sieben Uhr ____. (aufstehen)",
+   "back": "auf (prefixo no fim)",
+   "typeAnswer": [
+    "auf"
+   ],
+   "skill": "de-trennbare-verben-a"
+  },
+  {
+   "id": "de-trennbare-verben-c2",
+   "themeId": "de-trennbare-verben",
+   "front": "Complete: Er ruft seine Mutter ____. (anrufen)",
+   "back": "an (anrufen = ligar)",
+   "typeAnswer": [
+    "an"
+   ],
+   "skill": "de-trennbare-verben-a"
+  },
+  {
+   "id": "de-trennbare-verben-c3",
+   "themeId": "de-trennbare-verben",
+   "front": "Complete: Wir kaufen im Supermarkt ____. (einkaufen)",
+   "back": "ein (einkaufen = fazer compras)",
+   "typeAnswer": [
+    "ein"
+   ],
+   "skill": "de-trennbare-verben-a"
+  },
+  {
+   "id": "de-trennbare-verben-c4",
+   "themeId": "de-trennbare-verben",
+   "front": "Complete: Ich muss früh ____. (levantar)",
+   "back": "aufstehen (com modal, junto e no fim)",
+   "typeAnswer": [
+    "aufstehen"
+   ],
+   "skill": "de-trennbare-verben-b"
+  },
+  {
+   "id": "de-trennbare-verben-c5",
+   "themeId": "de-trennbare-verben",
+   "front": "Particípio de einkaufen",
+   "back": "eingekauft (-ge- entre prefixo e raiz)",
+   "typeAnswer": [
+    "eingekauft"
+   ],
+   "skill": "de-trennbare-verben-b"
+  },
+  {
+   "id": "de-trennbare-verben-c6",
+   "themeId": "de-trennbare-verben",
+   "front": "Traduza: assistir TV",
+   "back": "fernsehen (ich sehe fern)",
+   "typeAnswer": [
+    "fernsehen"
+   ],
+   "skill": "de-trennbare-verben-b"
+  },
+  {
+   "id": "de-perfekt-c1",
+   "themeId": "de-perfekt",
+   "front": "Particípio de lernen",
+   "back": "gelernt (ge- + raiz + -t)",
+   "typeAnswer": [
+    "gelernt"
+   ],
+   "skill": "de-perfekt-a"
+  },
+  {
+   "id": "de-perfekt-c2",
+   "themeId": "de-perfekt",
+   "front": "Particípio de lesen",
+   "back": "gelesen (forte: -en)",
+   "typeAnswer": [
+    "gelesen"
+   ],
+   "skill": "de-perfekt-a"
+  },
+  {
+   "id": "de-perfekt-c3",
+   "themeId": "de-perfekt",
+   "front": "Particípio de studieren",
+   "back": "studiert (verbos em -ieren não levam ge-)",
+   "typeAnswer": [
+    "studiert"
+   ],
+   "skill": "de-perfekt-a"
+  },
+  {
+   "id": "de-perfekt-c4",
+   "themeId": "de-perfekt",
+   "front": "Complete: Ich ____ nach Hause gegangen.",
+   "back": "bin (movimento: sein)",
+   "typeAnswer": [
+    "bin"
+   ],
+   "skill": "de-perfekt-b"
+  },
+  {
+   "id": "de-perfekt-c5",
+   "themeId": "de-perfekt",
+   "front": "Particípio de fahren",
+   "back": "gefahren (ist gefahren)",
+   "typeAnswer": [
+    "gefahren"
+   ],
+   "skill": "de-perfekt-b"
+  },
+  {
+   "id": "de-perfekt-c6",
+   "themeId": "de-perfekt",
+   "front": "Complete: Wir ____ zu Hause geblieben.",
+   "back": "sind (bleiben usa sein)",
+   "typeAnswer": [
+    "sind"
+   ],
+   "skill": "de-perfekt-b"
+  },
+  {
+   "id": "de-praeteritum-c1",
+   "themeId": "de-praeteritum",
+   "front": "Complete: Gestern ____ ich krank. (sein)",
+   "back": "war (ich war, du warst)",
+   "typeAnswer": [
+    "war"
+   ],
+   "skill": "de-praeteritum-a"
+  },
+  {
+   "id": "de-praeteritum-c2",
+   "themeId": "de-praeteritum",
+   "front": "Complete: Wir ____ keine Zeit. (haben)",
+   "back": "hatten (hatte, hatten)",
+   "typeAnswer": [
+    "hatten"
+   ],
+   "skill": "de-praeteritum-a"
+  },
+  {
+   "id": "de-praeteritum-c3",
+   "themeId": "de-praeteritum",
+   "front": "Complete: Er ____ nicht kommen. (können)",
+   "back": "konnte (sem trema)",
+   "typeAnswer": [
+    "konnte"
+   ],
+   "skill": "de-praeteritum-a"
+  },
+  {
+   "id": "de-praeteritum-c4",
+   "themeId": "de-praeteritum",
+   "front": "Complete: Sie (ela) ____ die Tür. (öffnen)",
+   "back": "öffnete (regular: -te)",
+   "typeAnswer": [
+    "öffnete"
+   ],
+   "skill": "de-praeteritum-b"
+  },
+  {
+   "id": "de-praeteritum-c5",
+   "themeId": "de-praeteritum",
+   "front": "Präteritum de gehen (er)",
+   "back": "ging (forte, sem terminação)",
+   "typeAnswer": [
+    "ging"
+   ],
+   "skill": "de-praeteritum-b"
+  },
+  {
+   "id": "de-praeteritum-c6",
+   "themeId": "de-praeteritum",
+   "front": "Präteritum de kommen (er)",
+   "back": "kam (forte)",
+   "typeAnswer": [
+    "kam"
+   ],
+   "skill": "de-praeteritum-b"
+  },
+  {
+   "id": "de-futur-c1",
+   "themeId": "de-futur",
+   "front": "Complete: ____ fliege ich nach Wien. (amanhã)",
+   "back": "Morgen (o presente indica futuro)",
+   "typeAnswer": [
+    "Morgen"
+   ],
+   "skill": "de-futur-a"
+  },
+  {
+   "id": "de-futur-c2",
+   "themeId": "de-futur",
+   "front": "Traduza: semana que vem",
+   "back": "nächste Woche (acusativo de tempo)",
+   "typeAnswer": [
+    "nächste Woche"
+   ],
+   "skill": "de-futur-a"
+  },
+  {
+   "id": "de-futur-c3",
+   "themeId": "de-futur",
+   "front": "Traduza: depois de amanhã",
+   "back": "übermorgen (vorgestern = anteontem)",
+   "typeAnswer": [
+    "übermorgen"
+   ],
+   "skill": "de-futur-a"
+  },
+  {
+   "id": "de-futur-c4",
+   "themeId": "de-futur",
+   "front": "Complete: Ich ____ dich anrufen. (werden)",
+   "back": "werde (ich werde)",
+   "typeAnswer": [
+    "werde"
+   ],
+   "skill": "de-futur-b"
+  },
+  {
+   "id": "de-futur-c5",
+   "themeId": "de-futur",
+   "front": "Complete: Du ____ es schaffen! (werden)",
+   "back": "wirst (irregular)",
+   "typeAnswer": [
+    "wirst"
+   ],
+   "skill": "de-futur-b"
+  },
+  {
+   "id": "de-futur-c6",
+   "themeId": "de-futur",
+   "front": "Complete: Es ____ morgen regnen. (werden)",
+   "back": "wird (previsão)",
+   "typeAnswer": [
+    "wird"
+   ],
+   "skill": "de-futur-b"
+  },
+  {
+   "id": "de-imperativ-c1",
+   "themeId": "de-imperativ",
+   "front": "Imperativo de kommen (du)",
+   "back": "Komm (sem -st)",
+   "typeAnswer": [
+    "Komm",
+    "Komme"
+   ],
+   "skill": "de-imperativ-a"
+  },
+  {
+   "id": "de-imperativ-c2",
+   "themeId": "de-imperativ",
+   "front": "Imperativo de lesen (du)",
+   "back": "Lies (e→ie se mantém)",
+   "typeAnswer": [
+    "Lies"
+   ],
+   "skill": "de-imperativ-a"
+  },
+  {
+   "id": "de-imperativ-c3",
+   "themeId": "de-imperativ",
+   "front": "Imperativo de warten (ihr)",
+   "back": "Wartet (igual ao presente de ihr)",
+   "typeAnswer": [
+    "Wartet"
+   ],
+   "skill": "de-imperativ-a"
+  },
+  {
+   "id": "de-imperativ-c4",
+   "themeId": "de-imperativ",
+   "front": "Imperativo de sein (du)",
+   "back": "Sei (Sei ruhig!)",
+   "typeAnswer": [
+    "Sei"
+   ],
+   "skill": "de-imperativ-a"
+  },
+  {
+   "id": "de-imperativ-c5",
+   "themeId": "de-imperativ",
+   "front": "Imperativo de warten (Sie)",
+   "back": "Warten Sie (verbo + Sie)",
+   "typeAnswer": [
+    "Warten Sie"
+   ],
+   "skill": "de-imperativ-b"
+  },
+  {
+   "id": "de-imperativ-c6",
+   "themeId": "de-imperativ",
+   "front": "Complete: ____ Sie bitte Platz! (nehmen)",
+   "back": "Nehmen (Sente-se, por favor)",
+   "typeAnswer": [
+    "Nehmen"
+   ],
+   "skill": "de-imperativ-b"
+  },
+  {
+   "id": "de-konjunktiv2-c1",
+   "themeId": "de-konjunktiv2",
+   "front": "Complete: Ich ____ gern nach Wien fahren.",
+   "back": "würde (würde + infinitivo)",
+   "typeAnswer": [
+    "würde"
+   ],
+   "skill": "de-konjunktiv2-a"
+  },
+  {
+   "id": "de-konjunktiv2-c2",
+   "themeId": "de-konjunktiv2",
+   "front": "Complete: Was ____ du machen?",
+   "back": "würdest (du würdest)",
+   "typeAnswer": [
+    "würdest"
+   ],
+   "skill": "de-konjunktiv2-a"
+  },
+  {
+   "id": "de-konjunktiv2-c3",
+   "themeId": "de-konjunktiv2",
+   "front": "Complete: Wenn ich reich ____, würde ich reisen. (sein)",
+   "back": "wäre (hipótese)",
+   "typeAnswer": [
+    "wäre"
+   ],
+   "skill": "de-konjunktiv2-b"
+  },
+  {
+   "id": "de-konjunktiv2-c4",
+   "themeId": "de-konjunktiv2",
+   "front": "Complete: Ich ____ gern einen Kaffee. (haben)",
+   "back": "hätte (pedido educado)",
+   "typeAnswer": [
+    "hätte"
+   ],
+   "skill": "de-konjunktiv2-b"
+  },
+  {
+   "id": "de-konjunktiv2-c5",
+   "themeId": "de-konjunktiv2",
+   "front": "Complete: ____ Sie mir helfen? (können)",
+   "back": "Könnten (pedido educado)",
+   "typeAnswer": [
+    "Könnten"
+   ],
+   "skill": "de-konjunktiv2-b"
+  },
+  {
+   "id": "de-konjunktiv2-c6",
+   "themeId": "de-konjunktiv2",
+   "front": "Complete: Wenn ich Zeit ____, käme ich. (haben)",
+   "back": "hätte (condição irreal)",
+   "typeAnswer": [
+    "hätte"
+   ],
+   "skill": "de-konjunktiv2-b"
+  },
+  {
+   "id": "de-passiv-c1",
+   "themeId": "de-passiv",
+   "front": "Complete: Das Haus ____ gebaut. (presente)",
+   "back": "wird (werden, er/sie/es)",
+   "typeAnswer": [
+    "wird"
+   ],
+   "skill": "de-passiv-a"
+  },
+  {
+   "id": "de-passiv-c2",
+   "themeId": "de-passiv",
+   "front": "Complete: Hier ____ viele Sprachen gesprochen.",
+   "back": "werden (plural)",
+   "typeAnswer": [
+    "werden"
+   ],
+   "skill": "de-passiv-a"
+  },
+  {
+   "id": "de-passiv-c3",
+   "themeId": "de-passiv",
+   "front": "Particípio de schreiben",
+   "back": "geschrieben (Der Brief wird geschrieben)",
+   "typeAnswer": [
+    "geschrieben"
+   ],
+   "skill": "de-passiv-a"
+  },
+  {
+   "id": "de-passiv-c4",
+   "themeId": "de-passiv",
+   "front": "Complete: Die Stadt ____ 1945 zerstört. (Präteritum)",
+   "back": "wurde (passado)",
+   "typeAnswer": [
+    "wurde"
+   ],
+   "skill": "de-passiv-b"
+  },
+  {
+   "id": "de-passiv-c5",
+   "themeId": "de-passiv",
+   "front": "Complete: Der Brief ist geschrieben ____. (Perfekt)",
+   "back": "worden (worden, não geworden)",
+   "typeAnswer": [
+    "worden"
+   ],
+   "skill": "de-passiv-b"
+  },
+  {
+   "id": "de-passiv-c6",
+   "themeId": "de-passiv",
+   "front": "Complete: Das Bild wurde ____ Picasso gemalt.",
+   "back": "von (agente: von + dativo)",
+   "typeAnswer": [
+    "von"
+   ],
+   "skill": "de-passiv-b"
+  },
+  {
+   "id": "de-artikel-genus-c1",
+   "themeId": "de-artikel-genus",
+   "front": "Complete o artigo: ____ Zeitung (jornal)",
+   "back": "die (-ung: feminino)",
+   "typeAnswer": [
+    "die"
+   ],
+   "skill": "de-artikel-genus-a"
+  },
+  {
+   "id": "de-artikel-genus-c2",
+   "themeId": "de-artikel-genus",
+   "front": "Complete o artigo: ____ Mädchen (menina)",
+   "back": "das (-chen: neutro)",
+   "typeAnswer": [
+    "das"
+   ],
+   "skill": "de-artikel-genus-a"
+  },
+  {
+   "id": "de-artikel-genus-c3",
+   "themeId": "de-artikel-genus",
+   "front": "Complete o artigo: ____ Freundschaft (amizade)",
+   "back": "die (-schaft: feminino)",
+   "typeAnswer": [
+    "die"
+   ],
+   "skill": "de-artikel-genus-a"
+  },
+  {
+   "id": "de-artikel-genus-c4",
+   "themeId": "de-artikel-genus",
+   "front": "Plural de das Kind",
+   "back": "die Kinder (-er)",
+   "typeAnswer": [
+    "die Kinder",
+    "Kinder"
+   ],
+   "skill": "de-artikel-genus-b"
+  },
+  {
+   "id": "de-artikel-genus-c5",
+   "themeId": "de-artikel-genus",
+   "front": "Plural de der Tisch",
+   "back": "die Tische (-e)",
+   "typeAnswer": [
+    "die Tische",
+    "Tische"
+   ],
+   "skill": "de-artikel-genus-b"
+  },
+  {
+   "id": "de-artikel-genus-c6",
+   "themeId": "de-artikel-genus",
+   "front": "Plural de das Auto",
+   "back": "die Autos (-s)",
+   "typeAnswer": [
+    "die Autos",
+    "Autos"
+   ],
+   "skill": "de-artikel-genus-b"
+  },
+  {
+   "id": "de-nominativ-akkusativ-c1",
+   "themeId": "de-nominativ-akkusativ",
+   "front": "Complete: Das ist ____ Hund. (um)",
+   "back": "ein (depois de sein: nominativo)",
+   "typeAnswer": [
+    "ein"
+   ],
+   "skill": "de-nominativ-akkusativ-a"
+  },
+  {
+   "id": "de-nominativ-akkusativ-c2",
+   "themeId": "de-nominativ-akkusativ",
+   "front": "Complete: ____ Mann schläft. (o)",
+   "back": "Der (sujeito)",
+   "typeAnswer": [
+    "Der"
+   ],
+   "skill": "de-nominativ-akkusativ-a"
+  },
+  {
+   "id": "de-nominativ-akkusativ-c3",
+   "themeId": "de-nominativ-akkusativ",
+   "front": "Complete: Ich habe ____ Hund. (um)",
+   "back": "einen (objeto direto masculino)",
+   "typeAnswer": [
+    "einen"
+   ],
+   "skill": "de-nominativ-akkusativ-b"
+  },
+  {
+   "id": "de-nominativ-akkusativ-c4",
+   "themeId": "de-nominativ-akkusativ",
+   "front": "Complete: Ich sehe ____ Mann. (o)",
+   "back": "den (der→den)",
+   "typeAnswer": [
+    "den"
+   ],
+   "skill": "de-nominativ-akkusativ-b"
+  },
+  {
+   "id": "de-nominativ-akkusativ-c5",
+   "themeId": "de-nominativ-akkusativ",
+   "front": "Complete: Ich habe ____ Bruder. (nenhum)",
+   "back": "keinen (kein→keinen)",
+   "typeAnswer": [
+    "keinen"
+   ],
+   "skill": "de-nominativ-akkusativ-b"
+  },
+  {
+   "id": "de-nominativ-akkusativ-c6",
+   "themeId": "de-nominativ-akkusativ",
+   "front": "Complete: Das Geschenk ist für ____ Vater. (o)",
+   "back": "den (für + acusativo)",
+   "typeAnswer": [
+    "den"
+   ],
+   "skill": "de-nominativ-akkusativ-b"
+  },
+  {
+   "id": "de-dativ-c1",
+   "themeId": "de-dativ",
+   "front": "Complete: Ich fahre mit ____ Bus. (o)",
+   "back": "dem (mit + dativo)",
+   "typeAnswer": [
+    "dem"
+   ],
+   "skill": "de-dativ-a"
+  },
+  {
+   "id": "de-dativ-c2",
+   "themeId": "de-dativ",
+   "front": "Complete: Ich gehe ____ Arzt. (ao)",
+   "back": "zum (zu + dem)",
+   "typeAnswer": [
+    "zum"
+   ],
+   "skill": "de-dativ-a"
+  },
+  {
+   "id": "de-dativ-c3",
+   "themeId": "de-dativ",
+   "front": "Complete: Ich wohne ____ zwei Jahren hier. (há)",
+   "back": "seit (seit + dativo)",
+   "typeAnswer": [
+    "seit"
+   ],
+   "skill": "de-dativ-a"
+  },
+  {
+   "id": "de-dativ-c4",
+   "themeId": "de-dativ",
+   "front": "Complete: Ich helfe ____ Frau. (a)",
+   "back": "der (die→der)",
+   "typeAnswer": [
+    "der"
+   ],
+   "skill": "de-dativ-b"
+  },
+  {
+   "id": "de-dativ-c5",
+   "themeId": "de-dativ",
+   "front": "Complete: Das Buch gehört ____ Kind. (o)",
+   "back": "dem (das→dem)",
+   "typeAnswer": [
+    "dem"
+   ],
+   "skill": "de-dativ-b"
+  },
+  {
+   "id": "de-dativ-c6",
+   "themeId": "de-dativ",
+   "front": "Complete: Wie gefällt ____ der Film? (a você, informal)",
+   "back": "dir (gefallen + dativo)",
+   "typeAnswer": [
+    "dir"
+   ],
+   "skill": "de-dativ-b"
+  },
+  {
+   "id": "de-genitiv-c1",
+   "themeId": "de-genitiv",
+   "front": "Complete: das Auto ____ Mannes",
+   "back": "des (masculino: des + -es)",
+   "typeAnswer": [
+    "des"
+   ],
+   "skill": "de-genitiv-a"
+  },
+  {
+   "id": "de-genitiv-c2",
+   "themeId": "de-genitiv",
+   "front": "Complete: die Tasche ____ Frau",
+   "back": "der (feminino: der)",
+   "typeAnswer": [
+    "der"
+   ],
+   "skill": "de-genitiv-a"
+  },
+  {
+   "id": "de-genitiv-c3",
+   "themeId": "de-genitiv",
+   "front": "Complete: Das ist ____ Fahrrad. (de Anna)",
+   "back": "Annas (nome + s, sem apóstrofo)",
+   "typeAnswer": [
+    "Annas"
+   ],
+   "skill": "de-genitiv-a"
+  },
+  {
+   "id": "de-genitiv-c4",
+   "themeId": "de-genitiv",
+   "front": "Complete: ____ des Regens bleiben wir hier. (por causa)",
+   "back": "Wegen (causa)",
+   "typeAnswer": [
+    "Wegen"
+   ],
+   "skill": "de-genitiv-b"
+  },
+  {
+   "id": "de-genitiv-c5",
+   "themeId": "de-genitiv",
+   "front": "Complete: ____ des Regens gehen wir spazieren. (apesar)",
+   "back": "Trotz (concessão)",
+   "typeAnswer": [
+    "Trotz"
+   ],
+   "skill": "de-genitiv-b"
+  },
+  {
+   "id": "de-genitiv-c6",
+   "themeId": "de-genitiv",
+   "front": "Complete: ____ des Films schlief er ein. (durante)",
+   "back": "Während (tempo)",
+   "typeAnswer": [
+    "Während"
+   ],
+   "skill": "de-genitiv-b"
+  },
+  {
+   "id": "de-pronomen-c1",
+   "themeId": "de-pronomen",
+   "front": "Complete: Ich liebe ____. (você)",
+   "back": "dich (acusativo de du)",
+   "typeAnswer": [
+    "dich"
+   ],
+   "skill": "de-pronomen-a"
+  },
+  {
+   "id": "de-pronomen-c2",
+   "themeId": "de-pronomen",
+   "front": "Complete: Ich sehe ____ nicht. (ele)",
+   "back": "ihn (acusativo de er)",
+   "typeAnswer": [
+    "ihn"
+   ],
+   "skill": "de-pronomen-a"
+  },
+  {
+   "id": "de-pronomen-c3",
+   "themeId": "de-pronomen",
+   "front": "Complete: Ich freue ____! (reflexivo)",
+   "back": "mich (sich freuen)",
+   "typeAnswer": [
+    "mich"
+   ],
+   "skill": "de-pronomen-a"
+  },
+  {
+   "id": "de-pronomen-c4",
+   "themeId": "de-pronomen",
+   "front": "Complete: Das ist ____ Haus. (meu)",
+   "back": "mein (neutro, sem terminação)",
+   "typeAnswer": [
+    "mein"
+   ],
+   "skill": "de-pronomen-b"
+  },
+  {
+   "id": "de-pronomen-c5",
+   "themeId": "de-pronomen",
+   "front": "Complete: Anna sucht ____ Schlüssel (singular). (dela)",
+   "back": "ihren (der Schlüssel, acusativo)",
+   "typeAnswer": [
+    "ihren"
+   ],
+   "skill": "de-pronomen-b"
+  },
+  {
+   "id": "de-pronomen-c6",
+   "themeId": "de-pronomen",
+   "front": "Complete: Wo ist ____ Tasche? (sua, informal)",
+   "back": "deine (feminino: -e)",
+   "typeAnswer": [
+    "deine"
+   ],
+   "skill": "de-pronomen-b"
+  },
+  {
+   "id": "de-wechselpraepositionen-c1",
+   "themeId": "de-wechselpraepositionen",
+   "front": "Complete: Ich gehe ____ Kino. (ao)",
+   "back": "ins (in + das)",
+   "typeAnswer": [
+    "ins",
+    "in das"
+   ],
+   "skill": "de-wechselpraepositionen-a"
+  },
+  {
+   "id": "de-wechselpraepositionen-c2",
+   "themeId": "de-wechselpraepositionen",
+   "front": "Complete: Ich lege das Buch auf ____ Tisch.",
+   "back": "den (para onde: acusativo)",
+   "typeAnswer": [
+    "den"
+   ],
+   "skill": "de-wechselpraepositionen-a"
+  },
+  {
+   "id": "de-wechselpraepositionen-c3",
+   "themeId": "de-wechselpraepositionen",
+   "front": "Complete: Wir fahren in ____ Schweiz.",
+   "back": "die (die Schweiz, destino)",
+   "typeAnswer": [
+    "die"
+   ],
+   "skill": "de-wechselpraepositionen-a"
+  },
+  {
+   "id": "de-wechselpraepositionen-c4",
+   "themeId": "de-wechselpraepositionen",
+   "front": "Complete: Ich bin ____ Kino. (no)",
+   "back": "im (in + dem)",
+   "typeAnswer": [
+    "im",
+    "in dem"
+   ],
+   "skill": "de-wechselpraepositionen-b"
+  },
+  {
+   "id": "de-wechselpraepositionen-c5",
+   "themeId": "de-wechselpraepositionen",
+   "front": "Complete: Das Buch liegt auf ____ Tisch.",
+   "back": "dem (onde: dativo)",
+   "typeAnswer": [
+    "dem"
+   ],
+   "skill": "de-wechselpraepositionen-b"
+  },
+  {
+   "id": "de-wechselpraepositionen-c6",
+   "themeId": "de-wechselpraepositionen",
+   "front": "Complete: Das Bild hängt an ____ Wand.",
+   "back": "der (die Wand, dativo)",
+   "typeAnswer": [
+    "der"
+   ],
+   "skill": "de-wechselpraepositionen-b"
+  },
+  {
+   "id": "de-adjektivdeklination-c1",
+   "themeId": "de-adjektivdeklination",
+   "front": "Complete: der ____ Mann (gut)",
+   "back": "gute (nominativo)",
+   "typeAnswer": [
+    "gute"
+   ],
+   "skill": "de-adjektivdeklination-a"
+  },
+  {
+   "id": "de-adjektivdeklination-c2",
+   "themeId": "de-adjektivdeklination",
+   "front": "Complete: mit dem ____ Auto (neu)",
+   "back": "neuen (dativo: -en)",
+   "typeAnswer": [
+    "neuen"
+   ],
+   "skill": "de-adjektivdeklination-a"
+  },
+  {
+   "id": "de-adjektivdeklination-c3",
+   "themeId": "de-adjektivdeklination",
+   "front": "Complete: die ____ Kinder (klein, plural)",
+   "back": "kleinen (plural com artigo: -en)",
+   "typeAnswer": [
+    "kleinen"
+   ],
+   "skill": "de-adjektivdeklination-a"
+  },
+  {
+   "id": "de-adjektivdeklination-c4",
+   "themeId": "de-adjektivdeklination",
+   "front": "Complete: ein ____ Mann (gut)",
+   "back": "guter (mostra o masculino)",
+   "typeAnswer": [
+    "guter"
+   ],
+   "skill": "de-adjektivdeklination-b"
+  },
+  {
+   "id": "de-adjektivdeklination-c5",
+   "themeId": "de-adjektivdeklination",
+   "front": "Complete: ein ____ Auto (neu)",
+   "back": "neues (mostra o neutro)",
+   "typeAnswer": [
+    "neues"
+   ],
+   "skill": "de-adjektivdeklination-b"
+  },
+  {
+   "id": "de-adjektivdeklination-c6",
+   "themeId": "de-adjektivdeklination",
+   "front": "Complete: Ich trinke ____ Kaffee. (kalt, sem artigo)",
+   "back": "kalten (acusativo masculino)",
+   "typeAnswer": [
+    "kalten"
+   ],
+   "skill": "de-adjektivdeklination-b"
+  },
+  {
+   "id": "de-komparativ-c1",
+   "themeId": "de-komparativ",
+   "front": "Complete: Berlin ist ____ als Bonn. (groß)",
+   "back": "größer (trema + -er)",
+   "typeAnswer": [
+    "größer"
+   ],
+   "skill": "de-komparativ-a"
+  },
+  {
+   "id": "de-komparativ-c2",
+   "themeId": "de-komparativ",
+   "front": "Complete: Er ist so alt ____ ich.",
+   "back": "wie (igualdade: so ... wie)",
+   "typeAnswer": [
+    "wie"
+   ],
+   "skill": "de-komparativ-a"
+  },
+  {
+   "id": "de-komparativ-c3",
+   "themeId": "de-komparativ",
+   "front": "Complete: Sie läuft schneller ____ ich.",
+   "back": "als (diferença: als)",
+   "typeAnswer": [
+    "als"
+   ],
+   "skill": "de-komparativ-a"
+  },
+  {
+   "id": "de-komparativ-c4",
+   "themeId": "de-komparativ",
+   "front": "Comparativo de gut",
+   "back": "besser (gut, besser, am besten)",
+   "typeAnswer": [
+    "besser"
+   ],
+   "skill": "de-komparativ-b"
+  },
+  {
+   "id": "de-komparativ-c5",
+   "themeId": "de-komparativ",
+   "front": "Comparativo de viel",
+   "back": "mehr (viel, mehr, am meisten)",
+   "typeAnswer": [
+    "mehr"
+   ],
+   "skill": "de-komparativ-b"
+  },
+  {
+   "id": "de-komparativ-c6",
+   "themeId": "de-komparativ",
+   "front": "Complete: Im Winter ist es am ____. (kalt)",
+   "back": "kältesten (am + -(e)sten)",
+   "typeAnswer": [
+    "kältesten"
+   ],
+   "skill": "de-komparativ-b"
+  },
+  {
+   "id": "de-wortstellung-c1",
+   "themeId": "de-wortstellung",
+   "front": "Complete: Heute ____ ich zu Hause. (bleiben)",
+   "back": "bleibe (tempo, verbo, sujeito)",
+   "typeAnswer": [
+    "bleibe"
+   ],
+   "skill": "de-wortstellung-a"
+  },
+  {
+   "id": "de-wortstellung-c2",
+   "themeId": "de-wortstellung",
+   "front": "Reescreva começando por \"Morgen\": Ich fahre nach Köln.",
+   "back": "Morgen fahre ich nach Köln (inversão)",
+   "typeAnswer": [
+    "Morgen fahre ich nach Köln"
+   ],
+   "skill": "de-wortstellung-a"
+  },
+  {
+   "id": "de-wortstellung-c3",
+   "themeId": "de-wortstellung",
+   "front": "Complete: Am Abend ____ wir Musik. (hören)",
+   "back": "hören (verbo em 2º)",
+   "typeAnswer": [
+    "hören"
+   ],
+   "skill": "de-wortstellung-a"
+  },
+  {
+   "id": "de-wortstellung-c4",
+   "themeId": "de-wortstellung",
+   "front": "Complete: Ich habe ____ Zeit. (nenhum)",
+   "back": "keine (die Zeit)",
+   "typeAnswer": [
+    "keine"
+   ],
+   "skill": "de-wortstellung-b"
+  },
+  {
+   "id": "de-wortstellung-c5",
+   "themeId": "de-wortstellung",
+   "front": "Complete: Ich komme heute ____. (não)",
+   "back": "nicht (nega a ação)",
+   "typeAnswer": [
+    "nicht"
+   ],
+   "skill": "de-wortstellung-b"
+  },
+  {
+   "id": "de-wortstellung-c6",
+   "themeId": "de-wortstellung",
+   "front": "Transforme em pergunta: Du wohnst hier.",
+   "back": "Wohnst du hier? (verbo em primeiro)",
+   "typeAnswer": [
+    "Wohnst du hier?"
+   ],
+   "skill": "de-wortstellung-b"
+  },
+  {
+   "id": "de-nebensaetze-c1",
+   "themeId": "de-nebensaetze",
+   "front": "Traduza: Eu estudo porque quero aprender.",
+   "back": "Ich lerne, weil ich lernen will (O verbo will vai para o final com weil)",
+   "typeAnswer": [
+    "Ich lerne, weil ich lernen will"
+   ],
+   "skill": "de-nebensaetze-a"
+  },
+  {
+   "id": "de-nebensaetze-c2",
+   "themeId": "de-nebensaetze",
+   "front": "Complete: Ich glaube, ____ er kommt.",
+   "back": "dass (Dass introduz uma oração subordinada com sentido de que)",
+   "typeAnswer": [
+    "dass"
+   ],
+   "skill": "de-nebensaetze-a"
+  },
+  {
+   "id": "de-nebensaetze-c3",
+   "themeId": "de-nebensaetze",
+   "front": "Traduza: Se estiver sol, eu vou.",
+   "back": "Wenn es sonnig ist, gehe ich (Wenn introduz condição e desloca o verbo)",
+   "typeAnswer": [
+    "Wenn es sonnig ist, gehe ich"
+   ],
+   "skill": "de-nebensaetze-a"
+  },
+  {
+   "id": "de-nebensaetze-c4",
+   "themeId": "de-nebensaetze",
+   "front": "Complete: Ich bin müde, ____ lerne ich.",
+   "back": "deshalb (Deshalb significa por isso e mantém o verbo na segunda posição)",
+   "typeAnswer": [
+    "deshalb"
+   ],
+   "skill": "de-nebensaetze-b"
+  },
+  {
+   "id": "de-nebensaetze-c5",
+   "themeId": "de-nebensaetze",
+   "front": "Traduza: Está chovendo, mesmo assim eu saio.",
+   "back": "Es regnet, trotzdem gehe ich raus (Trotzdem significa apesar disso e exige inversão)",
+   "typeAnswer": [
+    "Es regnet, trotzdem gehe ich raus"
+   ],
+   "skill": "de-nebensaetze-b"
+  },
+  {
+   "id": "de-nebensaetze-c6",
+   "themeId": "de-nebensaetze",
+   "front": "Complete: Er ist krank, ____ arbeitet er.",
+   "back": "trotzdem (Trotzdem expressa contraste com o fato de ele estar doente)",
+   "typeAnswer": [
+    "trotzdem"
+   ],
+   "skill": "de-nebensaetze-b"
+  },
+  {
+   "id": "de-falsche-freunde-c1",
+   "themeId": "de-falsche-freunde",
+   "front": "Traduza: Eu recebo um presente.",
+   "back": "Ich bekomme ein Geschenk (Bekommen significa receber ou ganhar)",
+   "typeAnswer": [
+    "Ich bekomme ein Geschenk"
+   ],
+   "skill": "de-falsche-freunde-a"
+  },
+  {
+   "id": "de-falsche-freunde-c2",
+   "themeId": "de-falsche-freunde",
+   "front": "O que significa Gift em alemão?",
+   "back": "Veneno (Presente em alemão é Geschenk)",
+   "typeAnswer": [
+    "veneno"
+   ],
+   "skill": "de-falsche-freunde-a"
+  },
+  {
+   "id": "de-falsche-freunde-c3",
+   "themeId": "de-falsche-freunde",
+   "front": "Complete: Mein ____ ist im Büro. (Meu chefe)",
+   "back": "Chef (Chef refere-se ao superior hierárquico no trabalho)",
+   "typeAnswer": [
+    "Chef"
+   ],
+   "skill": "de-falsche-freunde-b"
+  },
+  {
+   "id": "de-falsche-freunde-c4",
+   "themeId": "de-falsche-freunde",
+   "front": "Traduza: Ela usa uma saia.",
+   "back": "Sie trägt einen Rock (Rock significa saia em alemão)",
+   "typeAnswer": [
+    "Sie trägt einen Rock"
+   ],
+   "skill": "de-falsche-freunde-b"
+  },
+  {
+   "id": "de-falsche-freunde-c5",
+   "themeId": "de-falsche-freunde",
+   "front": "O que significa Eventuell?",
+   "back": "Possivelmente (Não significa eventualmente como no sentido de às vezes)",
+   "typeAnswer": [
+    "possivelmente",
+    "talvez"
+   ],
+   "skill": "de-falsche-freunde-b"
+  },
+  {
+   "id": "de-falsche-freunde-c6",
+   "themeId": "de-falsche-freunde",
+   "front": "Traduza: O cachorro é comportado.",
+   "back": "Der Hund ist brav (Brav significa comportado ou bem educado)",
+   "typeAnswer": [
+    "Der Hund ist brav"
+   ],
+   "skill": "de-falsche-freunde-a"
+  },
+  {
+   "id": "de-familie-haus-c1",
+   "themeId": "de-familie-haus",
+   "front": "Traduza: Meus pais moram aqui.",
+   "back": "Meine Eltern wohnen hier (Eltern é o plural para pai e mãe)",
+   "typeAnswer": [
+    "Meine Eltern wohnen hier"
+   ],
+   "skill": "de-familie-haus-a"
+  },
+  {
+   "id": "de-familie-haus-c2",
+   "themeId": "de-familie-haus",
+   "front": "Como se diz sobrinho em alemão?",
+   "back": "Neffe (Sobrinha seria Nichte)",
+   "typeAnswer": [
+    "Neffe"
+   ],
+   "skill": "de-familie-haus-a"
+  },
+  {
+   "id": "de-familie-haus-c3",
+   "themeId": "de-familie-haus",
+   "front": "Traduza: A cozinha é pequena.",
+   "back": "Die Küche ist klein (Küche é o cômodo onde se cozinha)",
+   "typeAnswer": [
+    "Die Küche ist klein"
+   ],
+   "skill": "de-familie-haus-b"
+  },
+  {
+   "id": "de-familie-haus-c4",
+   "themeId": "de-familie-haus",
+   "front": "Complete: Das ____ steht im Schlafzimmer. (A cama)",
+   "back": "Bett (Bett é um substantivo neutro em alemão)",
+   "typeAnswer": [
+    "Bett"
+   ],
+   "skill": "de-familie-haus-b"
+  },
+  {
+   "id": "de-familie-haus-c5",
+   "themeId": "de-familie-haus",
+   "front": "Traduza: Eu tenho um irmão.",
+   "back": "Ich habe einen Bruder (Bruder é o masculino singular)",
+   "typeAnswer": [
+    "Ich habe einen Bruder"
+   ],
+   "skill": "de-familie-haus-a"
+  },
+  {
+   "id": "de-familie-haus-c6",
+   "themeId": "de-familie-haus",
+   "front": "Complete: Das ____ ist im Wohnzimmer. (O sofá)",
+   "back": "Sofa (Embora seja das Sofa, muitos usam Couch como die Couch)",
+   "typeAnswer": [
+    "Sofa"
+   ],
+   "skill": "de-familie-haus-b"
+  },
+  {
+   "id": "de-essen-trinken-c1",
+   "themeId": "de-essen-trinken",
+   "front": "Traduza: Eu bebo água mineral.",
+   "back": "Ich trinke Mineralwasser (Mineralwasser é o termo comum para água)",
+   "typeAnswer": [
+    "Ich trinke Mineralwasser"
+   ],
+   "skill": "de-essen-trinken-a"
+  },
+  {
+   "id": "de-essen-trinken-c2",
+   "themeId": "de-essen-trinken",
+   "front": "Como se diz pãozinho em alemão?",
+   "back": "Brötchen (O sufixo chen indica diminutivo e torna a palavra neutra)",
+   "typeAnswer": [
+    "Brötchen"
+   ],
+   "skill": "de-essen-trinken-a"
+  },
+  {
+   "id": "de-essen-trinken-c3",
+   "themeId": "de-essen-trinken",
+   "front": "Traduza: A conta, por favor.",
+   "back": "Die Rechnung, bitte (Rechnung é a conta a ser paga no restaurante)",
+   "typeAnswer": [
+    "Die Rechnung, bitte"
+   ],
+   "skill": "de-essen-trinken-b"
+  },
+  {
+   "id": "de-essen-trinken-c4",
+   "themeId": "de-essen-trinken",
+   "front": "Complete: Ich ____ gern einen Kaffee. (Eu gostaria)",
+   "back": "hätte (Hätte gern é a forma polida de expressar um desejo)",
+   "typeAnswer": [
+    "hätte"
+   ],
+   "skill": "de-essen-trinken-b"
+  },
+  {
+   "id": "de-essen-trinken-c5",
+   "themeId": "de-essen-trinken",
+   "front": "Traduza: Onde está o leite?",
+   "back": "Wo ist die Milch? (Milch é um substantivo feminino)",
+   "typeAnswer": [
+    "Wo ist die Milch?"
+   ],
+   "skill": "de-essen-trinken-a"
+  },
+  {
+   "id": "de-essen-trinken-c6",
+   "themeId": "de-essen-trinken",
+   "front": "Como se diz legumes em alemão?",
+   "back": "Gemüse (Gemüse é um substantivo singular coletivo neutro)",
+   "typeAnswer": [
+    "Gemüse"
+   ],
+   "skill": "de-essen-trinken-b"
+  },
+  {
+   "id": "de-reisen-arbeit-c1",
+   "themeId": "de-reisen-arbeit",
+   "front": "Traduza: O trem chega às dez.",
+   "back": "Der Zug kommt um zehn Uhr an (Ankommen é um verbo separável)",
+   "typeAnswer": [
+    "Der Zug kommt um zehn Uhr an"
+   ],
+   "skill": "de-reisen-arbeit-a"
+  },
+  {
+   "id": "de-reisen-arbeit-c2",
+   "themeId": "de-reisen-arbeit",
+   "front": "Como se diz aeroporto em alemão?",
+   "back": "Flughafen (Uma junção de voo e porto)",
+   "typeAnswer": [
+    "Flughafen"
+   ],
+   "skill": "de-reisen-arbeit-a"
+  },
+  {
+   "id": "de-reisen-arbeit-c3",
+   "themeId": "de-reisen-arbeit",
+   "front": "Traduza: Eu sou médico.",
+   "back": "Ich bin Arzt (Arzt é a profissão masculina)",
+   "typeAnswer": [
+    "Ich bin Arzt"
+   ],
+   "skill": "de-reisen-arbeit-b"
+  },
+  {
+   "id": "de-reisen-arbeit-c4",
+   "themeId": "de-reisen-arbeit",
+   "front": "Complete: Mein ____ ist im Zentrum. (Escritório)",
+   "back": "Büro (Büro é o local físico de trabalho administrativo)",
+   "typeAnswer": [
+    "Büro"
+   ],
+   "skill": "de-reisen-arbeit-b"
+  },
+  {
+   "id": "de-reisen-arbeit-c5",
+   "themeId": "de-reisen-arbeit",
+   "front": "Traduza: Siga direto.",
+   "back": "Gehen Sie geradeaus (Geradeaus indica direção sem curvas)",
+   "typeAnswer": [
+    "Gehen Sie geradeaus"
+   ],
+   "skill": "de-reisen-arbeit-a"
+  },
+  {
+   "id": "de-reisen-arbeit-c6",
+   "themeId": "de-reisen-arbeit",
+   "front": "Como se diz desempregado em alemão?",
+   "back": "arbeitslos (o sufixo -los indica falta de algo)",
+   "typeAnswer": [
+    "arbeitslos"
+   ],
+   "skill": "de-reisen-arbeit-b"
+  },
+  {
+   "id": "de-lesen-c1",
+   "themeId": "de-lesen",
+   "front": "O que procurar primeiro em um texto longo?",
+   "back": "Palavras-chave e títulos (Ajuda a prever o tema do texto)",
+   "skill": "de-lesen-a"
+  },
+  {
+   "id": "de-lesen-c2",
+   "themeId": "de-lesen",
+   "front": "O que significa 'trotz' em um texto?",
+   "back": "Apesar de (Indica uma oposição ou concessão no argumento)",
+   "typeAnswer": [
+    "Apesar de"
+   ],
+   "skill": "de-lesen-b"
+  },
+  {
+   "id": "de-lesen-c3",
+   "themeId": "de-lesen",
+   "front": "Como identificar a ideia central de um parágrafo?",
+   "back": "Lendo a primeira e a última frase (Geralmente contêm a tese ou conclusão)",
+   "skill": "de-lesen-a"
+  },
+  {
+   "id": "de-lesen-c4",
+   "themeId": "de-lesen",
+   "front": "O que 'jedoch' indica em uma frase?",
+   "back": "Contraste (Funciona como um 'porém' ou 'contudo')",
+   "typeAnswer": [
+    "contraste",
+    "porém"
+   ],
+   "skill": "de-lesen-b"
+  },
+  {
+   "id": "de-lesen-c5",
+   "themeId": "de-lesen",
+   "front": "Traduza a palavra 'Ergebnis'.",
+   "back": "Resultado (Muito comum em textos informativos ou científicos)",
+   "typeAnswer": [
+    "resultado"
+   ],
+   "skill": "de-lesen-b"
+  },
+  {
+   "id": "de-lesen-c6",
+   "themeId": "de-lesen",
+   "front": "O que fazer ao encontrar uma palavra desconhecida?",
+   "back": "Tentar deduzir pelo contexto (Não pare a leitura imediatamente)",
+   "skill": "de-lesen-a"
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "de-begruessung-q1",
+   "type": "text",
+   "themeId": "de-begruessung",
+   "skill": "de-begruessung-a",
+   "prompt": "Você encontra um amigo. O que diz?",
+   "options": {
+    "A": "Guten Tag, Herr Müller.",
+    "B": "Hallo! Wie geht's?",
+    "C": "Auf Wiedersehen!",
+    "D": "Wie geht es Ihnen?"
+   },
+   "answer": "B",
+   "explanation": "Hallo e Wie geht's são informais."
+  },
+  {
+   "id": "de-begruessung-q2",
+   "type": "text",
+   "themeId": "de-begruessung",
+   "skill": "de-begruessung-a",
+   "prompt": "Complete: Ich ____ Lukas.",
+   "options": {
+    "A": "heißen",
+    "B": "heiße",
+    "C": "bin heiße",
+    "D": "heißt"
+   },
+   "answer": "B",
+   "explanation": "Ich: -e."
+  },
+  {
+   "id": "de-begruessung-q3",
+   "type": "text",
+   "themeId": "de-begruessung",
+   "skill": "de-begruessung-a",
+   "prompt": "Complete: Ich komme ____ Brasilien.",
+   "options": {
+    "A": "aus",
+    "B": "zu",
+    "C": "von nach",
+    "D": "in"
+   },
+   "answer": "A",
+   "explanation": "Origem: aus."
+  },
+  {
+   "id": "de-begruessung-q4",
+   "type": "text",
+   "themeId": "de-begruessung",
+   "skill": "de-begruessung-a",
+   "prompt": "Alguém pergunta \"Wie geht's?\". Qual é uma boa resposta?",
+   "options": {
+    "A": "Gut, danke. Und dir?",
+    "B": "Aus Brasilien.",
+    "C": "Ich heiße Ana.",
+    "D": "Bis morgen!"
+   },
+   "answer": "A",
+   "explanation": "Und dir? = e você?"
+  },
+  {
+   "id": "de-begruessung-q5",
+   "type": "text",
+   "themeId": "de-begruessung",
+   "skill": "de-begruessung-b",
+   "prompt": "Como perguntar o nome formalmente?",
+   "options": {
+    "A": "Wie heißt du?",
+    "B": "Wie heißen Sie?",
+    "C": "Wer bist du?",
+    "D": "Wie heißt ihr?"
+   },
+   "answer": "B",
+   "explanation": "Sie leva o verbo em -en."
+  },
+  {
+   "id": "de-begruessung-q6",
+   "type": "text",
+   "themeId": "de-begruessung",
+   "skill": "de-begruessung-b",
+   "prompt": "Quando se diz \"Gute Nacht\"?",
+   "options": {
+    "A": "Ao atender o telefone",
+    "B": "Na hora de ir dormir",
+    "C": "Ao meio-dia",
+    "D": "Ao chegar à noite num restaurante"
+   },
+   "answer": "B",
+   "explanation": "Para cumprimentar à noite: Guten Abend."
+  },
+  {
+   "id": "de-begruessung-q7",
+   "type": "text",
+   "themeId": "de-begruessung",
+   "skill": "de-begruessung-b",
+   "prompt": "Alguém diz \"Freut mich!\" ao ser apresentado. O que significa?",
+   "options": {
+    "A": "Com licença",
+    "B": "Estou com frio",
+    "C": "Até amanhã",
+    "D": "Prazer em conhecer"
+   },
+   "answer": "D",
+   "explanation": "Es freut mich = fico contente."
+  },
+  {
+   "id": "de-begruessung-q8",
+   "type": "text",
+   "themeId": "de-begruessung",
+   "skill": "de-begruessung-b",
+   "prompt": "Complete: Woher kommen ____, Frau Weber?",
+   "options": {
+    "A": "Sie",
+    "B": "ihr",
+    "C": "du",
+    "D": "dich"
+   },
+   "answer": "A",
+   "explanation": "Frau + sobrenome pede Sie."
+  },
+  {
+   "id": "de-aussprache-q1",
+   "type": "text",
+   "themeId": "de-aussprache",
+   "skill": "de-aussprache-a",
+   "prompt": "Como se lê \"Wein\" (vinho)?",
+   "options": {
+    "A": "uein",
+    "B": "vain",
+    "C": "fain",
+    "D": "vin"
+   },
+   "answer": "B",
+   "explanation": "W = v e ei = ai."
+  },
+  {
+   "id": "de-aussprache-q2",
+   "type": "text",
+   "themeId": "de-aussprache",
+   "skill": "de-aussprache-a",
+   "prompt": "Como se lê \"Wien\" (Viena)?",
+   "options": {
+    "A": "vain",
+    "B": "uien",
+    "C": "vin",
+    "D": "fin"
+   },
+   "answer": "C",
+   "explanation": "Ie = i longo."
+  },
+  {
+   "id": "de-aussprache-q3",
+   "type": "text",
+   "themeId": "de-aussprache",
+   "skill": "de-aussprache-a",
+   "prompt": "Como se faz o som de ü?",
+   "options": {
+    "A": "Dizer \"i\" com os lábios arredondados",
+    "B": "Dizer \"u\" bem aberto",
+    "C": "Dizer \"a\" e \"u\" juntos",
+    "D": "Dizer \"e\" pelo nariz"
+   },
+   "answer": "A",
+   "explanation": "É um i com boca de u: für, Tür."
+  },
+  {
+   "id": "de-aussprache-q4",
+   "type": "text",
+   "themeId": "de-aussprache",
+   "skill": "de-aussprache-a",
+   "prompt": "Qual é a diferença entre \"schon\" e \"schön\"?",
+   "options": {
+    "A": "schon = bonito; schön = já",
+    "B": "schon é o plural de schön",
+    "C": "schon = já; schön = bonito",
+    "D": "Nenhuma, o trema é opcional"
+   },
+   "answer": "C",
+   "explanation": "O trema muda o som e o sentido."
+  },
+  {
+   "id": "de-aussprache-q5",
+   "type": "text",
+   "themeId": "de-aussprache",
+   "skill": "de-aussprache-b",
+   "prompt": "Como soa \"sch\" em \"Schule\"?",
+   "options": {
+    "A": "como o ch de \"chuva\"",
+    "B": "como tch em \"tchau\"",
+    "C": "como sk em \"skate\"",
+    "D": "como s em \"sapo\""
+   },
+   "answer": "A",
+   "explanation": "Schule = escola."
+  },
+  {
+   "id": "de-aussprache-q6",
+   "type": "text",
+   "themeId": "de-aussprache",
+   "skill": "de-aussprache-b",
+   "prompt": "No início da palavra, como soa o \"st\" de \"Straße\"?",
+   "options": {
+    "A": "cht",
+    "B": "zt",
+    "C": "t",
+    "D": "st"
+   },
+   "answer": "A",
+   "explanation": "St- e sp- no início soam \"cht\" e \"chp\"."
+  },
+  {
+   "id": "de-aussprache-q7",
+   "type": "text",
+   "themeId": "de-aussprache",
+   "skill": "de-aussprache-b",
+   "prompt": "O que representa a letra ß?",
+   "options": {
+    "A": "Um som de z",
+    "B": "Um som de ss",
+    "C": "Um som de b",
+    "D": "Um som de ch"
+   },
+   "answer": "B",
+   "explanation": "Straße soa \"chtrasse\"."
+  },
+  {
+   "id": "de-aussprache-q8",
+   "type": "text",
+   "themeId": "de-aussprache",
+   "skill": "de-aussprache-b",
+   "prompt": "Como soa o \"ch\" de \"ich\"?",
+   "options": {
+    "A": "Um chiado suave, na frente da boca",
+    "B": "tch",
+    "C": "k",
+    "D": "Não se pronuncia"
+   },
+   "answer": "A",
+   "explanation": "Depois de i, e, ä, ö, ü é suave; depois de a, o, u é raspado (Buch)."
+  },
+  {
+   "id": "de-zahlen-uhrzeit-q1",
+   "type": "text",
+   "themeId": "de-zahlen-uhrzeit",
+   "skill": "de-zahlen-uhrzeit-a",
+   "prompt": "Qual número é \"siebenundvierzig\"?",
+   "options": {
+    "A": "57",
+    "B": "47",
+    "C": "74",
+    "D": "407"
+   },
+   "answer": "B",
+   "explanation": "Sete-e-quarenta."
+  },
+  {
+   "id": "de-zahlen-uhrzeit-q2",
+   "type": "text",
+   "themeId": "de-zahlen-uhrzeit",
+   "skill": "de-zahlen-uhrzeit-a",
+   "prompt": "Como se diz 12?",
+   "options": {
+    "A": "zwanzig",
+    "B": "elf",
+    "C": "zweizehn",
+    "D": "zwölf"
+   },
+   "answer": "D",
+   "explanation": "Elf e zwölf são irregulares."
+  },
+  {
+   "id": "de-zahlen-uhrzeit-q3",
+   "type": "text",
+   "themeId": "de-zahlen-uhrzeit",
+   "skill": "de-zahlen-uhrzeit-a",
+   "prompt": "Como se diz 17?",
+   "options": {
+    "A": "siebenzehn",
+    "B": "sechzehn",
+    "C": "siebzehn",
+    "D": "siebzig"
+   },
+   "answer": "C",
+   "explanation": "Sieben perde o -en."
+  },
+  {
+   "id": "de-zahlen-uhrzeit-q4",
+   "type": "text",
+   "themeId": "de-zahlen-uhrzeit",
+   "skill": "de-zahlen-uhrzeit-a",
+   "prompt": "Qual número é \"hundertfünf\"?",
+   "options": {
+    "A": "105",
+    "B": "115",
+    "C": "500",
+    "D": "150"
+   },
+   "answer": "A",
+   "explanation": "150 = hundertfünfzig."
+  },
+  {
+   "id": "de-zahlen-uhrzeit-q5",
+   "type": "text",
+   "themeId": "de-zahlen-uhrzeit",
+   "skill": "de-zahlen-uhrzeit-b",
+   "prompt": "\"Es ist halb drei.\" Que horas são?",
+   "options": {
+    "A": "2h30",
+    "B": "3h00",
+    "C": "1h30",
+    "D": "3h30"
+   },
+   "answer": "A",
+   "explanation": "Meia hora para as três."
+  },
+  {
+   "id": "de-zahlen-uhrzeit-q6",
+   "type": "text",
+   "themeId": "de-zahlen-uhrzeit",
+   "skill": "de-zahlen-uhrzeit-b",
+   "prompt": "Como se diz 14h45 na fala?",
+   "options": {
+    "A": "Viertel vor drei",
+    "B": "Viertel nach drei",
+    "C": "halb drei",
+    "D": "Viertel nach zwei"
+   },
+   "answer": "A",
+   "explanation": "Um quarto antes das três."
+  },
+  {
+   "id": "de-zahlen-uhrzeit-q7",
+   "type": "text",
+   "themeId": "de-zahlen-uhrzeit",
+   "skill": "de-zahlen-uhrzeit-b",
+   "prompt": "Complete: Ich habe ____ Montag keine Zeit.",
+   "options": {
+    "A": "an der",
+    "B": "im",
+    "C": "um",
+    "D": "am"
+   },
+   "answer": "D",
+   "explanation": "Dias da semana: am."
+  },
+  {
+   "id": "de-zahlen-uhrzeit-q8",
+   "type": "text",
+   "themeId": "de-zahlen-uhrzeit",
+   "skill": "de-zahlen-uhrzeit-b",
+   "prompt": "Complete: Mein Geburtstag ist ____ Juli.",
+   "options": {
+    "A": "in der",
+    "B": "im",
+    "C": "am",
+    "D": "um"
+   },
+   "answer": "B",
+   "explanation": "Meses: im."
+  },
+  {
+   "id": "de-praesens-q1",
+   "type": "text",
+   "themeId": "de-praesens",
+   "skill": "de-praesens-a",
+   "prompt": "Complete: Er ____ in einer Bank.",
+   "options": {
+    "A": "arbeitet",
+    "B": "arbeiten",
+    "C": "arbeitt",
+    "D": "arbeite"
+   },
+   "answer": "A",
+   "explanation": "Radical em -t recebe um e: arbeit-e-t."
+  },
+  {
+   "id": "de-praesens-q2",
+   "type": "text",
+   "themeId": "de-praesens",
+   "skill": "de-praesens-a",
+   "prompt": "Complete: Wir ____ am Samstag.",
+   "options": {
+    "A": "tanzen",
+    "B": "tanze",
+    "C": "tanzst",
+    "D": "tanzt"
+   },
+   "answer": "A",
+   "explanation": "Wir: -en."
+  },
+  {
+   "id": "de-praesens-q3",
+   "type": "text",
+   "themeId": "de-praesens",
+   "skill": "de-praesens-a",
+   "prompt": "Complete: Was ____ du heute?",
+   "options": {
+    "A": "mache",
+    "B": "macht",
+    "C": "machst",
+    "D": "machen"
+   },
+   "answer": "C",
+   "explanation": "Du: -st."
+  },
+  {
+   "id": "de-praesens-q4",
+   "type": "text",
+   "themeId": "de-praesens",
+   "skill": "de-praesens-a",
+   "prompt": "Complete: Meine Eltern ____ aus Portugal.",
+   "options": {
+    "A": "kommst",
+    "B": "kommen",
+    "C": "kommt",
+    "D": "komme"
+   },
+   "answer": "B",
+   "explanation": "Plural: -en."
+  },
+  {
+   "id": "de-praesens-q5",
+   "type": "text",
+   "themeId": "de-praesens",
+   "skill": "de-praesens-b",
+   "prompt": "Complete: Du ____ sehr schnell. (fahren)",
+   "options": {
+    "A": "fahrst",
+    "B": "fährt",
+    "C": "fährst",
+    "D": "fahren"
+   },
+   "answer": "C",
+   "explanation": "A→ä em du e er."
+  },
+  {
+   "id": "de-praesens-q6",
+   "type": "text",
+   "themeId": "de-praesens",
+   "skill": "de-praesens-b",
+   "prompt": "Complete: Er ____ gut Englisch. (sprechen)",
+   "options": {
+    "A": "spricht",
+    "B": "sprichst",
+    "C": "sprechen",
+    "D": "sprecht"
+   },
+   "answer": "A",
+   "explanation": "E→i."
+  },
+  {
+   "id": "de-praesens-q7",
+   "type": "text",
+   "themeId": "de-praesens",
+   "skill": "de-praesens-b",
+   "prompt": "Complete: Ihr ____ sehr nett. (sein)",
+   "options": {
+    "A": "sind",
+    "B": "bist",
+    "C": "seit",
+    "D": "seid"
+   },
+   "answer": "D",
+   "explanation": "Ihr seid; \"seit\" é a preposição \"desde\"."
+  },
+  {
+   "id": "de-praesens-q8",
+   "type": "text",
+   "themeId": "de-praesens",
+   "skill": "de-praesens-b",
+   "prompt": "Complete: ____ du Hunger? (haben)",
+   "options": {
+    "A": "Hast",
+    "B": "Habst",
+    "C": "Bist",
+    "D": "Hat"
+   },
+   "answer": "A",
+   "explanation": "Fome se diz com haben: Hunger haben."
+  },
+  {
+   "id": "de-modalverben-q1",
+   "type": "text",
+   "themeId": "de-modalverben",
+   "skill": "de-modalverben-a",
+   "prompt": "\"Du musst nicht kommen.\" O que isso significa?",
+   "options": {
+    "A": "Você não pode vir",
+    "B": "Você não quer vir",
+    "C": "Você não precisa vir",
+    "D": "Você não sabe vir"
+   },
+   "answer": "C",
+   "explanation": "Nicht müssen = não precisar. Proibição é nicht dürfen."
+  },
+  {
+   "id": "de-modalverben-q2",
+   "type": "text",
+   "themeId": "de-modalverben",
+   "skill": "de-modalverben-a",
+   "prompt": "Um médico recomenda repouso. O paciente conta: \"Ich ____ viel schlafen.\"",
+   "options": {
+    "A": "will",
+    "B": "mag",
+    "C": "darf nicht",
+    "D": "soll"
+   },
+   "answer": "D",
+   "explanation": "Sollen transmite o pedido ou conselho de outra pessoa."
+  },
+  {
+   "id": "de-modalverben-q3",
+   "type": "text",
+   "themeId": "de-modalverben",
+   "skill": "de-modalverben-a",
+   "prompt": "Complete: ____ ich hier sitzen? (pedindo permissão)",
+   "options": {
+    "A": "Soll nicht",
+    "B": "Muss",
+    "C": "Darf",
+    "D": "Will"
+   },
+   "answer": "C",
+   "explanation": "Dürfen pede permissão."
+  },
+  {
+   "id": "de-modalverben-q4",
+   "type": "text",
+   "themeId": "de-modalverben",
+   "skill": "de-modalverben-a",
+   "prompt": "Qual verbo indica vontade forte?",
+   "options": {
+    "A": "dürfen",
+    "B": "müssen",
+    "C": "wollen",
+    "D": "sollen"
+   },
+   "answer": "C",
+   "explanation": "Ich will = eu quero."
+  },
+  {
+   "id": "de-modalverben-q5",
+   "type": "text",
+   "themeId": "de-modalverben",
+   "skill": "de-modalverben-b",
+   "prompt": "Qual frase está correta?",
+   "options": {
+    "A": "Ich kann heute nicht kommen.",
+    "B": "Ich heute kann nicht kommen.",
+    "C": "Ich kann komme heute nicht.",
+    "D": "Ich nicht kann heute kommen."
+   },
+   "answer": "A",
+   "explanation": "Modal na 2ª posição, infinitivo no fim."
+  },
+  {
+   "id": "de-modalverben-q6",
+   "type": "text",
+   "themeId": "de-modalverben",
+   "skill": "de-modalverben-b",
+   "prompt": "Complete: Wir ____ jetzt gehen. (müssen)",
+   "options": {
+    "A": "müssen",
+    "B": "müsst",
+    "C": "muss",
+    "D": "musst"
+   },
+   "answer": "A",
+   "explanation": "Wir: igual ao infinitivo."
+  },
+  {
+   "id": "de-modalverben-q7",
+   "type": "text",
+   "themeId": "de-modalverben",
+   "skill": "de-modalverben-b",
+   "prompt": "Complete: Er ____ kein Fleisch essen. (dürfen)",
+   "options": {
+    "A": "dürft",
+    "B": "darf",
+    "C": "dürfen",
+    "D": "darft"
+   },
+   "answer": "B",
+   "explanation": "Er não leva -t nos modais."
+  },
+  {
+   "id": "de-modalverben-q8",
+   "type": "text",
+   "themeId": "de-modalverben",
+   "skill": "de-modalverben-b",
+   "prompt": "Complete: ____ ihr mitkommen? (wollen)",
+   "options": {
+    "A": "Wollt",
+    "B": "Willst",
+    "C": "Will",
+    "D": "Wollen"
+   },
+   "answer": "A",
+   "explanation": "Ihr: -t."
+  },
+  {
+   "id": "de-trennbare-verben-q1",
+   "type": "text",
+   "themeId": "de-trennbare-verben",
+   "skill": "de-trennbare-verben-a",
+   "prompt": "Qual frase está correta?",
+   "options": {
+    "A": "Der Zug an kommt um acht.",
+    "B": "Der Zug kommt um acht an.",
+    "C": "Der Zug ankommt um acht.",
+    "D": "Um acht der Zug ankommt."
+   },
+   "answer": "B",
+   "explanation": "O prefixo vai para o fim."
+  },
+  {
+   "id": "de-trennbare-verben-q2",
+   "type": "text",
+   "themeId": "de-trennbare-verben",
+   "skill": "de-trennbare-verben-a",
+   "prompt": "Complete: Wann ____ du morgen ____? (aufstehen)",
+   "options": {
+    "A": "steht ... auf",
+    "B": "stehst ... auf",
+    "C": "stehst ... an",
+    "D": "aufstehst ... auf"
+   },
+   "answer": "B",
+   "explanation": "Raiz conjugada na 2ª posição, prefixo no fim."
+  },
+  {
+   "id": "de-trennbare-verben-q3",
+   "type": "text",
+   "themeId": "de-trennbare-verben",
+   "skill": "de-trennbare-verben-a",
+   "prompt": "Qual destes verbos é separável?",
+   "options": {
+    "A": "erklären",
+    "B": "bekommen",
+    "C": "verstehen",
+    "D": "mitkommen"
+   },
+   "answer": "D",
+   "explanation": "Be-, ver-, er-, ent-, ge-, zer- nunca se separam."
+  },
+  {
+   "id": "de-trennbare-verben-q4",
+   "type": "text",
+   "themeId": "de-trennbare-verben",
+   "skill": "de-trennbare-verben-a",
+   "prompt": "Complete: Mach bitte das Licht ____! (acenda)",
+   "options": {
+    "A": "auf",
+    "B": "zu",
+    "C": "mit",
+    "D": "an"
+   },
+   "answer": "D",
+   "explanation": "Anmachen = ligar; ausmachen = desligar."
+  },
+  {
+   "id": "de-trennbare-verben-q5",
+   "type": "text",
+   "themeId": "de-trennbare-verben",
+   "skill": "de-trennbare-verben-b",
+   "prompt": "Complete: Kannst du mich morgen ____?",
+   "options": {
+    "A": "rufen an",
+    "B": "anrufen",
+    "C": "anrufst",
+    "D": "angerufen"
+   },
+   "answer": "B",
+   "explanation": "Com modal, infinitivo inteiro no fim."
+  },
+  {
+   "id": "de-trennbare-verben-q6",
+   "type": "text",
+   "themeId": "de-trennbare-verben",
+   "skill": "de-trennbare-verben-b",
+   "prompt": "Qual é o particípio de anfangen?",
+   "options": {
+    "A": "geanfangen",
+    "B": "angefangen",
+    "C": "anfangt",
+    "D": "angefangt"
+   },
+   "answer": "B",
+   "explanation": "An-ge-fangen."
+  },
+  {
+   "id": "de-trennbare-verben-q7",
+   "type": "text",
+   "themeId": "de-trennbare-verben",
+   "skill": "de-trennbare-verben-b",
+   "prompt": "\"Der Film fängt um acht an.\" O que isso quer dizer?",
+   "options": {
+    "A": "O filme dura oito horas",
+    "B": "O filme foi cancelado",
+    "C": "O filme termina às oito",
+    "D": "O filme começa às oito"
+   },
+   "answer": "D",
+   "explanation": "Anfangen = começar."
+  },
+  {
+   "id": "de-trennbare-verben-q8",
+   "type": "text",
+   "themeId": "de-trennbare-verben",
+   "skill": "de-trennbare-verben-b",
+   "prompt": "Complete: Ich weiß, dass er heute ____. (ankommen)",
+   "options": {
+    "A": "ankommt",
+    "B": "ankommen",
+    "C": "an kommt",
+    "D": "kommt an"
+   },
+   "answer": "A",
+   "explanation": "Na subordinada, o verbo vai inteiro para o fim."
+  },
+  {
+   "id": "de-perfekt-q1",
+   "type": "text",
+   "themeId": "de-perfekt",
+   "skill": "de-perfekt-a",
+   "prompt": "Complete: Ich ____ gestern viel gearbeitet.",
+   "options": {
+    "A": "habe",
+    "B": "hat",
+    "C": "bin",
+    "D": "werde"
+   },
+   "answer": "A",
+   "explanation": "Arbeiten usa haben."
+  },
+  {
+   "id": "de-perfekt-q2",
+   "type": "text",
+   "themeId": "de-perfekt",
+   "skill": "de-perfekt-a",
+   "prompt": "Qual frase está correta?",
+   "options": {
+    "A": "Ich bin ein Buch gelesen.",
+    "B": "Ich habe ein Buch gelest.",
+    "C": "Ich habe gelesen ein Buch.",
+    "D": "Ich habe ein Buch gelesen."
+   },
+   "answer": "D",
+   "explanation": "Particípio no fim."
+  },
+  {
+   "id": "de-perfekt-q3",
+   "type": "text",
+   "themeId": "de-perfekt",
+   "skill": "de-perfekt-a",
+   "prompt": "Qual é o particípio de verstehen?",
+   "options": {
+    "A": "geverstanden",
+    "B": "gestanden ver",
+    "C": "verstehen gehabt",
+    "D": "verstanden"
+   },
+   "answer": "D",
+   "explanation": "Prefixo inseparável não leva ge-."
+  },
+  {
+   "id": "de-perfekt-q4",
+   "type": "text",
+   "themeId": "de-perfekt",
+   "skill": "de-perfekt-a",
+   "prompt": "Complete: Hast du schon ____? (essen)",
+   "options": {
+    "A": "gegessen",
+    "B": "isst",
+    "C": "gegesst",
+    "D": "geessen"
+   },
+   "answer": "A",
+   "explanation": "Essen: gegessen."
+  },
+  {
+   "id": "de-perfekt-q5",
+   "type": "text",
+   "themeId": "de-perfekt",
+   "skill": "de-perfekt-b",
+   "prompt": "Complete: Sie ____ um sechs Uhr aufgestanden. (ela)",
+   "options": {
+    "A": "hatte",
+    "B": "ist",
+    "C": "wird",
+    "D": "hat"
+   },
+   "answer": "B",
+   "explanation": "Mudança de estado: sein."
+  },
+  {
+   "id": "de-perfekt-q6",
+   "type": "text",
+   "themeId": "de-perfekt",
+   "skill": "de-perfekt-b",
+   "prompt": "Complete: Wir ____ mit dem Zug nach Köln gefahren.",
+   "options": {
+    "A": "haben",
+    "B": "sind",
+    "C": "hatten",
+    "D": "werden"
+   },
+   "answer": "B",
+   "explanation": "Movimento de um lugar a outro: sein."
+  },
+  {
+   "id": "de-perfekt-q7",
+   "type": "text",
+   "themeId": "de-perfekt",
+   "skill": "de-perfekt-b",
+   "prompt": "Qual verbo usa sein no Perfekt?",
+   "options": {
+    "A": "schreiben",
+    "B": "kaufen",
+    "C": "fliegen",
+    "D": "trinken"
+   },
+   "answer": "C",
+   "explanation": "Fliegen = voar: ist geflogen."
+  },
+  {
+   "id": "de-perfekt-q8",
+   "type": "text",
+   "themeId": "de-perfekt",
+   "skill": "de-perfekt-b",
+   "prompt": "Como dizer \"Estive em Berlim\"?",
+   "options": {
+    "A": "Ich bin in Berlin gesein.",
+    "B": "Ich habe nach Berlin gewesen.",
+    "C": "Ich bin in Berlin gewesen.",
+    "D": "Ich habe in Berlin gewesen."
+   },
+   "answer": "C",
+   "explanation": "Sein: ist gewesen."
+  },
+  {
+   "id": "de-praeteritum-q1",
+   "type": "text",
+   "themeId": "de-praeteritum",
+   "skill": "de-praeteritum-a",
+   "prompt": "Complete: Du ____ gestern nicht da.",
+   "options": {
+    "A": "warst",
+    "B": "wart",
+    "C": "war",
+    "D": "bist"
+   },
+   "answer": "A",
+   "explanation": "Du warst."
+  },
+  {
+   "id": "de-praeteritum-q2",
+   "type": "text",
+   "themeId": "de-praeteritum",
+   "skill": "de-praeteritum-a",
+   "prompt": "Complete: Als Kind ____ ich früh ins Bett gehen. (precisava)",
+   "options": {
+    "A": "musste",
+    "B": "musst",
+    "C": "muss",
+    "D": "müsste"
+   },
+   "answer": "A",
+   "explanation": "O Präteritum não tem trema; müsste é hipótese."
+  },
+  {
+   "id": "de-praeteritum-q3",
+   "type": "text",
+   "themeId": "de-praeteritum",
+   "skill": "de-praeteritum-a",
+   "prompt": "Complete: ____ ihr Hunger? (haben, passado)",
+   "options": {
+    "A": "Hattet",
+    "B": "Hatten",
+    "C": "Habt",
+    "D": "Hattest"
+   },
+   "answer": "A",
+   "explanation": "Ihr: hattet."
+  },
+  {
+   "id": "de-praeteritum-q4",
+   "type": "text",
+   "themeId": "de-praeteritum",
+   "skill": "de-praeteritum-a",
+   "prompt": "\"Ich wollte dich anrufen.\" O que isso quer dizer?",
+   "options": {
+    "A": "Eu quero te ligar",
+    "B": "Eu te liguei",
+    "C": "Eu vou te ligar",
+    "D": "Eu queria te ligar"
+   },
+   "answer": "D",
+   "explanation": "Wollte = queria."
+  },
+  {
+   "id": "de-praeteritum-q5",
+   "type": "text",
+   "themeId": "de-praeteritum",
+   "skill": "de-praeteritum-b",
+   "prompt": "Complete: Der Mann ____ nach Hause und schlief.",
+   "options": {
+    "A": "ging",
+    "B": "gehte",
+    "C": "geht",
+    "D": "gegangen"
+   },
+   "answer": "A",
+   "explanation": "Texto no passado: ging, schlief."
+  },
+  {
+   "id": "de-praeteritum-q6",
+   "type": "text",
+   "themeId": "de-praeteritum",
+   "skill": "de-praeteritum-b",
+   "prompt": "Complete: Die Kinder ____ im Garten. (spielen)",
+   "options": {
+    "A": "spielte",
+    "B": "gespielt",
+    "C": "spieltet",
+    "D": "spielten"
+   },
+   "answer": "D",
+   "explanation": "Plural: -ten."
+  },
+  {
+   "id": "de-praeteritum-q7",
+   "type": "text",
+   "themeId": "de-praeteritum",
+   "skill": "de-praeteritum-b",
+   "prompt": "Qual é o Präteritum de sehen (ich)?",
+   "options": {
+    "A": "gesehen",
+    "B": "sehte",
+    "C": "sieht",
+    "D": "sah"
+   },
+   "answer": "D",
+   "explanation": "Forte: sah."
+  },
+  {
+   "id": "de-praeteritum-q8",
+   "type": "text",
+   "themeId": "de-praeteritum",
+   "skill": "de-praeteritum-b",
+   "prompt": "Onde o Präteritum é mais usado?",
+   "options": {
+    "A": "Em mensagens de amigos, sempre",
+    "B": "Para dar ordens",
+    "C": "Em livros, notícias e relatos escritos",
+    "D": "Para falar do futuro"
+   },
+   "answer": "C",
+   "explanation": "Na fala, prefere-se o Perfekt (menos com sein, haben e modais)."
+  },
+  {
+   "id": "de-futur-q1",
+   "type": "text",
+   "themeId": "de-futur",
+   "skill": "de-futur-a",
+   "prompt": "Qual frase fala do futuro usando o presente?",
+   "options": {
+    "A": "Ich zog um.",
+    "B": "Nächstes Jahr ziehe ich um.",
+    "C": "Ich bin umgezogen.",
+    "D": "Ich ziehe gerade um."
+   },
+   "answer": "B",
+   "explanation": "Nächstes Jahr já marca o futuro."
+  },
+  {
+   "id": "de-futur-q2",
+   "type": "text",
+   "themeId": "de-futur",
+   "skill": "de-futur-a",
+   "prompt": "Complete: Am Wochenende ____ wir unsere Oma.",
+   "options": {
+    "A": "besuchten",
+    "B": "besucht",
+    "C": "besuchen",
+    "D": "haben besucht"
+   },
+   "answer": "C",
+   "explanation": "Presente com plano futuro."
+  },
+  {
+   "id": "de-futur-q3",
+   "type": "text",
+   "themeId": "de-futur",
+   "skill": "de-futur-a",
+   "prompt": "\"Ich habe vor, Deutsch zu lernen.\" O que significa?",
+   "options": {
+    "A": "Parei de estudar alemão",
+    "B": "Pretendo aprender alemão",
+    "C": "Tenho que ensinar alemão",
+    "D": "Já aprendi alemão"
+   },
+   "answer": "B",
+   "explanation": "Vorhaben = pretender."
+  },
+  {
+   "id": "de-futur-q4",
+   "type": "text",
+   "themeId": "de-futur",
+   "skill": "de-futur-a",
+   "prompt": "Qual expressão indica futuro?",
+   "options": {
+    "A": "letzte Woche",
+    "B": "gestern",
+    "C": "vor zwei Tagen",
+    "D": "in zwei Tagen"
+   },
+   "answer": "D",
+   "explanation": "In = daqui a; vor = há, atrás."
+  },
+  {
+   "id": "de-futur-q5",
+   "type": "text",
+   "themeId": "de-futur",
+   "skill": "de-futur-b",
+   "prompt": "Qual frase está correta?",
+   "options": {
+    "A": "Er wird lesen das Buch.",
+    "B": "Er wird das Buch gelesen.",
+    "C": "Er das Buch wird lesen.",
+    "D": "Er wird das Buch lesen."
+   },
+   "answer": "D",
+   "explanation": "Infinitivo no fim."
+  },
+  {
+   "id": "de-futur-q6",
+   "type": "text",
+   "themeId": "de-futur",
+   "skill": "de-futur-b",
+   "prompt": "Complete: Wir ____ dir helfen.",
+   "options": {
+    "A": "werden",
+    "B": "werdet",
+    "C": "wird",
+    "D": "wirst"
+   },
+   "answer": "A",
+   "explanation": "Wir werden."
+  },
+  {
+   "id": "de-futur-q7",
+   "type": "text",
+   "themeId": "de-futur",
+   "skill": "de-futur-b",
+   "prompt": "\"Er wird wohl krank sein.\" O que expressa?",
+   "options": {
+    "A": "Um fato passado",
+    "B": "Um desejo",
+    "C": "Uma ordem",
+    "D": "Uma suposição: deve estar doente"
+   },
+   "answer": "D",
+   "explanation": "Werden + wohl indica suposição."
+  },
+  {
+   "id": "de-futur-q8",
+   "type": "text",
+   "themeId": "de-futur",
+   "skill": "de-futur-b",
+   "prompt": "Complete: ____ ihr morgen kommen?",
+   "options": {
+    "A": "Werdet",
+    "B": "Wird",
+    "C": "Wirst",
+    "D": "Werden"
+   },
+   "answer": "A",
+   "explanation": "Ihr werdet."
+  },
+  {
+   "id": "de-imperativ-q1",
+   "type": "text",
+   "themeId": "de-imperativ",
+   "skill": "de-imperativ-a",
+   "prompt": "Como dizer a um amigo \"Fala mais devagar!\"?",
+   "options": {
+    "A": "Spreche langsamer du!",
+    "B": "Sprich langsamer!",
+    "C": "Sprichst langsamer!",
+    "D": "Sprecht Sie langsamer!"
+   },
+   "answer": "B",
+   "explanation": "E→i no du, sem -st."
+  },
+  {
+   "id": "de-imperativ-q2",
+   "type": "text",
+   "themeId": "de-imperativ",
+   "skill": "de-imperativ-a",
+   "prompt": "Complete (du): ____ vorsichtig! (dirija)",
+   "options": {
+    "A": "Fahr",
+    "B": "Fähr",
+    "C": "Fährst",
+    "D": "Fahrt"
+   },
+   "answer": "A",
+   "explanation": "No imperativo, a→ä não acontece."
+  },
+  {
+   "id": "de-imperativ-q3",
+   "type": "text",
+   "themeId": "de-imperativ",
+   "skill": "de-imperativ-a",
+   "prompt": "Você fala com duas crianças: \"____ leise, bitte!\"",
+   "options": {
+    "A": "Sind",
+    "B": "Seid",
+    "C": "Sei",
+    "D": "Seien Sie"
+   },
+   "answer": "B",
+   "explanation": "Ihr: seid."
+  },
+  {
+   "id": "de-imperativ-q4",
+   "type": "text",
+   "themeId": "de-imperativ",
+   "skill": "de-imperativ-a",
+   "prompt": "Complete (du): Steh bitte ____! (levante-se)",
+   "options": {
+    "A": "ab",
+    "B": "aus",
+    "C": "auf",
+    "D": "an"
+   },
+   "answer": "C",
+   "explanation": "Aufstehen é separável."
+  },
+  {
+   "id": "de-imperativ-q5",
+   "type": "text",
+   "themeId": "de-imperativ",
+   "skill": "de-imperativ-b",
+   "prompt": "Como pedir formalmente para alguém entrar?",
+   "options": {
+    "A": "Komm bitte herein!",
+    "B": "Kommen Sie bitte herein!",
+    "C": "Sie kommen herein bitte?",
+    "D": "Kommt bitte herein!"
+   },
+   "answer": "B",
+   "explanation": "Formal: verbo + Sie."
+  },
+  {
+   "id": "de-imperativ-q6",
+   "type": "text",
+   "themeId": "de-imperativ",
+   "skill": "de-imperativ-b",
+   "prompt": "Qual pedido é o mais educado?",
+   "options": {
+    "A": "Helfen Sie mir!",
+    "B": "Helft mir jetzt!",
+    "C": "Könnten Sie mir bitte helfen?",
+    "D": "Hilf mir!"
+   },
+   "answer": "C",
+   "explanation": "A pergunta com könnten é a mais gentil."
+  },
+  {
+   "id": "de-imperativ-q7",
+   "type": "text",
+   "themeId": "de-imperativ",
+   "skill": "de-imperativ-b",
+   "prompt": "Complete: ____ Sie bitte das Formular aus!",
+   "options": {
+    "A": "Füllen",
+    "B": "Gefüllt",
+    "C": "Füllt",
+    "D": "Füll"
+   },
+   "answer": "A",
+   "explanation": "Ausfüllen = preencher."
+  },
+  {
+   "id": "de-imperativ-q8",
+   "type": "text",
+   "themeId": "de-imperativ",
+   "skill": "de-imperativ-b",
+   "prompt": "Para que serve \"mal\" em \"Komm mal her!\"?",
+   "options": {
+    "A": "Deixa a ordem mais leve",
+    "B": "Diz que algo está mal",
+    "C": "Indica \"uma vez por dia\"",
+    "D": "Torna a frase negativa"
+   },
+   "answer": "A",
+   "explanation": "Mal suaviza o imperativo."
+  },
+  {
+   "id": "de-konjunktiv2-q1",
+   "type": "text",
+   "themeId": "de-konjunktiv2",
+   "skill": "de-konjunktiv2-a",
+   "prompt": "Qual frase expressa uma hipótese?",
+   "options": {
+    "A": "Ich habe das Auto gekauft.",
+    "B": "Ich werde das Auto kaufen.",
+    "C": "Ich kaufe das Auto.",
+    "D": "Ich würde das Auto kaufen."
+   },
+   "answer": "D",
+   "explanation": "Würde = compraria."
+  },
+  {
+   "id": "de-konjunktiv2-q2",
+   "type": "text",
+   "themeId": "de-konjunktiv2",
+   "skill": "de-konjunktiv2-a",
+   "prompt": "Complete: An deiner Stelle ____ ich mehr schlafen.",
+   "options": {
+    "A": "werde",
+    "B": "würde",
+    "C": "wurde",
+    "D": "wird"
+   },
+   "answer": "B",
+   "explanation": "An deiner Stelle = no seu lugar."
+  },
+  {
+   "id": "de-konjunktiv2-q3",
+   "type": "text",
+   "themeId": "de-konjunktiv2",
+   "skill": "de-konjunktiv2-a",
+   "prompt": "Qual é a diferença entre \"wurde\" e \"würde\"?",
+   "options": {
+    "A": "wurde é formal; würde é informal",
+    "B": "wurde = condicional; würde = passado",
+    "C": "wurde = tornou-se, foi; würde = condicional",
+    "D": "São iguais"
+   },
+   "answer": "C",
+   "explanation": "O trema marca o Konjunktiv II."
+  },
+  {
+   "id": "de-konjunktiv2-q4",
+   "type": "text",
+   "themeId": "de-konjunktiv2",
+   "skill": "de-konjunktiv2-a",
+   "prompt": "Complete: Wir ____ euch gern besuchen.",
+   "options": {
+    "A": "würden",
+    "B": "würde",
+    "C": "würdet",
+    "D": "wurden"
+   },
+   "answer": "A",
+   "explanation": "Wir würden."
+  },
+  {
+   "id": "de-konjunktiv2-q5",
+   "type": "text",
+   "themeId": "de-konjunktiv2",
+   "skill": "de-konjunktiv2-b",
+   "prompt": "Complete: Wenn ich du ____, würde ich es sagen.",
+   "options": {
+    "A": "bin",
+    "B": "war",
+    "C": "sei",
+    "D": "wäre"
+   },
+   "answer": "D",
+   "explanation": "Se eu fosse você."
+  },
+  {
+   "id": "de-konjunktiv2-q6",
+   "type": "text",
+   "themeId": "de-konjunktiv2",
+   "skill": "de-konjunktiv2-b",
+   "prompt": "Qual pedido é mais educado?",
+   "options": {
+    "A": "Gib mir ein Wasser.",
+    "B": "Ich will ein Wasser.",
+    "C": "Ich hätte gern ein Wasser.",
+    "D": "Ein Wasser, schnell."
+   },
+   "answer": "C",
+   "explanation": "Hätte gern = gostaria."
+  },
+  {
+   "id": "de-konjunktiv2-q7",
+   "type": "text",
+   "themeId": "de-konjunktiv2",
+   "skill": "de-konjunktiv2-b",
+   "prompt": "\"Du solltest zum Arzt gehen.\" O que expressa?",
+   "options": {
+    "A": "Uma proibição",
+    "B": "Um fato passado",
+    "C": "Uma promessa",
+    "D": "Um conselho"
+   },
+   "answer": "D",
+   "explanation": "Sollte = deveria."
+  },
+  {
+   "id": "de-konjunktiv2-q8",
+   "type": "text",
+   "themeId": "de-konjunktiv2",
+   "skill": "de-konjunktiv2-b",
+   "prompt": "Complete: Wenn er Geld gehabt hätte, ____ er gekommen.",
+   "options": {
+    "A": "würde",
+    "B": "war",
+    "C": "hätte",
+    "D": "wäre"
+   },
+   "answer": "D",
+   "explanation": "Irreal no passado; kommen usa sein."
+  },
+  {
+   "id": "de-passiv-q1",
+   "type": "text",
+   "themeId": "de-passiv",
+   "skill": "de-passiv-a",
+   "prompt": "Passe para a passiva: \"Man öffnet die Tür.\"",
+   "options": {
+    "A": "Die Tür ist öffnen.",
+    "B": "Die Tür wird geöffnet.",
+    "C": "Die Tür hat geöffnet.",
+    "D": "Die Tür wird öffnen."
+   },
+   "answer": "B",
+   "explanation": "Objeto vira sujeito; werden + particípio."
+  },
+  {
+   "id": "de-passiv-q2",
+   "type": "text",
+   "themeId": "de-passiv",
+   "skill": "de-passiv-a",
+   "prompt": "Complete: In Österreich ____ Deutsch gesprochen.",
+   "options": {
+    "A": "ist",
+    "B": "wird",
+    "C": "werden",
+    "D": "hat"
+   },
+   "answer": "B",
+   "explanation": "Singular: wird."
+  },
+  {
+   "id": "de-passiv-q3",
+   "type": "text",
+   "themeId": "de-passiv",
+   "skill": "de-passiv-a",
+   "prompt": "\"Das Fenster ist geöffnet\" e \"Das Fenster wird geöffnet\": qual é a diferença?",
+   "options": {
+    "A": "A primeira é futuro; a segunda, passado",
+    "B": "Nenhuma",
+    "C": "A primeira está errada",
+    "D": "A primeira descreve o estado; a segunda, a ação"
+   },
+   "answer": "D",
+   "explanation": "Sein + particípio = estado resultante."
+  },
+  {
+   "id": "de-passiv-q4",
+   "type": "text",
+   "themeId": "de-passiv",
+   "skill": "de-passiv-a",
+   "prompt": "Por que se usa a passiva?",
+   "options": {
+    "A": "Para dar ordens",
+    "B": "Para comparar coisas",
+    "C": "Para falar de desejos",
+    "D": "Para destacar a ação, não quem faz"
+   },
+   "answer": "D",
+   "explanation": "O agente fica em segundo plano."
+  },
+  {
+   "id": "de-passiv-q5",
+   "type": "text",
+   "themeId": "de-passiv",
+   "skill": "de-passiv-b",
+   "prompt": "Complete: Das Auto ____ gestern repariert.",
+   "options": {
+    "A": "würde",
+    "B": "wird",
+    "C": "war worden",
+    "D": "wurde"
+   },
+   "answer": "D",
+   "explanation": "Passiva no Präteritum."
+  },
+  {
+   "id": "de-passiv-q6",
+   "type": "text",
+   "themeId": "de-passiv",
+   "skill": "de-passiv-b",
+   "prompt": "Complete: Das muss sofort ____.",
+   "options": {
+    "A": "machen werden",
+    "B": "gemacht worden",
+    "C": "gemacht werden",
+    "D": "werden gemacht"
+   },
+   "answer": "C",
+   "explanation": "Modal + particípio + werden."
+  },
+  {
+   "id": "de-passiv-q7",
+   "type": "text",
+   "themeId": "de-passiv",
+   "skill": "de-passiv-b",
+   "prompt": "Complete: Er ist gestern operiert ____.",
+   "options": {
+    "A": "worden",
+    "B": "wurde",
+    "C": "geworden",
+    "D": "werden"
+   },
+   "answer": "A",
+   "explanation": "Passiva no Perfekt: worden."
+  },
+  {
+   "id": "de-passiv-q8",
+   "type": "text",
+   "themeId": "de-passiv",
+   "skill": "de-passiv-b",
+   "prompt": "Qual preposição introduz a pessoa que fez a ação?",
+   "options": {
+    "A": "aus",
+    "B": "von",
+    "C": "mit",
+    "D": "bei"
+   },
+   "answer": "B",
+   "explanation": "Von + dativo."
+  },
+  {
+   "id": "de-artikel-genus-q1",
+   "type": "text",
+   "themeId": "de-artikel-genus",
+   "skill": "de-artikel-genus-a",
+   "prompt": "Qual artigo completa: ____ Freiheit?",
+   "options": {
+    "A": "die",
+    "B": "den",
+    "C": "das",
+    "D": "der"
+   },
+   "answer": "A",
+   "explanation": "-heit é sempre feminino."
+  },
+  {
+   "id": "de-artikel-genus-q2",
+   "type": "text",
+   "themeId": "de-artikel-genus",
+   "skill": "de-artikel-genus-a",
+   "prompt": "Qual artigo completa: ____ Brötchen?",
+   "options": {
+    "A": "der",
+    "B": "die",
+    "C": "dem",
+    "D": "das"
+   },
+   "answer": "D",
+   "explanation": "-chen é sempre neutro."
+  },
+  {
+   "id": "de-artikel-genus-q3",
+   "type": "text",
+   "themeId": "de-artikel-genus",
+   "skill": "de-artikel-genus-a",
+   "prompt": "Qual artigo completa: ____ Lehrer?",
+   "options": {
+    "A": "den",
+    "B": "das",
+    "C": "die",
+    "D": "der"
+   },
+   "answer": "D",
+   "explanation": "Profissão masculina em -er."
+  },
+  {
+   "id": "de-artikel-genus-q4",
+   "type": "text",
+   "themeId": "de-artikel-genus",
+   "skill": "de-artikel-genus-a",
+   "prompt": "Qual destas palavras é feminina?",
+   "options": {
+    "A": "Buch",
+    "B": "Information",
+    "C": "Frühling",
+    "D": "Tisch"
+   },
+   "answer": "B",
+   "explanation": "-ion é feminino."
+  },
+  {
+   "id": "de-artikel-genus-q5",
+   "type": "text",
+   "themeId": "de-artikel-genus",
+   "skill": "de-artikel-genus-b",
+   "prompt": "Qual é o plural de die Lampe?",
+   "options": {
+    "A": "die Lamper",
+    "B": "die Lampes",
+    "C": "die Lampen",
+    "D": "die Lämpe"
+   },
+   "answer": "C",
+   "explanation": "Femininos em -e fazem -n."
+  },
+  {
+   "id": "de-artikel-genus-q6",
+   "type": "text",
+   "themeId": "de-artikel-genus",
+   "skill": "de-artikel-genus-b",
+   "prompt": "Qual é o plural de der Vater?",
+   "options": {
+    "A": "die Vaters",
+    "B": "die Vater",
+    "C": "die Väter",
+    "D": "die Vatern"
+   },
+   "answer": "C",
+   "explanation": "Só o trema muda."
+  },
+  {
+   "id": "de-artikel-genus-q7",
+   "type": "text",
+   "themeId": "de-artikel-genus",
+   "skill": "de-artikel-genus-b",
+   "prompt": "Qual artigo se usa no plural (nominativo)?",
+   "options": {
+    "A": "das, para neutros",
+    "B": "der, para masculinos",
+    "C": "den, para todos",
+    "D": "die, para todos os gêneros"
+   },
+   "answer": "D",
+   "explanation": "No plural não há gênero."
+  },
+  {
+   "id": "de-artikel-genus-q8",
+   "type": "text",
+   "themeId": "de-artikel-genus",
+   "skill": "de-artikel-genus-b",
+   "prompt": "Qual é o plural de das Buch?",
+   "options": {
+    "A": "die Bücher",
+    "B": "die Buchs",
+    "C": "die Büche",
+    "D": "die Buchen"
+   },
+   "answer": "A",
+   "explanation": "Trema + -er."
+  },
+  {
+   "id": "de-nominativ-akkusativ-q1",
+   "type": "text",
+   "themeId": "de-nominativ-akkusativ",
+   "skill": "de-nominativ-akkusativ-a",
+   "prompt": "Complete: ____ Buch ist interessant.",
+   "options": {
+    "A": "Dem",
+    "B": "Das",
+    "C": "Einen",
+    "D": "Den"
+   },
+   "answer": "B",
+   "explanation": "Sujeito neutro."
+  },
+  {
+   "id": "de-nominativ-akkusativ-q2",
+   "type": "text",
+   "themeId": "de-nominativ-akkusativ",
+   "skill": "de-nominativ-akkusativ-a",
+   "prompt": "Na frase \"Den Kuchen isst der Junge\", quem come?",
+   "options": {
+    "A": "o menino",
+    "B": "o bolo",
+    "C": "não dá para saber",
+    "D": "os dois"
+   },
+   "answer": "A",
+   "explanation": "Der Junge está no nominativo: é o sujeito."
+  },
+  {
+   "id": "de-nominativ-akkusativ-q3",
+   "type": "text",
+   "themeId": "de-nominativ-akkusativ",
+   "skill": "de-nominativ-akkusativ-a",
+   "prompt": "Complete: Er ist ____ guter Freund.",
+   "options": {
+    "A": "eines",
+    "B": "ein",
+    "C": "einem",
+    "D": "einen"
+   },
+   "answer": "B",
+   "explanation": "Depois de sein: nominativo."
+  },
+  {
+   "id": "de-nominativ-akkusativ-q4",
+   "type": "text",
+   "themeId": "de-nominativ-akkusativ",
+   "skill": "de-nominativ-akkusativ-a",
+   "prompt": "Qual pergunta procura o sujeito?",
+   "options": {
+    "A": "Wen?",
+    "B": "Wessen?",
+    "C": "Wem?",
+    "D": "Wer?"
+   },
+   "answer": "D",
+   "explanation": "Wer = quem (sujeito); wen = quem (objeto)."
+  },
+  {
+   "id": "de-nominativ-akkusativ-q5",
+   "type": "text",
+   "themeId": "de-nominativ-akkusativ",
+   "skill": "de-nominativ-akkusativ-b",
+   "prompt": "Complete: Ich kaufe ____ Tisch.",
+   "options": {
+    "A": "dem",
+    "B": "den",
+    "C": "das",
+    "D": "der"
+   },
+   "answer": "B",
+   "explanation": "Objeto masculino: den."
+  },
+  {
+   "id": "de-nominativ-akkusativ-q6",
+   "type": "text",
+   "themeId": "de-nominativ-akkusativ",
+   "skill": "de-nominativ-akkusativ-b",
+   "prompt": "Complete: Sie trinkt ____ Kaffee. (um)",
+   "options": {
+    "A": "ein",
+    "B": "einem",
+    "C": "einen",
+    "D": "eine"
+   },
+   "answer": "C",
+   "explanation": "Der Kaffee → einen Kaffee."
+  },
+  {
+   "id": "de-nominativ-akkusativ-q7",
+   "type": "text",
+   "themeId": "de-nominativ-akkusativ",
+   "skill": "de-nominativ-akkusativ-b",
+   "prompt": "Complete: Wir brauchen ____ Lampe. (uma)",
+   "options": {
+    "A": "einen",
+    "B": "einer",
+    "C": "ein",
+    "D": "eine"
+   },
+   "answer": "D",
+   "explanation": "O feminino não muda no acusativo."
+  },
+  {
+   "id": "de-nominativ-akkusativ-q8",
+   "type": "text",
+   "themeId": "de-nominativ-akkusativ",
+   "skill": "de-nominativ-akkusativ-b",
+   "prompt": "Complete: Ohne ____ Brille sehe ich nichts. (minha)",
+   "options": {
+    "A": "meiner",
+    "B": "meinen",
+    "C": "mein",
+    "D": "meine"
+   },
+   "answer": "D",
+   "explanation": "Ohne + acusativo; die Brille."
+  },
+  {
+   "id": "de-dativ-q1",
+   "type": "text",
+   "themeId": "de-dativ",
+   "skill": "de-dativ-a",
+   "prompt": "Complete: Sie kommt ____ der Schule. (saindo dela)",
+   "options": {
+    "A": "seit",
+    "B": "mit",
+    "C": "bei",
+    "D": "aus"
+   },
+   "answer": "D",
+   "explanation": "Aus = de dentro de."
+  },
+  {
+   "id": "de-dativ-q2",
+   "type": "text",
+   "themeId": "de-dativ",
+   "skill": "de-dativ-a",
+   "prompt": "Complete: Wir wohnen ____ unseren Eltern. (na casa deles)",
+   "options": {
+    "A": "nach",
+    "B": "aus",
+    "C": "bei",
+    "D": "zu"
+   },
+   "answer": "C",
+   "explanation": "Bei = na casa de."
+  },
+  {
+   "id": "de-dativ-q3",
+   "type": "text",
+   "themeId": "de-dativ",
+   "skill": "de-dativ-a",
+   "prompt": "Qual frase está correta?",
+   "options": {
+    "A": "Ich fahre mit meine Schwester.",
+    "B": "Ich fahre mit mein Schwester.",
+    "C": "Ich fahre mit meinen Schwester.",
+    "D": "Ich fahre mit meiner Schwester."
+   },
+   "answer": "D",
+   "explanation": "Feminino no dativo: -er."
+  },
+  {
+   "id": "de-dativ-q4",
+   "type": "text",
+   "themeId": "de-dativ",
+   "skill": "de-dativ-a",
+   "prompt": "Complete: Ich fahre morgen ____ Berlin.",
+   "options": {
+    "A": "nach",
+    "B": "zu",
+    "C": "in die",
+    "D": "bei"
+   },
+   "answer": "A",
+   "explanation": "Cidades e países sem artigo: nach."
+  },
+  {
+   "id": "de-dativ-q5",
+   "type": "text",
+   "themeId": "de-dativ",
+   "skill": "de-dativ-b",
+   "prompt": "Complete: Ich gebe ____ Mann das Buch.",
+   "options": {
+    "A": "dem",
+    "B": "des",
+    "C": "der",
+    "D": "den"
+   },
+   "answer": "A",
+   "explanation": "Objeto indireto masculino."
+  },
+  {
+   "id": "de-dativ-q6",
+   "type": "text",
+   "themeId": "de-dativ",
+   "skill": "de-dativ-b",
+   "prompt": "Complete: Können Sie ____ helfen? (me)",
+   "options": {
+    "A": "mich",
+    "B": "mein",
+    "C": "ich",
+    "D": "mir"
+   },
+   "answer": "D",
+   "explanation": "Helfen + dativo."
+  },
+  {
+   "id": "de-dativ-q7",
+   "type": "text",
+   "themeId": "de-dativ",
+   "skill": "de-dativ-b",
+   "prompt": "Complete: Er dankt ____ Eltern. (os pais)",
+   "options": {
+    "A": "der",
+    "B": "den",
+    "C": "die",
+    "D": "dem"
+   },
+   "answer": "B",
+   "explanation": "Dativo plural: den."
+  },
+  {
+   "id": "de-dativ-q8",
+   "type": "text",
+   "themeId": "de-dativ",
+   "skill": "de-dativ-b",
+   "prompt": "Qual verbo pede dativo?",
+   "options": {
+    "A": "danken",
+    "B": "kaufen",
+    "C": "sehen",
+    "D": "lieben"
+   },
+   "answer": "A",
+   "explanation": "Ich danke dir."
+  },
+  {
+   "id": "de-genitiv-q1",
+   "type": "text",
+   "themeId": "de-genitiv",
+   "skill": "de-genitiv-a",
+   "prompt": "Complete: Die Farbe ____ Autos gefällt mir.",
+   "options": {
+    "A": "des",
+    "B": "das",
+    "C": "dem",
+    "D": "der"
+   },
+   "answer": "A",
+   "explanation": "Neutro: des + -s."
+  },
+  {
+   "id": "de-genitiv-q2",
+   "type": "text",
+   "themeId": "de-genitiv",
+   "skill": "de-genitiv-a",
+   "prompt": "Complete: Das Ende ____ Geschichte ist traurig.",
+   "options": {
+    "A": "der",
+    "B": "des",
+    "C": "dem",
+    "D": "die"
+   },
+   "answer": "A",
+   "explanation": "Feminino: der."
+  },
+  {
+   "id": "de-genitiv-q3",
+   "type": "text",
+   "themeId": "de-genitiv",
+   "skill": "de-genitiv-a",
+   "prompt": "Como dizer \"a casa dos meus pais\"?",
+   "options": {
+    "A": "das Haus meine Eltern",
+    "B": "das Haus meines Eltern",
+    "C": "das Haus meinen Eltern",
+    "D": "das Haus meiner Eltern"
+   },
+   "answer": "D",
+   "explanation": "Plural: -er."
+  },
+  {
+   "id": "de-genitiv-q4",
+   "type": "text",
+   "themeId": "de-genitiv",
+   "skill": "de-genitiv-a",
+   "prompt": "Qual frase equivale a \"das Auto von meinem Bruder\"?",
+   "options": {
+    "A": "das Auto meines Bruders",
+    "B": "das Auto mein Bruders",
+    "C": "das Auto meinem Bruder",
+    "D": "das Auto meiner Bruder"
+   },
+   "answer": "A",
+   "explanation": "Von + dativo é a versão falada do genitivo."
+  },
+  {
+   "id": "de-genitiv-q5",
+   "type": "text",
+   "themeId": "de-genitiv",
+   "skill": "de-genitiv-b",
+   "prompt": "Complete: ____ der Krankheit ging sie zur Arbeit. (embora doente)",
+   "options": {
+    "A": "Statt",
+    "B": "Trotz",
+    "C": "Wegen",
+    "D": "Während"
+   },
+   "answer": "B",
+   "explanation": "Trotz = apesar de."
+  },
+  {
+   "id": "de-genitiv-q6",
+   "type": "text",
+   "themeId": "de-genitiv",
+   "skill": "de-genitiv-b",
+   "prompt": "Complete: Er kam ____ seines Bruders. (no lugar do irmão)",
+   "options": {
+    "A": "statt",
+    "B": "wegen",
+    "C": "trotz",
+    "D": "während"
+   },
+   "answer": "A",
+   "explanation": "Statt = em vez de."
+  },
+  {
+   "id": "de-genitiv-q7",
+   "type": "text",
+   "themeId": "de-genitiv",
+   "skill": "de-genitiv-b",
+   "prompt": "Complete: Wegen ____ Verkehrs kam ich zu spät.",
+   "options": {
+    "A": "dem",
+    "B": "des",
+    "C": "den",
+    "D": "der"
+   },
+   "answer": "B",
+   "explanation": "Der Verkehr → des Verkehrs."
+  },
+  {
+   "id": "de-genitiv-q8",
+   "type": "text",
+   "themeId": "de-genitiv",
+   "skill": "de-genitiv-b",
+   "prompt": "Complete: Während ____ Prüfung darf man nicht sprechen.",
+   "options": {
+    "A": "des",
+    "B": "den",
+    "C": "die",
+    "D": "der"
+   },
+   "answer": "D",
+   "explanation": "Die Prüfung → der Prüfung."
+  },
+  {
+   "id": "de-pronomen-q1",
+   "type": "text",
+   "themeId": "de-pronomen",
+   "skill": "de-pronomen-a",
+   "prompt": "Complete: Kannst du ____ anrufen? (me)",
+   "options": {
+    "A": "mir",
+    "B": "mich",
+    "C": "mein",
+    "D": "ich"
+   },
+   "answer": "B",
+   "explanation": "Anrufen pede acusativo."
+  },
+  {
+   "id": "de-pronomen-q2",
+   "type": "text",
+   "themeId": "de-pronomen",
+   "skill": "de-pronomen-a",
+   "prompt": "Complete: Ich gebe ____ das Buch. (a ela)",
+   "options": {
+    "A": "ihr",
+    "B": "ihn",
+    "C": "sie",
+    "D": "ihm"
+   },
+   "answer": "A",
+   "explanation": "Dativo de sie: ihr."
+  },
+  {
+   "id": "de-pronomen-q3",
+   "type": "text",
+   "themeId": "de-pronomen",
+   "skill": "de-pronomen-a",
+   "prompt": "Complete: Wir treffen ____ um acht. (nos encontramos)",
+   "options": {
+    "A": "wir",
+    "B": "euch",
+    "C": "sich",
+    "D": "uns"
+   },
+   "answer": "D",
+   "explanation": "Reflexivo de wir: uns."
+  },
+  {
+   "id": "de-pronomen-q4",
+   "type": "text",
+   "themeId": "de-pronomen",
+   "skill": "de-pronomen-a",
+   "prompt": "Complete: Er wäscht ____. (ele mesmo)",
+   "options": {
+    "A": "sich",
+    "B": "ihn",
+    "C": "er",
+    "D": "ihm"
+   },
+   "answer": "A",
+   "explanation": "Reflexivo da 3ª pessoa: sich."
+  },
+  {
+   "id": "de-pronomen-q5",
+   "type": "text",
+   "themeId": "de-pronomen",
+   "skill": "de-pronomen-b",
+   "prompt": "\"Peter liebt seine Frau.\" De quem é a esposa?",
+   "options": {
+    "A": "de vocês",
+    "B": "minha",
+    "C": "de Anna",
+    "D": "de Peter"
+   },
+   "answer": "D",
+   "explanation": "Sein = dele."
+  },
+  {
+   "id": "de-pronomen-q6",
+   "type": "text",
+   "themeId": "de-pronomen",
+   "skill": "de-pronomen-b",
+   "prompt": "Complete: Lisa besucht ____ Vater. (dela)",
+   "options": {
+    "A": "ihre",
+    "B": "seinen",
+    "C": "ihr",
+    "D": "ihren"
+   },
+   "answer": "D",
+   "explanation": "Dona feminina: ihr-; acusativo masculino: -en."
+  },
+  {
+   "id": "de-pronomen-q7",
+   "type": "text",
+   "themeId": "de-pronomen",
+   "skill": "de-pronomen-b",
+   "prompt": "Complete: Herr Weber, ist das ____ Auto?",
+   "options": {
+    "A": "euer",
+    "B": "ihre",
+    "C": "Ihr",
+    "D": "dein"
+   },
+   "answer": "C",
+   "explanation": "Formal com maiúscula."
+  },
+  {
+   "id": "de-pronomen-q8",
+   "type": "text",
+   "themeId": "de-pronomen",
+   "skill": "de-pronomen-b",
+   "prompt": "Complete: Kinder, wo sind ____ Schuhe?",
+   "options": {
+    "A": "eure",
+    "B": "deine",
+    "C": "ihr",
+    "D": "euer"
+   },
+   "answer": "A",
+   "explanation": "Euer perde um e: eure."
+  },
+  {
+   "id": "de-wechselpraepositionen-q1",
+   "type": "text",
+   "themeId": "de-wechselpraepositionen",
+   "skill": "de-wechselpraepositionen-a",
+   "prompt": "Complete: Er stellt die Flasche in ____ Kühlschrank.",
+   "options": {
+    "A": "der",
+    "B": "das",
+    "C": "dem",
+    "D": "den"
+   },
+   "answer": "D",
+   "explanation": "Movimento: acusativo."
+  },
+  {
+   "id": "de-wechselpraepositionen-q2",
+   "type": "text",
+   "themeId": "de-wechselpraepositionen",
+   "skill": "de-wechselpraepositionen-a",
+   "prompt": "Qual pergunta combina com o acusativo?",
+   "options": {
+    "A": "Wohin?",
+    "B": "Wo?",
+    "C": "Wann?",
+    "D": "Woher?"
+   },
+   "answer": "A",
+   "explanation": "Wohin = para onde."
+  },
+  {
+   "id": "de-wechselpraepositionen-q3",
+   "type": "text",
+   "themeId": "de-wechselpraepositionen",
+   "skill": "de-wechselpraepositionen-a",
+   "prompt": "Complete: Die Katze springt auf ____ Sofa.",
+   "options": {
+    "A": "der",
+    "B": "den",
+    "C": "das",
+    "D": "dem"
+   },
+   "answer": "C",
+   "explanation": "Destino do pulo: acusativo neutro."
+  },
+  {
+   "id": "de-wechselpraepositionen-q4",
+   "type": "text",
+   "themeId": "de-wechselpraepositionen",
+   "skill": "de-wechselpraepositionen-a",
+   "prompt": "Complete: Setz dich neben ____!",
+   "options": {
+    "A": "mein",
+    "B": "mir",
+    "C": "mich",
+    "D": "ich"
+   },
+   "answer": "C",
+   "explanation": "Movimento: acusativo."
+  },
+  {
+   "id": "de-wechselpraepositionen-q5",
+   "type": "text",
+   "themeId": "de-wechselpraepositionen",
+   "skill": "de-wechselpraepositionen-b",
+   "prompt": "Complete: Die Kinder spielen ____ Garten.",
+   "options": {
+    "A": "in den",
+    "B": "am die",
+    "C": "im",
+    "D": "ins"
+   },
+   "answer": "C",
+   "explanation": "Localização: dativo."
+  },
+  {
+   "id": "de-wechselpraepositionen-q6",
+   "type": "text",
+   "themeId": "de-wechselpraepositionen",
+   "skill": "de-wechselpraepositionen-b",
+   "prompt": "Complete: Die Lampe hängt über ____ Tisch.",
+   "options": {
+    "A": "den",
+    "B": "dem",
+    "C": "die",
+    "D": "das"
+   },
+   "answer": "B",
+   "explanation": "Onde: dativo."
+  },
+  {
+   "id": "de-wechselpraepositionen-q7",
+   "type": "text",
+   "themeId": "de-wechselpraepositionen",
+   "skill": "de-wechselpraepositionen-b",
+   "prompt": "Complete: Der Hund schläft unter ____ Bett.",
+   "options": {
+    "A": "die",
+    "B": "den",
+    "C": "das",
+    "D": "dem"
+   },
+   "answer": "D",
+   "explanation": "Onde: dativo neutro."
+  },
+  {
+   "id": "de-wechselpraepositionen-q8",
+   "type": "text",
+   "themeId": "de-wechselpraepositionen",
+   "skill": "de-wechselpraepositionen-b",
+   "prompt": "\"liegen\" e \"legen\": qual é a diferença?",
+   "options": {
+    "A": "liegen é passado de legen",
+    "B": "São sinônimos",
+    "C": "liegen = estar deitado; legen = colocar deitado",
+    "D": "liegen = colocar; legen = estar"
+   },
+   "answer": "C",
+   "explanation": "Liegen + dativo; legen + acusativo."
+  },
+  {
+   "id": "de-adjektivdeklination-q1",
+   "type": "text",
+   "themeId": "de-adjektivdeklination",
+   "skill": "de-adjektivdeklination-a",
+   "prompt": "Complete: Das ____ Kind lacht.",
+   "options": {
+    "A": "kleiner",
+    "B": "kleines",
+    "C": "kleinen",
+    "D": "kleine"
+   },
+   "answer": "D",
+   "explanation": "Depois de das: -e."
+  },
+  {
+   "id": "de-adjektivdeklination-q2",
+   "type": "text",
+   "themeId": "de-adjektivdeklination",
+   "skill": "de-adjektivdeklination-a",
+   "prompt": "Complete: Ich kenne den ____ Lehrer.",
+   "options": {
+    "A": "neues",
+    "B": "neue",
+    "C": "neuen",
+    "D": "neuer"
+   },
+   "answer": "C",
+   "explanation": "Acusativo masculino: -en."
+  },
+  {
+   "id": "de-adjektivdeklination-q3",
+   "type": "text",
+   "themeId": "de-adjektivdeklination",
+   "skill": "de-adjektivdeklination-a",
+   "prompt": "Complete: Die ____ Häuser sind teuer.",
+   "options": {
+    "A": "alte",
+    "B": "altes",
+    "C": "alter",
+    "D": "alten"
+   },
+   "answer": "D",
+   "explanation": "Plural com artigo: -en."
+  },
+  {
+   "id": "de-adjektivdeklination-q4",
+   "type": "text",
+   "themeId": "de-adjektivdeklination",
+   "skill": "de-adjektivdeklination-a",
+   "prompt": "Complete: Er wohnt in der ____ Stadt.",
+   "options": {
+    "A": "großer",
+    "B": "große",
+    "C": "großes",
+    "D": "großen"
+   },
+   "answer": "D",
+   "explanation": "Dativo: -en."
+  },
+  {
+   "id": "de-adjektivdeklination-q5",
+   "type": "text",
+   "themeId": "de-adjektivdeklination",
+   "skill": "de-adjektivdeklination-b",
+   "prompt": "Complete: Das ist ein ____ Film.",
+   "options": {
+    "A": "gutes",
+    "B": "guten",
+    "C": "guter",
+    "D": "gute"
+   },
+   "answer": "C",
+   "explanation": "Der Film."
+  },
+  {
+   "id": "de-adjektivdeklination-q6",
+   "type": "text",
+   "themeId": "de-adjektivdeklination",
+   "skill": "de-adjektivdeklination-b",
+   "prompt": "Complete: Ich habe eine ____ Idee.",
+   "options": {
+    "A": "guten",
+    "B": "gutes",
+    "C": "guter",
+    "D": "gute"
+   },
+   "answer": "D",
+   "explanation": "Die Idee."
+  },
+  {
+   "id": "de-adjektivdeklination-q7",
+   "type": "text",
+   "themeId": "de-adjektivdeklination",
+   "skill": "de-adjektivdeklination-b",
+   "prompt": "Complete: Wir suchen einen ____ Tisch.",
+   "options": {
+    "A": "runder",
+    "B": "rundes",
+    "C": "runden",
+    "D": "runde"
+   },
+   "answer": "C",
+   "explanation": "Acusativo masculino: -en."
+  },
+  {
+   "id": "de-adjektivdeklination-q8",
+   "type": "text",
+   "themeId": "de-adjektivdeklination",
+   "skill": "de-adjektivdeklination-b",
+   "prompt": "Complete: Bei ____ Wetter bleiben wir zu Hause. (schlecht)",
+   "options": {
+    "A": "schlechten",
+    "B": "schlechtem",
+    "C": "schlechtes",
+    "D": "schlechter"
+   },
+   "answer": "B",
+   "explanation": "Dativo sem artigo: o adjetivo leva -em."
+  },
+  {
+   "id": "de-komparativ-q1",
+   "type": "text",
+   "themeId": "de-komparativ",
+   "skill": "de-komparativ-a",
+   "prompt": "Complete: Mein Bruder ist ____ als ich.",
+   "options": {
+    "A": "mehr alt",
+    "B": "alter",
+    "C": "ältest",
+    "D": "älter"
+   },
+   "answer": "D",
+   "explanation": "O alemão não usa \"mehr\" para comparar adjetivos."
+  },
+  {
+   "id": "de-komparativ-q2",
+   "type": "text",
+   "themeId": "de-komparativ",
+   "skill": "de-komparativ-a",
+   "prompt": "Complete: Das Hemd ist nicht so teuer ____ die Jacke.",
+   "options": {
+    "A": "wenn",
+    "B": "dass",
+    "C": "wie",
+    "D": "als"
+   },
+   "answer": "C",
+   "explanation": "Nicht so ... wie."
+  },
+  {
+   "id": "de-komparativ-q3",
+   "type": "text",
+   "themeId": "de-komparativ",
+   "skill": "de-komparativ-a",
+   "prompt": "Complete: Heute ist es ____ als gestern.",
+   "options": {
+    "A": "am wärmsten",
+    "B": "mehr warm",
+    "C": "wärmer",
+    "D": "warmer"
+   },
+   "answer": "C",
+   "explanation": "Trema: wärmer."
+  },
+  {
+   "id": "de-komparativ-q4",
+   "type": "text",
+   "themeId": "de-komparativ",
+   "skill": "de-komparativ-a",
+   "prompt": "Qual frase está correta?",
+   "options": {
+    "A": "Der Zug ist schneller als der Bus.",
+    "B": "Der Zug ist mehr schnell als der Bus.",
+    "C": "Der Zug ist schnell als der Bus.",
+    "D": "Der Zug ist schneller wie der Bus."
+   },
+   "answer": "A",
+   "explanation": "-er + als na língua padrão."
+  },
+  {
+   "id": "de-komparativ-q5",
+   "type": "text",
+   "themeId": "de-komparativ",
+   "skill": "de-komparativ-b",
+   "prompt": "Complete: Ich trinke ____ Tee als Kaffee. (prefiro)",
+   "options": {
+    "A": "am liebsten",
+    "B": "besser",
+    "C": "gern",
+    "D": "lieber"
+   },
+   "answer": "D",
+   "explanation": "Gern → lieber."
+  },
+  {
+   "id": "de-komparativ-q6",
+   "type": "text",
+   "themeId": "de-komparativ",
+   "skill": "de-komparativ-b",
+   "prompt": "Complete: Der Everest ist der ____ Berg der Welt.",
+   "options": {
+    "A": "am höchsten",
+    "B": "höhere",
+    "C": "hochste",
+    "D": "höchste"
+   },
+   "answer": "D",
+   "explanation": "Antes do nome: der + -ste."
+  },
+  {
+   "id": "de-komparativ-q7",
+   "type": "text",
+   "themeId": "de-komparativ",
+   "skill": "de-komparativ-b",
+   "prompt": "Complete: Wer singt ____?",
+   "options": {
+    "A": "der beste als",
+    "B": "am besten",
+    "C": "am gutesten",
+    "D": "besser als"
+   },
+   "answer": "B",
+   "explanation": "Gut → am besten."
+  },
+  {
+   "id": "de-komparativ-q8",
+   "type": "text",
+   "themeId": "de-komparativ",
+   "skill": "de-komparativ-b",
+   "prompt": "Qual é o superlativo de viel?",
+   "options": {
+    "A": "am mehr",
+    "B": "am mehrsten",
+    "C": "am vielsten",
+    "D": "am meisten"
+   },
+   "answer": "D",
+   "explanation": "Viel, mehr, am meisten."
+  },
+  {
+   "id": "de-wortstellung-q1",
+   "type": "text",
+   "themeId": "de-wortstellung",
+   "skill": "de-wortstellung-a",
+   "prompt": "Qual frase está correta?",
+   "options": {
+    "A": "Morgen ich gehe ins Kino.",
+    "B": "Morgen gehe ich ins Kino.",
+    "C": "Ich morgen gehe ins Kino.",
+    "D": "Morgen ins Kino ich gehe."
+   },
+   "answer": "B",
+   "explanation": "Verbo na 2ª posição."
+  },
+  {
+   "id": "de-wortstellung-q2",
+   "type": "text",
+   "themeId": "de-wortstellung",
+   "skill": "de-wortstellung-a",
+   "prompt": "Qual frase está correta?",
+   "options": {
+    "A": "Ich fahre mit dem Bus morgen nach Bonn zu.",
+    "B": "Ich fahre morgen mit dem Bus nach Bonn.",
+    "C": "Ich fahre nach Bonn mit dem Bus morgen.",
+    "D": "Ich morgen fahre nach Bonn mit dem Bus."
+   },
+   "answer": "B",
+   "explanation": "Ordem comum: tempo, modo, lugar."
+  },
+  {
+   "id": "de-wortstellung-q3",
+   "type": "text",
+   "themeId": "de-wortstellung",
+   "skill": "de-wortstellung-a",
+   "prompt": "Complete: Um acht Uhr ____.",
+   "options": {
+    "A": "beginnt der Kurs",
+    "B": "der Kurs beginnt",
+    "C": "Kurs der beginnt",
+    "D": "beginnen der Kurs"
+   },
+   "answer": "A",
+   "explanation": "O horário ocupa a 1ª posição."
+  },
+  {
+   "id": "de-wortstellung-q4",
+   "type": "text",
+   "themeId": "de-wortstellung",
+   "skill": "de-wortstellung-a",
+   "prompt": "Em \"Ich trinke Kaffee, denn ich bin müde\", o que \"denn\" faz com a ordem?",
+   "options": {
+    "A": "Manda o verbo para o fim",
+    "B": "Apaga o sujeito",
+    "C": "Inverte sujeito e verbo",
+    "D": "Nada: não ocupa posição"
+   },
+   "answer": "D",
+   "explanation": "Und, aber, oder, denn, sondern não mudam a ordem."
+  },
+  {
+   "id": "de-wortstellung-q5",
+   "type": "text",
+   "themeId": "de-wortstellung",
+   "skill": "de-wortstellung-b",
+   "prompt": "Complete: Das ist ____ Problem. (não é um problema)",
+   "options": {
+    "A": "keine",
+    "B": "kein",
+    "C": "nein",
+    "D": "nicht"
+   },
+   "answer": "B",
+   "explanation": "Kein nega \"ein + nome\"."
+  },
+  {
+   "id": "de-wortstellung-q6",
+   "type": "text",
+   "themeId": "de-wortstellung",
+   "skill": "de-wortstellung-b",
+   "prompt": "Qual é a pergunta correta?",
+   "options": {
+    "A": "Du woher kommst?",
+    "B": "Woher kommst du?",
+    "C": "Kommst woher du?",
+    "D": "Woher du kommst?"
+   },
+   "answer": "B",
+   "explanation": "W-pergunta: verbo em 2º."
+  },
+  {
+   "id": "de-wortstellung-q7",
+   "type": "text",
+   "themeId": "de-wortstellung",
+   "skill": "de-wortstellung-b",
+   "prompt": "Complete: Ich mag den Film ____.",
+   "options": {
+    "A": "nichts",
+    "B": "kein",
+    "C": "nicht",
+    "D": "keinen"
+   },
+   "answer": "C",
+   "explanation": "Nome com artigo definido: nicht."
+  },
+  {
+   "id": "de-wortstellung-q8",
+   "type": "text",
+   "themeId": "de-wortstellung",
+   "skill": "de-wortstellung-b",
+   "prompt": "Pergunta: \"Kommst du nicht mit?\" Como dizer que sim, você vai?",
+   "options": {
+    "A": "Ja nicht!",
+    "B": "Doch!",
+    "C": "Nein!",
+    "D": "Kein!"
+   },
+   "answer": "B",
+   "explanation": "Doch contradiz uma pergunta negativa."
+  },
+  {
+   "id": "de-nebensaetze-q1",
+   "type": "text",
+   "themeId": "de-nebensaetze",
+   "skill": "de-nebensaetze-a",
+   "prompt": "Ich gehe nach Hause, ____ ich müde bin.",
+   "options": {
+    "A": "obwohl",
+    "B": "dass",
+    "C": "deshalb",
+    "D": "weil"
+   },
+   "answer": "D",
+   "explanation": "Weil introduz uma causa e joga o verbo bin para o final."
+  },
+  {
+   "id": "de-nebensaetze-q2",
+   "type": "text",
+   "themeId": "de-nebensaetze",
+   "skill": "de-nebensaetze-a",
+   "prompt": "Hast du gehört, ____ der Kurs heute ausfällt?",
+   "options": {
+    "A": "wenn",
+    "B": "trotzdem",
+    "C": "dass",
+    "D": "weil"
+   },
+   "answer": "C",
+   "explanation": "Dass é usado para relatar uma informação ou fato mencionado."
+  },
+  {
+   "id": "de-nebensaetze-q3",
+   "type": "text",
+   "themeId": "de-nebensaetze",
+   "skill": "de-nebensaetze-a",
+   "prompt": "____ ich Zeit habe, besuche ich dich.",
+   "options": {
+    "A": "Deshalb",
+    "B": "Wenn",
+    "C": "Obwohl",
+    "D": "Dass"
+   },
+   "answer": "B",
+   "explanation": "Wenn inicia uma condição temporal ou condicional no início da frase."
+  },
+  {
+   "id": "de-nebensaetze-q4",
+   "type": "text",
+   "themeId": "de-nebensaetze",
+   "skill": "de-nebensaetze-a",
+   "prompt": "Er isst Pizza, ____ er keinen Hunger hat.",
+   "options": {
+    "A": "trotzdem",
+    "B": "weil",
+    "C": "dass",
+    "D": "obwohl"
+   },
+   "answer": "D",
+   "explanation": "Obwohl expressa uma concessão (embora), com o verbo no final."
+  },
+  {
+   "id": "de-nebensaetze-q5",
+   "type": "text",
+   "themeId": "de-nebensaetze",
+   "skill": "de-nebensaetze-b",
+   "prompt": "Ich habe kein Geld, ____ bleibe ich hier.",
+   "options": {
+    "A": "trotzdem",
+    "B": "deshalb",
+    "C": "weil",
+    "D": "dass"
+   },
+   "answer": "B",
+   "explanation": "Deshalb é um advérbio que liga frases mantendo o verbo na posição 2."
+  },
+  {
+   "id": "de-nebensaetze-q6",
+   "type": "text",
+   "themeId": "de-nebensaetze",
+   "skill": "de-nebensaetze-b",
+   "prompt": "Es ist sehr kalt, ____ trägt er keine Jacke.",
+   "options": {
+    "A": "deshalb",
+    "B": "trotzdem",
+    "C": "obwohl",
+    "D": "weil"
+   },
+   "answer": "B",
+   "explanation": "Trotzdem indica oposição ao fato anterior e exige inversão verbo sujeito."
+  },
+  {
+   "id": "de-nebensaetze-q7",
+   "type": "text",
+   "themeId": "de-nebensaetze",
+   "skill": "de-nebensaetze-b",
+   "prompt": "Wir wollen gewinnen, ____ trainieren wir viel.",
+   "options": {
+    "A": "dass",
+    "B": "trotzdem",
+    "C": "wenn",
+    "D": "deshalb"
+   },
+   "answer": "D",
+   "explanation": "Deshalb conecta o desejo de ganhar com a consequência de treinar muito."
+  },
+  {
+   "id": "de-nebensaetze-q8",
+   "type": "text",
+   "themeId": "de-nebensaetze",
+   "skill": "de-nebensaetze-b",
+   "prompt": "Der Film war langweilig, ____ habe ich ihn gesehen.",
+   "options": {
+    "A": "wenn",
+    "B": "trotzdem",
+    "C": "deshalb",
+    "D": "weil"
+   },
+   "answer": "B",
+   "explanation": "Trotzdem mostra que, apesar do tédio, a ação de ver o filme ocorreu."
+  },
+  {
+   "id": "de-falsche-freunde-q1",
+   "type": "text",
+   "themeId": "de-falsche-freunde",
+   "skill": "de-falsche-freunde-a",
+   "prompt": "Ich ____ morgen ein neues Handy.",
+   "options": {
+    "A": "bin",
+    "B": "komme",
+    "C": "werde",
+    "D": "bekomme"
+   },
+   "answer": "D",
+   "explanation": "Bekommen significa ganhar ou receber algo, não tornar-se."
+  },
+  {
+   "id": "de-falsche-freunde-q2",
+   "type": "text",
+   "themeId": "de-falsche-freunde",
+   "skill": "de-falsche-freunde-a",
+   "prompt": "O que significa 'Vorsicht, Gift!' num frasco?",
+   "options": {
+    "A": "Cuidado, veneno!",
+    "B": "Cuidado, presente!",
+    "C": "Cuidado, frágil!",
+    "D": "Cuidado, quente!"
+   },
+   "answer": "A",
+   "explanation": "Gift = veneno; presente = Geschenk."
+  },
+  {
+   "id": "de-falsche-freunde-q3",
+   "type": "text",
+   "themeId": "de-falsche-freunde",
+   "skill": "de-falsche-freunde-a",
+   "prompt": "Complete: Die Dokumente sind in meiner ____. (pasta)",
+   "options": {
+    "A": "Landkarte",
+    "B": "Tafel",
+    "C": "Serviette",
+    "D": "Mappe"
+   },
+   "answer": "D",
+   "explanation": "Mappe = pasta; mapa = Landkarte."
+  },
+  {
+   "id": "de-falsche-freunde-q4",
+   "type": "text",
+   "themeId": "de-falsche-freunde",
+   "skill": "de-falsche-freunde-b",
+   "prompt": "'Mein Chef kocht nicht.' Quem não cozinha?",
+   "options": {
+    "A": "meu garçom",
+    "B": "meu cozinheiro",
+    "C": "meu patrão",
+    "D": "meu vizinho"
+   },
+   "answer": "C",
+   "explanation": "Chef = patrão; cozinheiro = Koch."
+  },
+  {
+   "id": "de-falsche-freunde-q5",
+   "type": "text",
+   "themeId": "de-falsche-freunde",
+   "skill": "de-falsche-freunde-b",
+   "prompt": "Gefällt dir mein neuer ____? (Saia)",
+   "options": {
+    "A": "Hose",
+    "B": "Mantel",
+    "C": "Musik",
+    "D": "Rock"
+   },
+   "answer": "D",
+   "explanation": "Rock significa saia, a peça de roupa feminina."
+  },
+  {
+   "id": "de-falsche-freunde-q6",
+   "type": "text",
+   "themeId": "de-falsche-freunde",
+   "skill": "de-falsche-freunde-b",
+   "prompt": "Gehst du ins ____? (Escola secundária)",
+   "options": {
+    "A": "Gymnasium",
+    "B": "Sportstudio",
+    "C": "Park",
+    "D": "Kino"
+   },
+   "answer": "A",
+   "explanation": "Gymnasium é um tipo de escola preparatória para a universidade."
+  },
+  {
+   "id": "de-falsche-freunde-q7",
+   "type": "text",
+   "themeId": "de-falsche-freunde",
+   "skill": "de-falsche-freunde-b",
+   "prompt": "Kannst du mir ____ helfen? (Possivelmente)",
+   "options": {
+    "A": "selten",
+    "B": "eventuell",
+    "C": "manchmal",
+    "D": "nie"
+   },
+   "answer": "B",
+   "explanation": "Eventuell significa possivelmente ou talvez, não uma frequência."
+  },
+  {
+   "id": "de-falsche-freunde-q8",
+   "type": "text",
+   "themeId": "de-falsche-freunde",
+   "skill": "de-falsche-freunde-b",
+   "prompt": "Sei bitte ____! (Comportado)",
+   "options": {
+    "A": "stark",
+    "B": "brav",
+    "C": "laut",
+    "D": "mutig"
+   },
+   "answer": "B",
+   "explanation": "Brav é usado para crianças ou animais que se comportam bem."
+  },
+  {
+   "id": "de-familie-haus-q1",
+   "type": "text",
+   "themeId": "de-familie-haus",
+   "skill": "de-familie-haus-a",
+   "prompt": "Quem é a mãe do seu pai?",
+   "options": {
+    "A": "die Schwester",
+    "B": "die Tante",
+    "C": "die Großmutter",
+    "D": "die Cousine"
+   },
+   "answer": "C",
+   "explanation": "Großmutter ou Oma = avó."
+  },
+  {
+   "id": "de-familie-haus-q2",
+   "type": "text",
+   "themeId": "de-familie-haus",
+   "skill": "de-familie-haus-a",
+   "prompt": "Ich habe zwei ____. (Irmãos e irmãs)",
+   "options": {
+    "A": "Schwestern",
+    "B": "Brüder",
+    "C": "Geschwister",
+    "D": "Kinder"
+   },
+   "answer": "C",
+   "explanation": "Geschwister engloba irmãos de ambos os sexos em uma só palavra."
+  },
+  {
+   "id": "de-familie-haus-q3",
+   "type": "text",
+   "themeId": "de-familie-haus",
+   "skill": "de-familie-haus-a",
+   "prompt": "Mein ____ ist der Sohn meiner Tante.",
+   "options": {
+    "A": "Onkel",
+    "B": "Enkel",
+    "C": "Cousin",
+    "D": "Neffe"
+   },
+   "answer": "C",
+   "explanation": "Cousin é o termo para o primo do sexo masculino."
+  },
+  {
+   "id": "de-familie-haus-q4",
+   "type": "text",
+   "themeId": "de-familie-haus",
+   "skill": "de-familie-haus-a",
+   "prompt": "Quem é o marido da sua irmã?",
+   "options": {
+    "A": "der Schwager",
+    "B": "der Schwiegersohn",
+    "C": "der Schwiegervater",
+    "D": "der Onkel"
+   },
+   "answer": "A",
+   "explanation": "Schwager = cunhado."
+  },
+  {
+   "id": "de-familie-haus-q5",
+   "type": "text",
+   "themeId": "de-familie-haus",
+   "skill": "de-familie-haus-b",
+   "prompt": "Onde normalmente se dorme?",
+   "options": {
+    "A": "in der Küche",
+    "B": "im Bad",
+    "C": "im Schlafzimmer",
+    "D": "im Flur"
+   },
+   "answer": "C",
+   "explanation": "Schlafzimmer = quarto de dormir."
+  },
+  {
+   "id": "de-familie-haus-q6",
+   "type": "text",
+   "themeId": "de-familie-haus",
+   "skill": "de-familie-haus-b",
+   "prompt": "Der ____ steht in der Küche. (Fogão)",
+   "options": {
+    "A": "Herd",
+    "B": "Tisch",
+    "C": "Kühlschrank",
+    "D": "Stuhl"
+   },
+   "answer": "A",
+   "explanation": "Herd é o eletrodoméstico específico para cozinhar alimentos."
+  },
+  {
+   "id": "de-familie-haus-q7",
+   "type": "text",
+   "themeId": "de-familie-haus",
+   "skill": "de-familie-haus-b",
+   "prompt": "Das Haus hat einen großen ____. (Jardim)",
+   "options": {
+    "A": "Keller",
+    "B": "Dach",
+    "C": "Garten",
+    "D": "Balkon"
+   },
+   "answer": "C",
+   "explanation": "Garten é o espaço externo com plantas e gramado."
+  },
+  {
+   "id": "de-familie-haus-q8",
+   "type": "text",
+   "themeId": "de-familie-haus",
+   "skill": "de-familie-haus-b",
+   "prompt": "Complete: In der ____ kann man baden.",
+   "options": {
+    "A": "Spülmaschine",
+    "B": "Lampe",
+    "C": "Waschmaschine",
+    "D": "Badewanne"
+   },
+   "answer": "D",
+   "explanation": "Badewanne = banheira."
+  },
+  {
+   "id": "de-essen-trinken-q1",
+   "type": "text",
+   "themeId": "de-essen-trinken",
+   "skill": "de-essen-trinken-a",
+   "prompt": "O que se compra na Bäckerei?",
+   "options": {
+    "A": "Fleisch und Wurst",
+    "B": "Brot und Brötchen",
+    "C": "Milch und Eier",
+    "D": "Obst und Gemüse"
+   },
+   "answer": "B",
+   "explanation": "Bäckerei = padaria."
+  },
+  {
+   "id": "de-essen-trinken-q2",
+   "type": "text",
+   "themeId": "de-essen-trinken",
+   "skill": "de-essen-trinken-a",
+   "prompt": "Ich brauche ____ für den Salat.",
+   "options": {
+    "A": "Bier und Wein",
+    "B": "Öl und Essig",
+    "C": "Kaffee und Tee",
+    "D": "Zucker und Salz"
+   },
+   "answer": "B",
+   "explanation": "Óleo (Öl) e vinagre (Essig) são temperos básicos para saladas."
+  },
+  {
+   "id": "de-essen-trinken-q3",
+   "type": "text",
+   "themeId": "de-essen-trinken",
+   "skill": "de-essen-trinken-a",
+   "prompt": "Das ____ ist heute sehr frisch. (Carne)",
+   "options": {
+    "A": "Gemüse",
+    "B": "Hähnchen",
+    "C": "Fleisch",
+    "D": "Obst"
+   },
+   "answer": "C",
+   "explanation": "Fleisch é o termo geral para carne em alemão."
+  },
+  {
+   "id": "de-essen-trinken-q4",
+   "type": "text",
+   "themeId": "de-essen-trinken",
+   "skill": "de-essen-trinken-a",
+   "prompt": "Apfelsaft ist mein ____.",
+   "options": {
+    "A": "Mittagessen",
+    "B": "Lieblingsessen",
+    "C": "Lieblingsgetränk",
+    "D": "Frühstück"
+   },
+   "answer": "C",
+   "explanation": "Getränk significa bebida; Apfelsaft é suco de maçã."
+  },
+  {
+   "id": "de-essen-trinken-q5",
+   "type": "text",
+   "themeId": "de-essen-trinken",
+   "skill": "de-essen-trinken-b",
+   "prompt": "Herr Ober, ich möchte ____. (Pedir)",
+   "options": {
+    "A": "kochen",
+    "B": "trinken",
+    "C": "bezahlen",
+    "D": "bestellen"
+   },
+   "answer": "D",
+   "explanation": "Bestellen é o verbo usado para fazer o pedido ao garçom."
+  },
+  {
+   "id": "de-essen-trinken-q6",
+   "type": "text",
+   "themeId": "de-essen-trinken",
+   "skill": "de-essen-trinken-b",
+   "prompt": "Als ____ nehme ich eine Suppe. (Entrada)",
+   "options": {
+    "A": "Getränk",
+    "B": "Nachtisch",
+    "C": "Hauptspeise",
+    "D": "Vorspeise"
+   },
+   "answer": "D",
+   "explanation": "Vorspeise é o prato servido antes do prato principal."
+  },
+  {
+   "id": "de-essen-trinken-q7",
+   "type": "text",
+   "themeId": "de-essen-trinken",
+   "skill": "de-essen-trinken-b",
+   "prompt": "Hat es Ihnen ____? (Gostou/estava bom?)",
+   "options": {
+    "A": "gefallen",
+    "B": "gegessen",
+    "C": "geschmeckt",
+    "D": "gehört"
+   },
+   "answer": "C",
+   "explanation": "Schmecken é o verbo usado para o sabor da comida."
+  },
+  {
+   "id": "de-essen-trinken-q8",
+   "type": "text",
+   "themeId": "de-essen-trinken",
+   "skill": "de-essen-trinken-b",
+   "prompt": "Ich möchte ____ bezahlen. (Separado)",
+   "options": {
+    "A": "allein",
+    "B": "sofort",
+    "C": "zusammen",
+    "D": "getrennt"
+   },
+   "answer": "D",
+   "explanation": "Getrennt bezahlen é um hábito comum na Alemanha de cada um pagar o seu."
+  },
+  {
+   "id": "de-reisen-arbeit-q1",
+   "type": "text",
+   "themeId": "de-reisen-arbeit",
+   "skill": "de-reisen-arbeit-a",
+   "prompt": "Wo kann man Fahrkarten kaufen?",
+   "options": {
+    "A": "Im Restaurant",
+    "B": "Am Fahrkartenautomaten",
+    "C": "Im Park",
+    "D": "In der Apotheke"
+   },
+   "answer": "B",
+   "explanation": "Máquinas de bilhetes são o local padrão para comprar passagens."
+  },
+  {
+   "id": "de-reisen-arbeit-q2",
+   "type": "text",
+   "themeId": "de-reisen-arbeit",
+   "skill": "de-reisen-arbeit-a",
+   "prompt": "Das Flugzeug hat Verspätung. O que isso significa?",
+   "options": {
+    "A": "O avião já partiu.",
+    "B": "O voo foi cancelado.",
+    "C": "O avião chegou cedo.",
+    "D": "O avião está atrasado."
+   },
+   "answer": "D",
+   "explanation": "Verspätung significa atraso, algo comum em viagens."
+  },
+  {
+   "id": "de-reisen-arbeit-q3",
+   "type": "text",
+   "themeId": "de-reisen-arbeit",
+   "skill": "de-reisen-arbeit-a",
+   "prompt": "Ich fahre mit ____ zur Arbeit. (Metrô)",
+   "options": {
+    "A": "dem Fahrrad",
+    "B": "der U-Bahn",
+    "C": "dem Auto",
+    "D": "dem Bus"
+   },
+   "answer": "B",
+   "explanation": "U-Bahn é o sistema de metrô subterrâneo das cidades alemãs."
+  },
+  {
+   "id": "de-reisen-arbeit-q4",
+   "type": "text",
+   "themeId": "de-reisen-arbeit",
+   "skill": "de-reisen-arbeit-a",
+   "prompt": "Complete: Entschuldigung, wie ____ ich zum Bahnhof?",
+   "options": {
+    "A": "mache",
+    "B": "bringe",
+    "C": "komme",
+    "D": "nehme"
+   },
+   "answer": "C",
+   "explanation": "Wie komme ich zu...? = como chego a...?"
+  },
+  {
+   "id": "de-reisen-arbeit-q5",
+   "type": "text",
+   "themeId": "de-reisen-arbeit",
+   "skill": "de-reisen-arbeit-b",
+   "prompt": "Meine Schwester arbeitet als ____. (Enfermeira)",
+   "options": {
+    "A": "Ärztin",
+    "B": "Krankenschwester",
+    "C": "Lehrerin",
+    "D": "Verkäuferin"
+   },
+   "answer": "B",
+   "explanation": "Krankenschwester é o termo tradicional para enfermeira."
+  },
+  {
+   "id": "de-reisen-arbeit-q6",
+   "type": "text",
+   "themeId": "de-reisen-arbeit",
+   "skill": "de-reisen-arbeit-b",
+   "prompt": "Was bist du von ____? (Qual sua profissão?)",
+   "options": {
+    "A": "Job",
+    "B": "Arbeit",
+    "C": "Beruf",
+    "D": "Hobby"
+   },
+   "answer": "C",
+   "explanation": "'Was bist du von Beruf?' é a forma idiomática de perguntar a profissão."
+  },
+  {
+   "id": "de-reisen-arbeit-q7",
+   "type": "text",
+   "themeId": "de-reisen-arbeit",
+   "skill": "de-reisen-arbeit-b",
+   "prompt": "Complete: Ich habe mich um eine ____ beworben. (vaga)",
+   "options": {
+    "A": "Kollegin",
+    "B": "Straße",
+    "C": "Reise",
+    "D": "Stelle"
+   },
+   "answer": "D",
+   "explanation": "Sich um eine Stelle bewerben = candidatar-se a uma vaga."
+  },
+  {
+   "id": "de-reisen-arbeit-q8",
+   "type": "text",
+   "themeId": "de-reisen-arbeit",
+   "skill": "de-reisen-arbeit-b",
+   "prompt": "O que é 'das Gehalt'?",
+   "options": {
+    "A": "o colega",
+    "B": "o salário",
+    "C": "as férias",
+    "D": "o escritório"
+   },
+   "answer": "B",
+   "explanation": "Gehalt = salário."
+  },
+  {
+   "id": "de-lesen-q1",
+   "type": "text",
+   "themeId": "de-lesen",
+   "skill": "de-lesen-a",
+   "prompt": "\"In Berlin gibt es viele historische Sehenswürdigkeiten. Touristen aus der ganzen Welt besuchen das Brandenburger Tor und die Museumsinsel. Die Stadt ist auch für ihr modernes Nachtleben bekannt. Man kann dort gut essen und einkaufen. Berlin ist immer eine Reise wert, egal ob im Sommer oder im Winter.\"\n\nQual é o foco principal do texto?",
+   "options": {
+    "A": "O custo de vida em Berlim",
+    "B": "A história política da Alemanha",
+    "C": "Turismo e atrações em Berlim",
+    "D": "O clima de Berlim no inverno"
+   },
+   "answer": "C",
+   "explanation": "O texto descreve pontos turísticos e atividades para visitantes em Berlim."
+  },
+  {
+   "id": "de-lesen-q2",
+   "type": "text",
+   "themeId": "de-lesen",
+   "skill": "de-lesen-a",
+   "prompt": "\"Viele Menschen arbeiten heute im Homeoffice. Das spart Zeit, weil man nicht pendeln muss. Man kann flexibler arbeiten und hat mehr Zeit für die Familie. Aber es gibt auch Nachteile: Der Kontakt zu Kollegen fehlt oft und die Grenze zwischen Arbeit und Privatleben verschwindet manchmal.\"\n\nSegundo o texto, qual é uma desvantagem do home office?",
+   "options": {
+    "A": "A falta de contato com colegas",
+    "B": "A flexibilidade de horários",
+    "C": "A economia de tempo no trajeto",
+    "D": "Ter mais tempo para a família"
+   },
+   "answer": "A",
+   "explanation": "O texto cita explicitamente a falta de contato com colegas como um ponto negativo."
+  },
+  {
+   "id": "de-lesen-q3",
+   "type": "text",
+   "themeId": "de-lesen",
+   "skill": "de-lesen-a",
+   "prompt": "\"Obst und Gemüse sind wichtig für eine gesunde Ernährung. Man sollte mindestens fünf Portionen am Tag essen. Äpfel und Bananen sind sehr beliebt, aber auch Brokkoli und Tomaten enthalten viele Vitamine. Wer gesund bleiben möchte, sollte wenig Zucker und Fett essen und viel Wasser trinken.\"\n\nO que o texto recomenda para quem quer ser saudável?",
+   "options": {
+    "A": "Comer apenas frutas e vegetais",
+    "B": "Beber sucos em vez de água",
+    "C": "Evitar comer maçãs e bananas",
+    "D": "Comer pouca gordura e açúcar"
+   },
+   "answer": "D",
+   "explanation": "A recomendação final é ingerir pouco açúcar e gordura."
+  },
+  {
+   "id": "de-lesen-q4",
+   "type": "text",
+   "themeId": "de-lesen",
+   "skill": "de-lesen-a",
+   "prompt": "\"Gestern gab es ein schweres Gewitter im Süden von Deutschland. Es hat den ganzen Tag geregnet und der Wind war sehr stark. Viele Züge konnten nicht fahren. Heute ist das Wetter wieder besser, die Sonne scheint und es ist warm. Am Wochenende soll es so bleiben.\"\n\nComo estava o tempo ontem no sul da Alemanha?",
+   "options": {
+    "A": "Ensolarado e muito quente",
+    "B": "Chuvoso e com ventos fortes",
+    "C": "Nublado, mas sem chuva",
+    "D": "Nevando e com pouco vento"
+   },
+   "answer": "B",
+   "explanation": "O texto menciona chuva o dia todo e vento forte devido a um temporal."
+  },
+  {
+   "id": "de-lesen-q5",
+   "type": "text",
+   "themeId": "de-lesen",
+   "skill": "de-lesen-b",
+   "prompt": "No texto anterior, o que significa 'Gewitter'?",
+   "options": {
+    "A": "Calor",
+    "B": "Arco-íris",
+    "C": "Tempestade",
+    "D": "Geada"
+   },
+   "answer": "C",
+   "explanation": "Gewitter refere-se a uma tempestade com raios e trovões."
+  },
+  {
+   "id": "de-lesen-q6",
+   "type": "text",
+   "themeId": "de-lesen",
+   "skill": "de-lesen-b",
+   "prompt": "No texto sobre home office, o que significa o verbo 'pendeln'?",
+   "options": {
+    "A": "Dormir durante o dia",
+    "B": "Pousar um avião",
+    "C": "Fazer o trajeto casa-trabalho",
+    "D": "Organizar documentos"
+   },
+   "answer": "C",
+   "explanation": "Pendeln descreve o movimento pendular de quem mora longe do trabalho."
+  },
+  {
+   "id": "de-lesen-q7",
+   "type": "text",
+   "themeId": "de-lesen",
+   "skill": "de-lesen-b",
+   "prompt": "No texto sobre Berlim, a expressão 'immer eine Reise wert' significa:",
+   "options": {
+    "A": "Sempre é proibido viajar",
+    "B": "Sempre custa caro viajar",
+    "C": "Sempre vale a pena visitar",
+    "D": "Sempre é difícil viajar"
+   },
+   "answer": "C",
+   "explanation": "Significa que o destino sempre justifica o investimento da viagem."
+  },
+  {
+   "id": "de-lesen-q8",
+   "type": "text",
+   "themeId": "de-lesen",
+   "skill": "de-lesen-b",
+   "prompt": "Qual o significado de 'Portionen' no texto sobre alimentação?",
+   "options": {
+    "A": "Pacotes",
+    "B": "Pratos",
+    "C": "Porções",
+    "D": "Pedaços"
+   },
+   "answer": "C",
+   "explanation": "Portionen refere-se à quantidade de alimento recomendada."
+  },
+  {
+   "id": "de-hoeren-q1",
+   "type": "audio",
+   "themeId": "de-hoeren",
+   "skill": "de-hoeren-a",
+   "prompt": "A que horas sai o ônibus para Hamburgo?",
+   "options": {
+    "A": "15:00",
+    "B": "15:30",
+    "C": "16:30",
+    "D": "14:30"
+   },
+   "answer": "B",
+   "explanation": "O áudio informa claramente 'fünfzehn Uhr dreißig' (15:30).",
+   "tts": "Entschuldigung, wissen Sie, wann der nächste Bus nach Hamburg fährt? Ja, der Bus fährt um fünfzehn Uhr dreißig von Bahnsteig vier ab. Vielen Dank.",
+   "transcript": "Entschuldigung, wissen Sie, wann der nächste Bus nach Hamburg fährt? Ja, der Bus fährt um fünfzehn Uhr dreißig von Bahnsteig vier ab. Vielen Dank."
+  },
+  {
+   "id": "de-hoeren-q2",
+   "type": "audio",
+   "themeId": "de-hoeren",
+   "skill": "de-hoeren-a",
+   "prompt": "Quanto custaram as compras?",
+   "options": {
+    "A": "3,20 Euro",
+    "B": "10,00 Euro",
+    "C": "6,80 Euro",
+    "D": "5,80 Euro"
+   },
+   "answer": "C",
+   "explanation": "A vendedora diz que o total é 'sechs Euro achtzig'.",
+   "tts": "Guten Tag. Ich hätte gern zwei Kilo Äpfel und ein Pfund Tomaten. Das macht zusammen sechs Euro achtzig. Hier sind zehn Euro. Und drei Euro zwanzig zurück.",
+   "transcript": "Guten Tag. Ich hätte gern zwei Kilo Äpfel und ein Pfund Tomaten. Das macht zusammen sechs Euro achtzig. Hier sind zehn Euro. Und drei Euro zwanzig zurück."
+  },
+  {
+   "id": "de-hoeren-q3",
+   "type": "audio",
+   "themeId": "de-hoeren",
+   "skill": "de-hoeren-a",
+   "prompt": "O que vai acontecer no sábado?",
+   "options": {
+    "A": "Um concerto de música",
+    "B": "Um jantar de negócios",
+    "C": "Uma festa de aniversário",
+    "D": "Uma aula de culinária"
+   },
+   "answer": "C",
+   "explanation": "O falante diz 'Ich feiere meinen Geburtstag' (comemoro meu aniversário).",
+   "tts": "Hallo Lukas, hast du am Samstag Zeit? Ich feiere meinen Geburtstag. Wir fangen um achtzehn Uhr an. Es gibt Pizza und Musik. Kommst du?",
+   "transcript": "Hallo Lukas, hast du am Samstag Zeit? Ich feiere meinen Geburtstag. Wir fangen um achtzehn Uhr an. Es gibt Pizza und Musik. Kommst du?"
+  },
+  {
+   "id": "de-hoeren-q4",
+   "type": "audio",
+   "themeId": "de-hoeren",
+   "skill": "de-hoeren-a",
+   "prompt": "Como a pessoa quer o café?",
+   "options": {
+    "A": "Com leite e açúcar",
+    "B": "Apenas com leite",
+    "C": "Preto sem nada",
+    "D": "Apenas com açúcar"
+   },
+   "answer": "B",
+   "explanation": "A resposta é 'nur mit ein bisschen Milch' (só com um pouco de leite).",
+   "tts": "Möchten Sie den Kaffee mit Milch und Zucker? Nein danke, nur mit ein bisschen Milch. Und möchten Sie auch ein Stück Kuchen? Ja, gern.",
+   "transcript": "Möchten Sie den Kaffee mit Milch und Zucker? Nein danke, nur mit ein bisschen Milch. Und möchten Sie auch ein Stück Kuchen? Ja, gern."
+  },
+  {
+   "id": "de-hoeren-q5",
+   "type": "audio",
+   "themeId": "de-hoeren",
+   "skill": "de-hoeren-b",
+   "prompt": "Onde o trem NÃO vai parar hoje?",
+   "options": {
+    "A": "Nürnberg",
+    "B": "Augsburg",
+    "C": "Berlin",
+    "D": "München"
+   },
+   "answer": "B",
+   "explanation": "O anúncio diz 'Dieser Zug hält heute nicht in Augsburg'.",
+   "tts": "Achtung an Gleis eins. Der Regionalexpress nach München läuft jetzt ein. Bitte Vorsicht bei der Einfahrt. Dieser Zug hält heute nicht in Augsburg.",
+   "transcript": "Achtung an Gleis eins. Der Regionalexpress nach München läuft jetzt ein. Bitte Vorsicht bei der Einfahrt. Dieser Zug hält heute nicht in Augsburg."
+  },
+  {
+   "id": "de-hoeren-q6",
+   "type": "audio",
+   "themeId": "de-hoeren",
+   "skill": "de-hoeren-b",
+   "prompt": "Qual é a oferta do dia no supermercado?",
+   "options": {
+    "A": "Bananas",
+    "B": "Maçãs",
+    "C": "Laranjas",
+    "D": "Tomates"
+   },
+   "answer": "C",
+   "explanation": "O locutor anuncia uma oferta de 'Orangen'.",
+   "tts": "Liebe Kunden, heute haben wir ein besonderes Angebot in der Obstabteilung. Drei Kilo Orangen für nur zwei Euro. Greifen Sie zu!",
+   "transcript": "Liebe Kunden, heute haben wir ein besonderes Angebot in der Obstabteilung. Drei Kilo Orangen für nur zwei Euro. Greifen Sie zu!"
+  },
+  {
+   "id": "de-hoeren-q7",
+   "type": "audio",
+   "themeId": "de-hoeren",
+   "skill": "de-hoeren-b",
+   "prompt": "Como será o tempo no sul amanhã?",
+   "options": {
+    "A": "Nevando",
+    "B": "Ensolarado",
+    "C": "Chuvoso",
+    "D": "Nublado"
+   },
+   "answer": "B",
+   "explanation": "A previsão diz 'Im Süden scheint den ganzen Tag die Sonne'.",
+   "tts": "Und hier das Wetter für morgen. Es wird im Norden bewölkt, aber trocken. Im Süden scheint den ganzen Tag die Sonne bei Temperaturen bis zu fünfzehn Grad.",
+   "transcript": "Und hier das Wetter für morgen. Es wird im Norden bewölkt, aber trocken. Im Süden scheint den ganzen Tag die Sonne bei Temperaturen bis zu fünfzehn Grad."
+  },
+  {
+   "id": "de-hoeren-q8",
+   "type": "audio",
+   "themeId": "de-hoeren",
+   "skill": "de-hoeren-b",
+   "prompt": "O que o ouvinte deve fazer após o sinal?",
+   "options": {
+    "A": "Esperar Stefan atender",
+    "B": "Ir até a casa de Stefan",
+    "C": "Deixar uma mensagem",
+    "D": "Ligar novamente agora"
+   },
+   "answer": "C",
+   "explanation": "A mensagem pede 'hinterlassen Sie eine Nachricht' (deixe uma mensagem).",
+   "tts": "Hier ist die Mailbox von Stefan Meier. Ich bin zurzeit nicht erreichbar. Bitte hinterlassen Sie eine Nachricht nach dem Ton.",
+   "transcript": "Hier ist die Mailbox von Stefan Meier. Ich bin zurzeit nicht erreichbar. Bitte hinterlassen Sie eine Nachricht nach dem Ton."
+  },
+  {
+   "id": "de-hoeren-q9",
+   "type": "audio",
+   "themeId": "de-hoeren",
+   "skill": "de-hoeren-a",
+   "prompt": "O que aconteceu com a consulta de quarta-feira?",
+   "options": {
+    "A": "Foi adiada",
+    "B": "Foi confirmada",
+    "C": "Foi antecipada",
+    "D": "Foi cancelada"
+   },
+   "answer": "A",
+   "explanation": "Verschoben significa que o compromisso foi movido/adiado.",
+   "tts": "Guten Tag, hier spricht die Praxis Dr. Müller. Ihr Termin am Mittwoch muss leider verschoben werden. Bitte rufen Sie uns zurück.",
+   "transcript": "Guten Tag, hier spricht die Praxis Dr. Müller. Ihr Termin am Mittwoch muss leider verschoben werden. Bitte rufen Sie uns zurück."
+  },
+  {
+   "id": "de-hoeren-q10",
+   "type": "audio",
+   "themeId": "de-hoeren",
+   "skill": "de-hoeren-b",
+   "prompt": "Para onde vai o voo mencionado?",
+   "options": {
+    "A": "München",
+    "B": "Hamburg",
+    "C": "New York",
+    "D": "London"
+   },
+   "answer": "C",
+   "explanation": "O destino anunciado é 'New York'.",
+   "tts": "Passagiere für den Flug LH 402 nach New York werden gebeten, zum Gate B 12 zu kommen. Der Abflug ist in dreißig Minuten.",
+   "transcript": "Passagiere für den Flug LH 402 nach New York werden gebeten, zum Gate B 12 zu kommen. Der Abflug ist in dreißig Minuten."
+  },
+  {
+   "id": "de-hoeren-q11",
+   "type": "audio",
+   "themeId": "de-hoeren",
+   "skill": "de-hoeren-a",
+   "prompt": "O que o cliente pediu para comer?",
+   "options": {
+    "A": "Pizza marguerita",
+    "B": "Sopa de legumes",
+    "C": "Peixe com arroz",
+    "D": "Schnitzel com salada de batatas"
+   },
+   "answer": "D",
+   "explanation": "O pedido foi 'Schnitzel mit Kartoffelsalat'.",
+   "tts": "Was darf es sein? Ich nehme das Schnitzel mit Kartoffelsalat. Und zu trinken? Ein kleines Bier, bitte. Kommt sofort.",
+   "transcript": "Was darf es sein? Ich nehme das Schnitzel mit Kartoffelsalat. Und zu trinken? Ein kleines Bier, bitte. Kommt sofort."
+  },
+  {
+   "id": "de-hoeren-q12",
+   "type": "audio",
+   "themeId": "de-hoeren",
+   "skill": "de-hoeren-a",
+   "prompt": "Em qual andar fica a seção masculina?",
+   "options": {
+    "A": "Segundo andar",
+    "B": "Terceiro andar",
+    "C": "Primeiro andar",
+    "D": "Térreo"
+   },
+   "answer": "A",
+   "explanation": "A orientação é 'Gehen Sie in den zweiten Stock' (segundo andar).",
+   "tts": "Entschuldigung, wo finde ich die Herrenabteilung? Gehen Sie in den zweiten Stock, dort finden Sie Anzüge, Hemden und Hosen.",
+   "transcript": "Entschuldigung, wo finde ich die Herrenabteilung? Gehen Sie in den zweiten Stock, dort finden Sie Anzüge, Hemden und Hosen."
+  }
+ ],
+ "skills": [
+  {
+   "id": "de-begruessung-a",
+   "themeId": "de-begruessung",
+   "name": "Informal: du",
+   "tip": "Com amigos, família e colegas de estudo: Hallo! Wie geht's dir? Wie heißt du?"
+  },
+  {
+   "id": "de-begruessung-b",
+   "themeId": "de-begruessung",
+   "name": "Formal: Sie",
+   "tip": "Com desconhecidos e no trabalho: Guten Tag! Wie heißen Sie? Sie sempre com maiúscula."
+  },
+  {
+   "id": "de-aussprache-a",
+   "themeId": "de-aussprache",
+   "name": "Vogais e trema",
+   "tip": "ei = \"ai\"; ie = \"i\" longo; eu/äu = \"ói\"; ü = i com a boca de u; ö = e com a boca de o."
+  },
+  {
+   "id": "de-aussprache-b",
+   "themeId": "de-aussprache",
+   "name": "Consoantes",
+   "tip": "w = v; v = f; z = ts; sch = ch de chuva; s antes de vogal = z; ß = ss."
+  },
+  {
+   "id": "de-zahlen-uhrzeit-a",
+   "themeId": "de-zahlen-uhrzeit",
+   "name": "Números",
+   "tip": "A unidade vem antes da dezena: 21 = einundzwanzig. 16 = sechzehn, 17 = siebzehn, 30 = dreißig."
+  },
+  {
+   "id": "de-zahlen-uhrzeit-b",
+   "themeId": "de-zahlen-uhrzeit",
+   "name": "Horas e datas",
+   "tip": "halb neun = 8h30 (meia hora para as nove). Um + hora, am + dia, im + mês."
+  },
+  {
+   "id": "de-praesens-a",
+   "themeId": "de-praesens",
+   "name": "Verbos regulares",
+   "tip": "ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en."
+  },
+  {
+   "id": "de-praesens-b",
+   "themeId": "de-praesens",
+   "name": "Irregulares, sein e haben",
+   "tip": "a→ä (fährst), e→i/ie (sprichst, liest) só em du e er. sein: bin, bist, ist, sind, seid."
+  },
+  {
+   "id": "de-modalverben-a",
+   "themeId": "de-modalverben",
+   "name": "Sentido de cada modal",
+   "tip": "können = poder, saber; müssen = ter que; dürfen = ter permissão; wollen = querer; sollen = dever (pedido de outro)."
+  },
+  {
+   "id": "de-modalverben-b",
+   "themeId": "de-modalverben",
+   "name": "Conjugação e posição",
+   "tip": "ich e er são iguais e sem -t (ich kann, er kann). O outro verbo vai no infinitivo, no fim."
+  },
+  {
+   "id": "de-trennbare-verben-a",
+   "themeId": "de-trennbare-verben",
+   "name": "Posição do prefixo",
+   "tip": "No presente, o prefixo vai para o fim: Ich stehe um sieben auf."
+  },
+  {
+   "id": "de-trennbare-verben-b",
+   "themeId": "de-trennbare-verben",
+   "name": "Com modal, Perfekt e no dia a dia",
+   "tip": "Com modal fica junto: Ich muss aufstehen. No Perfekt, -ge- no meio: aufgestanden."
+  },
+  {
+   "id": "de-perfekt-a",
+   "themeId": "de-perfekt",
+   "name": "Com haben",
+   "tip": "A maioria dos verbos: Ich habe gelernt / gekauft / gelesen. Particípio no fim."
+  },
+  {
+   "id": "de-perfekt-b",
+   "themeId": "de-perfekt",
+   "name": "Com sein",
+   "tip": "Movimento e mudança de estado: gegangen, gefahren, aufgestanden; e também gewesen, geblieben."
+  },
+  {
+   "id": "de-praeteritum-a",
+   "themeId": "de-praeteritum",
+   "name": "sein, haben e modais",
+   "tip": "war, hatte, konnte, musste, wollte: comuns também na fala."
+  },
+  {
+   "id": "de-praeteritum-b",
+   "themeId": "de-praeteritum",
+   "name": "Verbos regulares e fortes",
+   "tip": "lernte, machte; fortes mudam a vogal: ging, kam, sah, fuhr. Típico de textos."
+  },
+  {
+   "id": "de-futur-a",
+   "themeId": "de-futur",
+   "name": "Presente com tempo",
+   "tip": "Morgen fahre ich nach Köln: o presente basta quando há expressão de tempo."
+  },
+  {
+   "id": "de-futur-b",
+   "themeId": "de-futur",
+   "name": "werden + infinitivo",
+   "tip": "Previsão, promessa ou suposição: Es wird regnen. Infinitivo no fim."
+  },
+  {
+   "id": "de-imperativ-a",
+   "themeId": "de-imperativ",
+   "name": "du e ihr",
+   "tip": "du: a raiz, sem pronome (Komm! Nimm!). ihr: igual ao presente, sem pronome (Kommt!)."
+  },
+  {
+   "id": "de-imperativ-b",
+   "themeId": "de-imperativ",
+   "name": "Sie e pedidos educados",
+   "tip": "Verbo + Sie: Kommen Sie bitte! Com bitte ou mal, fica mais gentil."
+  },
+  {
+   "id": "de-konjunktiv2-a",
+   "themeId": "de-konjunktiv2",
+   "name": "würde + infinitivo",
+   "tip": "Serve para quase todos os verbos: Ich würde gern reisen."
+  },
+  {
+   "id": "de-konjunktiv2-b",
+   "themeId": "de-konjunktiv2",
+   "name": "wäre, hätte, könnte",
+   "tip": "sein, haben e modais têm forma própria: ich wäre, ich hätte, ich könnte."
+  },
+  {
+   "id": "de-passiv-a",
+   "themeId": "de-passiv",
+   "name": "Presente",
+   "tip": "werden + particípio: Das Haus wird gebaut. Foco na ação."
+  },
+  {
+   "id": "de-passiv-b",
+   "themeId": "de-passiv",
+   "name": "Passado, modais e agente",
+   "tip": "Präteritum: wurde gebaut. Perfekt: ist gebaut worden. Modal: muss gebaut werden. Agente: von."
+  },
+  {
+   "id": "de-artikel-genus-a",
+   "themeId": "de-artikel-genus",
+   "name": "Terminações que ajudam",
+   "tip": "-ung, -heit, -keit, -schaft, -ion: die. -chen, -lein: das. -er (pessoa), -ling: der."
+  },
+  {
+   "id": "de-artikel-genus-b",
+   "themeId": "de-artikel-genus",
+   "name": "Plurais",
+   "tip": "-e (Tische), -er (Kinder), -(e)n (Lampen), -s (Autos), ou só trema (Väter). No plural, sempre die."
+  },
+  {
+   "id": "de-nominativ-akkusativ-a",
+   "themeId": "de-nominativ-akkusativ",
+   "name": "Nominativ: o sujeito",
+   "tip": "der, die, das; ein, eine, ein. Também depois de sein: Das ist ein Hund."
+  },
+  {
+   "id": "de-nominativ-akkusativ-b",
+   "themeId": "de-nominativ-akkusativ",
+   "name": "Akkusativ: o objeto direto",
+   "tip": "Só o masculino muda: der→den, ein→einen, kein→keinen. Também depois de für, ohne, durch."
+  },
+  {
+   "id": "de-dativ-a",
+   "themeId": "de-dativ",
+   "name": "Preposições com dativo",
+   "tip": "aus, bei, mit, nach, seit, von, zu: sempre dativo. zum = zu dem; beim = bei dem."
+  },
+  {
+   "id": "de-dativ-b",
+   "themeId": "de-dativ",
+   "name": "Objeto indireto e verbos",
+   "tip": "dem, der, dem, den + -n. helfen, danken, gehören, gefallen pedem dativo."
+  },
+  {
+   "id": "de-genitiv-a",
+   "themeId": "de-genitiv",
+   "name": "Posse",
+   "tip": "des + -(e)s para masculino e neutro; der para feminino e plural: das Auto des Mannes, der Frau."
+  },
+  {
+   "id": "de-genitiv-b",
+   "themeId": "de-genitiv",
+   "name": "Preposições",
+   "tip": "wegen, trotz, während, statt: genitivo na língua escrita. Na fala, às vezes dativo."
+  },
+  {
+   "id": "de-pronomen-a",
+   "themeId": "de-pronomen",
+   "name": "Pronomes pessoais e reflexivos",
+   "tip": "ich/mich/mir, du/dich/dir, er/ihn/ihm, sie/sie/ihr. Reflexivo: ich freue mich."
+  },
+  {
+   "id": "de-pronomen-b",
+   "themeId": "de-pronomen",
+   "name": "Possessivos",
+   "tip": "mein, dein, sein (dele), ihr (dela, deles), unser, euer, Ihr (formal) + terminação do caso."
+  },
+  {
+   "id": "de-wechselpraepositionen-a",
+   "themeId": "de-wechselpraepositionen",
+   "name": "Wohin? Acusativo",
+   "tip": "Movimento para um destino: Ich gehe ins Kino. Verbos legen, stellen, hängen."
+  },
+  {
+   "id": "de-wechselpraepositionen-b",
+   "themeId": "de-wechselpraepositionen",
+   "name": "Wo? Dativo",
+   "tip": "Localização: Ich bin im Kino. Verbos liegen, stehen, hängen, sein."
+  },
+  {
+   "id": "de-adjektivdeklination-a",
+   "themeId": "de-adjektivdeklination",
+   "name": "Depois de der, die, das",
+   "tip": "Nominativo singular: -e. Quase todo o resto: -en."
+  },
+  {
+   "id": "de-adjektivdeklination-b",
+   "themeId": "de-adjektivdeklination",
+   "name": "Depois de ein, kein, mein ou sem artigo",
+   "tip": "O adjetivo mostra o gênero: ein guter Mann, ein gutes Kind, eine gute Frau."
+  },
+  {
+   "id": "de-komparativ-a",
+   "themeId": "de-komparativ",
+   "name": "Comparativo",
+   "tip": "Adjetivo + -er + als: größer als. Igualdade: so groß wie."
+  },
+  {
+   "id": "de-komparativ-b",
+   "themeId": "de-komparativ",
+   "name": "Superlativo e irregulares",
+   "tip": "am größten; der größte. gut, besser, am besten; viel, mehr, am meisten; gern, lieber, am liebsten."
+  },
+  {
+   "id": "de-wortstellung-a",
+   "themeId": "de-wortstellung",
+   "name": "Verbo na 2ª posição",
+   "tip": "O verbo conjugado é sempre o segundo elemento. Se o tempo vem primeiro, o sujeito passa para depois."
+  },
+  {
+   "id": "de-wortstellung-b",
+   "themeId": "de-wortstellung",
+   "name": "Perguntas e negação",
+   "tip": "Sim/não: verbo em primeiro. kein nega substantivo sem artigo definido; nicht nega o resto."
+  },
+  {
+   "id": "de-nebensaetze-a",
+   "themeId": "de-nebensaetze",
+   "name": "Conjunções Subordinativas",
+   "tip": "O verbo conjugado deve ser posicionado no final da frase após weil, dass, wenn ou obwohl."
+  },
+  {
+   "id": "de-nebensaetze-b",
+   "themeId": "de-nebensaetze",
+   "name": "Advérbios Conectivos",
+   "tip": "Palavras como deshalb e trotzdem ocupam a posição 1, levando o verbo para a posição 2."
+  },
+  {
+   "id": "de-falsche-freunde-a",
+   "themeId": "de-falsche-freunde",
+   "name": "Falsos Amigos Clássicos",
+   "tip": "Bekommen significa ganhar ou receber, não tornar-se; Gift significa veneno."
+  },
+  {
+   "id": "de-falsche-freunde-b",
+   "themeId": "de-falsche-freunde",
+   "name": "Palavras Traiçoeiras",
+   "tip": "Chef significa chefe no trabalho, não cozinheiro; Rock é saia, não estilo musical."
+  },
+  {
+   "id": "de-familie-haus-a",
+   "themeId": "de-familie-haus",
+   "name": "Membros da Família",
+   "tip": "Lembre-se que os plurais em alemão costumam mudar a vogal, como Vater para Väter."
+  },
+  {
+   "id": "de-familie-haus-b",
+   "themeId": "de-familie-haus",
+   "name": "Cômodos e Móveis",
+   "tip": "Diferencie o gênero dos móveis: der Tisch (mesa), das Bett (cama) e der Schrank (armário)."
+  },
+  {
+   "id": "de-essen-trinken-a",
+   "themeId": "de-essen-trinken",
+   "name": "Alimentos e Compras",
+   "tip": "Substantivos de comida no plural são essenciais, como Äpfel (maçãs) e Eier (ovos)."
+  },
+  {
+   "id": "de-essen-trinken-b",
+   "themeId": "de-essen-trinken",
+   "name": "No Restaurante",
+   "tip": "Use a expressão 'Ich hätte gern' para pedir algo de forma educada."
+  },
+  {
+   "id": "de-reisen-arbeit-a",
+   "themeId": "de-reisen-arbeit",
+   "name": "Viagem e Cidade",
+   "tip": "Para direções, use 'nach links' (esquerda) e 'nach rechts' (direita)."
+  },
+  {
+   "id": "de-reisen-arbeit-b",
+   "themeId": "de-reisen-arbeit",
+   "name": "Trabalho e Profissões",
+   "tip": "Profissões femininas quase sempre terminam em -in, como Lehrerin."
+  },
+  {
+   "id": "de-lesen-a",
+   "themeId": "de-lesen",
+   "name": "Estratégias de Leitura",
+   "tip": "Identifique palavras cognatas e a estrutura dos verbos para entender o contexto geral."
+  },
+  {
+   "id": "de-lesen-b",
+   "themeId": "de-lesen",
+   "name": "Vocabulário de Textos",
+   "tip": "Foque em conectores e advérbios que mudam o sentido da frase, como 'nur' ou 'fast'."
+  },
+  {
+   "id": "de-hoeren-a",
+   "themeId": "de-hoeren",
+   "name": "Cotidiano e Diálogos",
+   "tip": "Preste atenção em números e horários, eles são as informações mais trocadas em diálogos."
+  },
+  {
+   "id": "de-hoeren-b",
+   "themeId": "de-hoeren",
+   "name": "Anúncios e Notícias",
+   "tip": "Anúncios públicos costumam usar uma linguagem mais formal e clara."
+  }
+ ],
+ "groups": [
+  {
+   "id": "primeiros",
+   "name": "Primeiros passos"
+  },
+  {
+   "id": "tempos",
+   "name": "Tempos verbais"
+  },
+  {
+   "id": "gramatica",
+   "name": "Estruturas gramaticais"
+  },
+  {
+   "id": "vocabulario",
+   "name": "Palavras e vocabulário"
+  },
+  {
+   "id": "leitura",
+   "name": "Leitura para o vestibular"
+  },
+  {
+   "id": "midia",
+   "name": "Ouvir e assistir"
+  }
+ ]
+}

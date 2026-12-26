@@ -1,6 +1,6 @@
 // app.js — telas, navegação e sessões de estudo do languageHub (versão caderno)
 (function (LH) {
-  const { store, srs, xp, search, ui } = LH;
+  const { store, srs, xp, search, ui, langs } = LH;
   const { ICON } = ui;
   const esc = search.escapeHtml;
   const $ = (sel, root = document) => root.querySelector(sel);
@@ -19,6 +19,7 @@
 
   const state = {
     content: null,
+    lang: "en",
     index: [],
     session: null,
     searchQuery: "",
@@ -49,7 +50,7 @@
   }
   function introducedToday() {
     const t = store.today();
-    return Object.values(store.load().srs).filter(s => s.firstSeen && store.today(new Date(s.firstSeen)) === t).length;
+    return Object.entries(store.load().srs).filter(([id, s]) => langs.ofItem(id) === state.lang && s.firstSeen && store.today(new Date(s.firstSeen)) === t).length;
   }
   function dailyQueue(cards) {
     return srs.dailyQueue(cards || state.content.flashcards, store.load().srs, Date.now(), introducedToday());
@@ -97,7 +98,7 @@
   }
 
   // ---------------- Roteamento ----------------
-  const ROUTES = { inicio: renderHome, revisoes: renderReviews, diagnostico: renderDiagnosis, busca: renderSearch, ranking: renderRanking, estudo: renderSession };
+  const ROUTES = { inicio: renderHome, revisoes: renderReviews, diagnostico: renderDiagnosis, busca: renderSearch, ranking: renderRanking, estudo: renderSession, provas: () => LH.exam.renderHome() };
   const currentRoute = () => { const r = location.hash.replace("#", ""); return ROUTES[r] ? r : "inicio"; };
 
   function render() {
@@ -158,11 +159,12 @@
         actions = `<button class="btn btn-ink" data-act="cards" data-theme="${th.id}">${ICON.cards}Flashcards</button><button class="btn btn-quiz" data-act="quiz" data-theme="${th.id}">${ICON.quiz}Quiz</button>`;
         tags = [plural(nCards, "card", "cards"), plural(nQuiz, "questão", "questões")];
       }
+      if (th.level) tags.unshift(th.level);
       const total = c.new + c.review + c.mastered || 1;
       return `<article class="theme" style="--accent:${th.accent || "var(--margin)"}">
         <span class="tape" aria-hidden="true"></span>
         <header class="theme-head">
-          <span class="theme-icon" aria-hidden="true">${ICON[THEME_ICON[th.id]] || ICON.cards}</span>
+          <span class="theme-icon" aria-hidden="true">${ICON[th.icon || THEME_ICON[th.id]] || ICON.cards}</span>
           <div class="theme-name"><h3>${esc(th.name)}</h3><div class="theme-tags">${tags.map(t => `<span>${t}</span>`).join("")}</div></div>
           <span class="theme-pct" title="Itens dominados">${Math.round((c.mastered / total) * 100)}%</span>
         </header>
@@ -188,7 +190,8 @@
     view.innerHTML = `
       <section class="home-hero enter">
         <h1>language<b>Hub</b></h1>
-        <p>Seu caderno de inglês: flashcards, quizzes, áudio e vídeo.</p>
+        ${langSwitch()}
+        <p>${esc(langs.get(state.lang).pitch)}</p>
         <div class="home-search">
           <label class="search" for="busca-home">
             <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -200,6 +203,7 @@
           <button class="btn btn-ink btn-start" data-act="start">Começar</button>
           <span class="doodle" aria-hidden="true"><svg viewBox="0 0 84 46"><path d="M80 30 C62 44 40 6 8 22"/><path d="M19 13 L7 22 L20 29"/></svg><span>comece por aqui!</span></span>
         </div>
+        <button class="link-btn" data-act="exam">${ICON.exam} ${examLine()}</button>
         <span class="home-sub">${q.queue.length ? `${plural(q.queue.length, "cartão", "cartões")} na revisão de hoje` : "Revisões em dia: o Começar abre um quiz do dia"}</span>
       </section>
       <div class="strip">
@@ -215,7 +219,8 @@
         <div class="section-title"><h2>Temas</h2><span class="label">${state.content.themes.length} temas · ${state.content.quizzes.length} questões · ${state.content.flashcards.length} cards</span></div>
         ${groupChips}
         ${themes}
-      </section>`;
+      </section>
+      <button class="link-btn home-widgets" data-act="widgets">${ICON.pin} Widgets para o celular e o computador</button>`;
 
     const input = $("#busca-home");
     const quick = $("#quick");
@@ -241,12 +246,73 @@
       const b = e.target.closest("[data-act]");
       if (!b) { if (!e.target.closest(".home-search")) quick.hidden = true; return; }
       const act = b.dataset.act, th = b.dataset.theme;
+      if (act === "lang") return setLang(b.dataset.lang);
+      if (act === "exam") { location.hash = "#provas"; return; }
+      if (act === "widgets") return LH.widgets.open({ toast, esc, showAuth });
       if (act === "start") startNow();
       if (act === "all") goSearch(state.homeQuery);
       if (act === "cards") startThemeCards(th);
       if (act === "quiz" || act === "audio" || act === "video") startQuiz(state.content.quizzes.filter(x => x.themeId === th), themeById(th).name);
     };
   }
+  // ---------------- Línguas ----------------
+  const levelOf = lang => { const e = store.examsOf(lang).pop(); return e ? e.level : null; };
+  function langSwitch() {
+    return `<div class="lang-switch" role="group" aria-label="Língua do caderno">${langs.ORDER.map(id => {
+      const l = langs.get(id), lv = levelOf(id);
+      return `<button data-act="lang" data-lang="${id}" aria-pressed="${id === state.lang}">${l.flag}<span>${l.name}</span>${lv ? `<small>${lv}</small>` : ""}</button>`;
+    }).join("")}</div>`;
+  }
+  function examLine() {
+    const lv = levelOf(state.lang), adj = langs.get(state.lang).adj;
+    return lv ? `Seu nível de ${adj}: ${lv}. Refazer a prova` : `Descubra seu nível de ${adj}`;
+  }
+  const contentCache = {};
+  function loadContent(lang) {
+    contentCache[lang] = contentCache[lang] || fetch(`${langs.get(lang).content}?v=13`, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+    contentCache[lang].catch(() => { delete contentCache[lang]; });
+    return contentCache[lang];
+  }
+  async function useLang(lang) {
+    const content = await loadContent(lang);
+    state.lang = lang;
+    state.content = content;
+    state.index = search.buildIndex(content);
+    state.filters = { themes: new Set(), kinds: new Set(), statuses: new Set() };
+    state.homeGroup = "all"; state.homeQuery = ""; state.searchQuery = "";
+    $("#busca-global").value = "";
+    updateLangButton();
+  }
+  let langRequest = 0;
+  async function setLang(id) {
+    const lang = langs.valid(id);
+    if (lang === state.lang) return;
+    const mine = ++langRequest;
+    try { await loadContent(lang); } catch (e) { return toast("Não deu para abrir essa língua. Confira a internet."); }
+    if (mine !== langRequest) return; // o aluno já escolheu outra
+    await useLang(lang);
+    store.load().prefs.lang = lang;
+    store.save();
+    toast(`Caderno de ${langs.get(lang).adj}`);
+    if (currentRoute() === "estudo") location.hash = "#inicio"; else render();
+  }
+  function updateLangButton() {
+    const l = langs.get(state.lang), btn = $("#btn-lang");
+    btn.innerHTML = `${l.flag}<span>${state.lang.toUpperCase()}</span>${ICON.down}`;
+    btn.setAttribute("aria-label", `Língua: ${l.name}. Trocar`);
+  }
+  function closeLangMenu() { $("#lang-menu").hidden = true; $("#btn-lang").setAttribute("aria-expanded", "false"); }
+  $("#btn-lang").addEventListener("click", () => {
+    const menu = $("#lang-menu");
+    if (!menu.hidden) return closeLangMenu();
+    menu.innerHTML = langs.ORDER.map(id => { const l = langs.get(id), lv = levelOf(id); return `<button type="button" data-lang="${id}" aria-pressed="${id === state.lang}">${l.flag}<span>${l.name}<small>${lv ? `Nível ${lv}` : "Nível ainda não medido"}</small></span></button>`; }).join("");
+    menu.hidden = false;
+    $("#btn-lang").setAttribute("aria-expanded", "true");
+  });
+  $("#lang-menu").addEventListener("click", e => { const b = e.target.closest("[data-lang]"); if (b) { closeLangMenu(); setLang(b.dataset.lang); } });
+  document.addEventListener("click", e => { if (!e.target.closest(".lang-pick")) closeLangMenu(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") closeLangMenu(); });
+
   function goSearch(q) {
     state.searchQuery = q;
     $("#busca-global").value = q;
@@ -293,6 +359,7 @@
   function renderSession() {
     const s = state.session;
     if (s.kind === "cards") return renderCards();
+    if (s.kind === "exam") return LH.exam.renderSession();
     if (s.idx >= s.items.length) return s.mode === "review" ? renderErrorReview() : renderSummary();
     renderQuestion();
   }
@@ -324,7 +391,7 @@
         </div>
       </div>
       ${card.typeAnswer && !s.flipped ? `<form class="type-row" id="type-form" autocomplete="off">
-          <label class="search type-in" for="type-in"><span class="label">R:</span><input id="type-in" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Sua resposta em inglês ou português" aria-label="Sua resposta"></label>
+          <label class="search type-in" for="type-in"><span class="label">R:</span><input id="type-in" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${esc(langs.get(state.lang).typing)}" aria-label="Sua resposta"></label>
           <button class="btn btn-ink" type="submit">Conferir ${ICON.check}</button>
         </form>` : ""}
       <div class="judge" id="judge" style="${s.flipped ? "" : "opacity:.45"}">
@@ -363,7 +430,7 @@
   }
 
   // Resposta digitada: sem acento, maiúscula, apóstrofo ou pontuação; vale se a resposta aparecer inteira no que foi escrito
-  const normAnswer = t => search.norm(String(t)).replace(/[’‘`´']/g, "").replace(/[-–—]/g, " ").replace(/[.,!?;:…"()]/g, " ").replace(/\s+/g, " ").trim();
+  const normAnswer = t => search.norm(String(t)).replace(/ß/g, "ss").replace(/[’‘`´']/g, "").replace(/[-–—]/g, " ").replace(/[.,!?;:…"()]/g, " ").replace(/\s+/g, " ").trim();
   function checkTyped(value, answers) {
     const v = ` ${normAnswer(value)} `;
     return answers.some(a => { const n = normAnswer(a); return n && (v.trim() === n || v.includes(` ${n} `)); });
@@ -470,6 +537,7 @@
       errors: [], shownAt: Date.now(), back, practice: !!opts.practice, mode: "play", ridx: 0 });
   }
 
+  const sayIt = (text, rate) => ui.speak(text, rate, langs.get(state.lang).voice);
   let media = null;
   function stopMedia() {
     ui.stopSpeaking();
@@ -581,15 +649,15 @@
       if (e.target.closest('[data-act="next"]')) return nextQuestion();
       if (e.target.closest('[data-act="mp3"]')) return playMp3(q.audio);
       if (e.target.closest('[data-act="speak"]')) {
-        if (!ui.speak(q.tts, s.rate || 1)) toast("Seu navegador não tem voz em inglês. A transcrição aparece após responder.");
+        if (!sayIt(q.tts, s.rate || 1)) toast("Seu navegador não tem voz nesta língua. A transcrição aparece após responder.");
         return;
       }
       const r = e.target.closest("[data-rate]");
-      if (r) { s.rate = +r.dataset.rate; $$(".speed button").forEach(b => b.setAttribute("aria-pressed", b === r)); ui.speak(q.tts, s.rate); return; }
+      if (r) { s.rate = +r.dataset.rate; $$(".speed button").forEach(b => b.setAttribute("aria-pressed", b === r)); sayIt(q.tts, s.rate); return; }
       const o = e.target.closest("[data-opt]");
       if (o && !o.disabled) answer(o.dataset.opt);
     };
-    if (q.type === "audio" && !ans && !s.spoken) { s.spoken = true; ui.speak(q.tts, s.rate || 1); }
+    if (q.type === "audio" && !ans && !s.spoken) { s.spoken = true; sayIt(q.tts, s.rate || 1); }
   }
 
   function setupVideo(src) {
@@ -944,7 +1012,7 @@
       <div class="section-title"><h1>Buscar no caderno</h1><span class="label">sem acento, sem maiúscula</span></div>
       <label class="search" for="busca-pagina" style="height:50px">
         <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="busca-pagina" type="search" placeholder="Ex.: participio, give up, piece of cake" value="${esc(state.searchQuery)}" autocomplete="off">
+        <input id="busca-pagina" type="search" placeholder="${esc(langs.get(state.lang).hint)}" value="${esc(state.searchQuery)}" autocomplete="off">
       </label>
       <div class="box filters">
         <div class="fgroup"><span>Tema</span>${state.content.themes.map(t => chip("themes", t.id, esc(t.name))).join("")}</div>
@@ -1053,6 +1121,7 @@
           <tr><td>Resposta errada em quiz</td><td>+${R.quizWrong}</td></tr>
           <tr><td>Bônus de velocidade: acerto em até ${R.speedSeconds} s</td><td>+${R.speedBonus}</td></tr>
           <tr><td>Bônus de precisão: ${Math.round(R.accuracyMin * 100)}% ou mais numa rodada de 3+ questões</td><td>+${R.accuracyBonus}</td></tr>
+          <tr><td>Prova de proficiência concluída</td><td>+${R.exam}</td></tr>
           <tr><td>Ofensiva diária: +10% por dia seguido, até</td><td>×${R.streakMaxMult.toFixed(1).replace(".", ",")}</td></tr>
         </table>
         <p class="muted" style="font-size:.82rem">O Semanal conta desde segunda-feira.${server ? " O placar é calculado pelo servidor a partir do seu histórico de XP." : ""}</p>
@@ -1142,6 +1211,7 @@
         t.setAttribute("aria-pressed", String(show));
         input.focus();
       }
+      if (a === "widgets") { closeAuth(); LH.widgets.open({ toast, esc, showAuth }); }
       if (a === "logout") doLogout(t);
       if (a === "rename") doRename(t);
     });
@@ -1165,6 +1235,7 @@
           <p class="auth-error" id="auth-error" role="alert" hidden></p>
           <button class="btn" type="submit" data-auth="rename">Salvar nome</button>
         </form>
+        <button class="btn" type="button" data-auth="widgets">Widgets</button>
         <div class="tut-actions">
           <button class="link-btn" type="button" data-auth="logout">Sair da conta</button>
           <button class="btn btn-ink" type="button" data-auth="close">Fechar</button>
@@ -1317,6 +1388,7 @@
     if (currentRoute() !== "estudo" || !state.session) return;
     if (e.target.matches("input, textarea")) return;
     const s = state.session;
+    if (s.kind === "exam") return LH.exam.onKey(e);
     if (e.key === "Escape") return exitSession();
     if (s.kind === "cards" && s.idx < s.queue.length) {
       if (e.key === " ") { e.preventDefault(); s.flipped ? unflipCard() : flipCard(); }
@@ -1335,11 +1407,13 @@
   // ---------------- Inicialização ----------------
   view.innerHTML = `<p class="empty">Abrindo o caderno...</p>`;
   if (window.speechSynthesis) { try { window.speechSynthesis.getVoices(); } catch (e) {} }
-  fetch("data/content.json?v=9", { cache: "no-cache" })
-    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(content => {
-      state.content = content;
-      state.index = search.buildIndex(content);
+  LH.exam.init({ state, view, render, updateChrome, startSession, exitSession, sessionTop, toast, plural, fmtTime, shuffle, esc, $, $$ });
+  // O widget e os atalhos abrem direto numa língua: /?lang=de
+  const asked = new URLSearchParams(location.search).get("lang");
+  if (asked) { store.load().prefs.lang = langs.valid(asked); store.save(); history.replaceState(null, "", location.pathname + location.hash); }
+  useLang(langs.valid(store.load().prefs.lang))
+    .catch(() => useLang("en"))
+    .then(() => {
       render();
       if (!LH.cloud) { if (!store.load().prefs.tutorialDone) showTutorial(0); return; }
       LH.cloud.subscribe(() => {
@@ -1350,7 +1424,12 @@
         if (syncEl) syncEl.textContent = syncText();
       });
       // progresso da conta chegou (ou saiu da conta): redesenha sem atrapalhar uma sessão em andamento
-      LH.cloud.onProgress(() => { if (currentRoute() !== "estudo") render(); else updateChrome(""); });
+      LH.cloud.onProgress(async () => {
+        if (currentRoute() === "estudo") return updateChrome("");
+        const lang = langs.valid(store.load().prefs.lang);
+        if (lang !== state.lang) await useLang(lang).catch(() => {});
+        render();
+      });
       LH.cloud.init().then(() => {
         const c = LH.cloud;
         // primeira visita com servidor e sem conta: oferece entrar antes do tutorial

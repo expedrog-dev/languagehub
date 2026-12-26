@@ -41,6 +41,9 @@
     cards: '<svg viewBox="0 0 24 24"><rect x="4" y="6" width="13" height="14" rx="2"/><path d="M8 3h10a2 2 0 0 1 2 2v12"/></svg>',
     quiz: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17h.01"/></svg>',
     film: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg>',
+    exam: '<svg viewBox="0 0 24 24"><path d="m12 4 10 5-10 5L2 9z"/><path d="M6 11.5V16c3.5 3 8.500 3 12 0v-4.500M22 9v6"/></svg>',
+    mic: '<svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
+    down: '<svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>',
     link: '<svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
   };
 
@@ -73,33 +76,43 @@
     return `<span class="row" style="gap:10px" role="img" aria-label="${n} acertos">${svg}${extra}</span>`;
   }
 
-  // Voz em inglês para as questões de áudio: usa a voz do Claude quando o app roda publicado
+  // Voz (na língua do caderno) para as questões de áudio: usa a voz do Claude quando o app roda publicado
   // (capacidade "tts") e, fora dali, a voz do próprio navegador.
   let claudeVoice = null;
   (async () => {
     for (let i = 0; i < 8 && !(window.claude && window.claude.use); i++) await new Promise(r => setTimeout(r, 250));
     try { if (window.claude && window.claude.use) claudeVoice = await window.claude.use("tts"); } catch (e) {}
   })();
-  function speak(text, rate = 1) {
+  function speak(text, rate = 1, lang = "en-US") {
     if (claudeVoice) {
       try { claudeVoice.stop(); } catch (e) {}
-      claudeVoice.speak(text, { language: "en", rate: Math.max(0.7, rate) }).catch(err => {
+      claudeVoice.speak(text, { language: lang.slice(0, 2), rate: Math.max(0.7, rate) }).catch(err => {
         if (err && (err.code === "not_granted" || err.code === "unavailable")) claudeVoice = null;
-        if (err && err.code !== "viewer_stopped" && err.code !== "interrupted") browserSpeak(text, rate);
+        if (err && err.code !== "viewer_stopped" && err.code !== "interrupted") browserSpeak(text, rate, lang);
       });
       return true;
     }
-    return browserSpeak(text, rate);
+    return browserSpeak(text, rate, lang);
   }
-  function browserSpeak(text, rate) {
+  const voiceFor = lang => {
+    const voices = window.speechSynthesis.getVoices();
+    const tag = v => v.lang.replace("_", "-").toLowerCase();
+    return voices.find(v => tag(v) === lang.toLowerCase()) || voices.find(v => tag(v).startsWith(lang.slice(0, 2)));
+  };
+  // false só quando dá para afirmar que falta a voz (a lista pode demorar a carregar)
+  function canSpeak(lang) {
+    if (claudeVoice) return true;
+    if (!window.speechSynthesis || typeof SpeechSynthesisUtterance === "undefined") return false;
+    return !window.speechSynthesis.getVoices().length || !!voiceFor(lang);
+  }
+  function browserSpeak(text, rate, lang) {
     const synth = window.speechSynthesis;
     if (!synth || typeof SpeechSynthesisUtterance === "undefined") return false;
     synth.cancel();
     const u = new SpeechSynthesisUtterance(text);
-    u.lang = "en-US";
+    u.lang = lang;
     u.rate = rate;
-    const voices = synth.getVoices();
-    const v = voices.find(v => /en[-_]US/i.test(v.lang)) || voices.find(v => /^en/i.test(v.lang));
+    const v = voiceFor(lang);
     if (v) u.voice = v;
     synth.speak(u);
     return true;
@@ -119,5 +132,5 @@
     setTimeout(() => t.remove(), 2300);
   }
 
-  LH.ui = { ICON, scribble, tally, speak, stopSpeaking, toast };
+  LH.ui = { ICON, scribble, tally, speak, canSpeak, stopSpeaking, toast };
 })(window.LH = window.LH || {});

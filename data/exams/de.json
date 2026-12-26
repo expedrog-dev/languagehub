@@ -1,0 +1,1643 @@
+{
+ "version": 1,
+ "lang": "de",
+ "items": [
+  {
+   "id": "x-de-a1-gram-1",
+   "level": "A1",
+   "skill": "gram",
+   "prompt": "Complete: Ich ____ aus Brasilien.",
+   "options": [
+    "kommen",
+    "kommst",
+    "kommt",
+    "komme"
+   ],
+   "answer": 3,
+   "explanation": "Ich: -e."
+  },
+  {
+   "id": "x-de-a1-gram-2",
+   "level": "A1",
+   "skill": "gram",
+   "prompt": "Complete: Er ____ zwei Kinder.",
+   "options": [
+    "habt",
+    "ist",
+    "haben",
+    "hat"
+   ],
+   "answer": 3,
+   "explanation": "Er hat."
+  },
+  {
+   "id": "x-de-a1-gram-3",
+   "level": "A1",
+   "skill": "gram",
+   "prompt": "Complete: Ich habe ____ Hund.",
+   "options": [
+    "einen",
+    "eine",
+    "ein",
+    "einer"
+   ],
+   "answer": 0,
+   "explanation": "Acusativo masculino."
+  },
+  {
+   "id": "x-de-a1-gram-4",
+   "level": "A1",
+   "skill": "gram",
+   "prompt": "Complete: Heute ____ zu Hause.",
+   "options": [
+    "bleiben ich",
+    "ich bleibe",
+    "bleibe ich",
+    "ich bleiben"
+   ],
+   "answer": 2,
+   "explanation": "Verbo na 2ª posição."
+  },
+  {
+   "id": "x-de-a1-vocab-1",
+   "level": "A1",
+   "skill": "vocab",
+   "prompt": "Qual é o oposto de 'klein' (pequeno)?",
+   "options": [
+    "groß",
+    "jung",
+    "neu",
+    "alt"
+   ],
+   "answer": 0,
+   "explanation": "Groß significa grande."
+  },
+  {
+   "id": "x-de-a1-vocab-2",
+   "level": "A1",
+   "skill": "vocab",
+   "prompt": "Como dizemos 'café da manhã' em alemão?",
+   "options": [
+    "Abendessen",
+    "Kaffee",
+    "Mittagessen",
+    "Frühstück"
+   ],
+   "answer": 3,
+   "explanation": "Frühstück é o café da manhã."
+  },
+  {
+   "id": "x-de-a1-vocab-3",
+   "level": "A1",
+   "skill": "vocab",
+   "prompt": "Qual dessas palavras é um dia da semana?",
+   "options": [
+    "Montag",
+    "Januar",
+    "Sommer",
+    "Tag"
+   ],
+   "answer": 0,
+   "explanation": "Montag é segunda-feira."
+  },
+  {
+   "id": "x-de-a1-vocab-4",
+   "level": "A1",
+   "skill": "vocab",
+   "prompt": "O que significa 'Schwester'?",
+   "options": [
+    "irmã",
+    "avó",
+    "mãe",
+    "pai"
+   ],
+   "answer": 0,
+   "explanation": "Schwester é irmã."
+  },
+  {
+   "id": "x-de-a1-read-1",
+   "level": "A1",
+   "skill": "read",
+   "prompt": "Onde Maria mora atualmente?",
+   "text": "Hallo, ich heiße Maria. Ich komme aus Brasilien und wohne in Berlin. Ich lerne Deutsch, weil ich hier arbeite. Mein Bruder wohnt auch in Deutschland.",
+   "options": [
+    "In Hamburg",
+    "In Berlin",
+    "In Brasilien",
+    "In München"
+   ],
+   "answer": 1,
+   "explanation": "O texto afirma explicitamente que ela mora em Berlim."
+  },
+  {
+   "id": "x-de-a1-read-2",
+   "level": "A1",
+   "skill": "read",
+   "prompt": "O que o narrador faz hoje?",
+   "text": "Heute ist Samstag. Das Wetter ist schön und sonnig. Ich gehe in den Park mit meinem Hund. Wir spielen viel. Ich bin sehr glücklich.",
+   "options": [
+    "Er arbeitet viel",
+    "Er bleibt zu Hause",
+    "Er schläft den ganzen Tag",
+    "Er geht in den Park"
+   ],
+   "answer": 3,
+   "explanation": "O texto diz: Ich gehe in den Park."
+  },
+  {
+   "id": "x-de-a1-read-3",
+   "level": "A1",
+   "skill": "read",
+   "prompt": "Qual é a cor da bicicleta de Hans?",
+   "text": "Mein Name ist Hans. Ich bin 30 Jahre alt. Ich habe ein Auto und ein Fahrrad. Mein Auto ist blau und mein Fahrrad ist rot.",
+   "options": [
+    "Rot",
+    "Gelb",
+    "Grün",
+    "Blau"
+   ],
+   "answer": 0,
+   "explanation": "O texto diz: mein Fahrrad ist rot."
+  },
+  {
+   "id": "x-de-a1-read-4",
+   "level": "A1",
+   "skill": "read",
+   "prompt": "O que a Sra. Müller faz?",
+   "text": "Frau Müller ist Lehrerin. Sie arbeitet an einer Schule. Sie mag ihren Job. Sie hat drei Schüler in ihrer Klasse.",
+   "options": [
+    "Sie ist Schülerin",
+    "Sie ist Lehrerin",
+    "Sie ist Ärztin",
+    "Sie arbeitet im Büro"
+   ],
+   "answer": 1,
+   "explanation": "O texto diz: Frau Müller ist Lehrerin."
+  },
+  {
+   "id": "x-de-a1-listen-1",
+   "level": "A1",
+   "skill": "listen",
+   "prompt": "O que a pessoa gosta de beber?",
+   "tts": "Ich trinke gern Wasser.",
+   "options": [
+    "Kaffee",
+    "Tee",
+    "Wasser",
+    "Milch"
+   ],
+   "answer": 2,
+   "explanation": "A frase dita foi 'Eu gosto de beber água'."
+  },
+  {
+   "id": "x-de-a1-listen-2",
+   "level": "A1",
+   "skill": "listen",
+   "prompt": "Qual é o sentido da pergunta?",
+   "tts": "Woher kommst du?",
+   "options": [
+    "Destino",
+    "Idade",
+    "Localização",
+    "Origem"
+   ],
+   "answer": 3,
+   "explanation": "A pergunta significa 'De onde você vem?'."
+  },
+  {
+   "id": "x-de-a1-listen-3",
+   "level": "A1",
+   "skill": "listen",
+   "prompt": "Com o que a criança brinca?",
+   "tts": "Das Kind spielt mit dem Ball.",
+   "options": [
+    "Mit dem Hund",
+    "Mit dem Ball",
+    "Mit dem Auto",
+    "Mit der Katze"
+   ],
+   "answer": 1,
+   "explanation": "A frase dita foi 'A criança brinca com a bola'."
+  },
+  {
+   "id": "x-de-a1-listen-4",
+   "level": "A1",
+   "skill": "listen",
+   "prompt": "Onde está o pai?",
+   "tts": "Mein Vater ist zu Hause.",
+   "options": [
+    "Im Park",
+    "In der Arbeit",
+    "Zu Hause",
+    "In der Schule"
+   ],
+   "answer": 2,
+   "explanation": "A frase dita foi 'Meu pai está em casa'."
+  },
+  {
+   "id": "x-de-a1-write-1",
+   "level": "A1",
+   "skill": "write",
+   "prompt": "Traduza: Eu me chamo Ana.",
+   "accept": [
+    "Ich heiße Ana",
+    "Ich heisse Ana",
+    "Mein Name ist Ana",
+    "Ich bin Ana"
+   ],
+   "explanation": "Heißen."
+  },
+  {
+   "id": "x-de-a1-write-2",
+   "level": "A1",
+   "skill": "write",
+   "prompt": "Traduza: Eu moro em Berlim.",
+   "accept": [
+    "Ich wohne in Berlin",
+    "Ich lebe in Berlin"
+   ],
+   "explanation": "Wohnen in."
+  },
+  {
+   "id": "x-de-a1-write-3",
+   "level": "A1",
+   "skill": "write",
+   "prompt": "Escreva por extenso: 25",
+   "accept": [
+    "fünfundzwanzig"
+   ],
+   "explanation": "A unidade vem antes."
+  },
+  {
+   "id": "x-de-a1-write-4",
+   "level": "A1",
+   "skill": "write",
+   "prompt": "Complete com o artigo: ____ Mädchen ist sieben Jahre alt. (a menina)",
+   "accept": [
+    "Das"
+   ],
+   "explanation": "-chen é neutro."
+  },
+  {
+   "id": "x-de-a2-gram-1",
+   "level": "A2",
+   "skill": "gram",
+   "prompt": "Complete: Ich ____ gestern ins Kino gegangen.",
+   "options": [
+    "habe",
+    "bin",
+    "war",
+    "werde"
+   ],
+   "answer": 1,
+   "explanation": "Movimento: sein."
+  },
+  {
+   "id": "x-de-a2-gram-2",
+   "level": "A2",
+   "skill": "gram",
+   "prompt": "Complete: Ich fahre mit ____ Bus.",
+   "options": [
+    "den",
+    "der",
+    "dem",
+    "das"
+   ],
+   "answer": 2,
+   "explanation": "Mit + dativo."
+  },
+  {
+   "id": "x-de-a2-gram-3",
+   "level": "A2",
+   "skill": "gram",
+   "prompt": "Complete: Das Buch liegt auf ____ Tisch.",
+   "options": [
+    "dem",
+    "das",
+    "der",
+    "den"
+   ],
+   "answer": 0,
+   "explanation": "Onde: dativo."
+  },
+  {
+   "id": "x-de-a2-gram-4",
+   "level": "A2",
+   "skill": "gram",
+   "prompt": "Complete: Mein Bruder ist größer ____ ich.",
+   "options": [
+    "als",
+    "wenn",
+    "dass",
+    "wie"
+   ],
+   "answer": 0,
+   "explanation": "Comparativo + als."
+  },
+  {
+   "id": "x-de-a2-vocab-1",
+   "level": "A2",
+   "skill": "vocab",
+   "prompt": "Como dizemos 'marcar um horário' (consulta/reunião) em alemão?",
+   "options": [
+    "einen Termin absagen",
+    "einen Termin vereinbaren",
+    "einen Termin verpassen",
+    "einen Termin verschieben"
+   ],
+   "answer": 1,
+   "explanation": "'Termin vereinbaren' é a colocação correta."
+  },
+  {
+   "id": "x-de-a2-vocab-2",
+   "level": "A2",
+   "skill": "vocab",
+   "prompt": "O que significa: 'Ich habe es gestern erfahren'?",
+   "options": [
+    "Fiquei sabendo ontem",
+    "Procurei ontem",
+    "Perguntei ontem",
+    "Esqueci ontem"
+   ],
+   "answer": 0,
+   "explanation": "Erfahren = ficar sabendo."
+  },
+  {
+   "id": "x-de-a2-vocab-3",
+   "level": "A2",
+   "skill": "vocab",
+   "prompt": "O que significa 'einkaufen'?",
+   "options": [
+    "trabalhar",
+    "cozinhar",
+    "fazer compras",
+    "vender"
+   ],
+   "answer": 2,
+   "explanation": "Einkaufen significa comprar mantimentos/coisas."
+  },
+  {
+   "id": "x-de-a2-vocab-4",
+   "level": "A2",
+   "skill": "vocab",
+   "prompt": "Qual desses é um móvel?",
+   "options": [
+    "die Tür",
+    "der Schrank",
+    "die Wand",
+    "das Fenster"
+   ],
+   "answer": 1,
+   "explanation": "Schrank é guarda-roupa ou armário."
+  },
+  {
+   "id": "x-de-a2-read-1",
+   "level": "A2",
+   "skill": "read",
+   "prompt": "Por que o narrador pediu uma pizza?",
+   "text": "Gestern war ein anstrengender Tag. Ich musste lange im Büro arbeiten. Danach wollte ich eigentlich kochen, aber ich war so müde, dass ich nur eine Pizza bestellt habe. Zum Glück schmeckt die Pizza hier sehr gut.",
+   "options": [
+    "Er kann nicht kochen",
+    "Er war zu müde zum Kochen",
+    "Er hatte Geburtstag",
+    "Er hatte kein Geld"
+   ],
+   "answer": 1,
+   "explanation": "O texto diz: Ich war so müde, dass ich nur eine Pizza bestellt habe."
+  },
+  {
+   "id": "x-de-a2-read-2",
+   "level": "A2",
+   "skill": "read",
+   "prompt": "Quanto tempo o narrador estuda alemão?",
+   "text": "Mein Traum ist es, nächstes Jahr nach Deutschland zu reisen. Ich lerne schon seit sechs Monaten Deutsch. Ich hoffe, dass ich dort viele neue Leute kennenlerne und meine Sprachkenntnisse verbessere.",
+   "options": [
+    "Seit zwei Monaten",
+    "Seit einer Woche",
+    "Seit sechs Monaten",
+    "Seit einem Jahr"
+   ],
+   "answer": 2,
+   "explanation": "O texto diz: schon seit sechs Monaten."
+  },
+  {
+   "id": "x-de-a2-read-3",
+   "level": "A2",
+   "skill": "read",
+   "prompt": "O que o passageiro pode fazer se já tem a passagem?",
+   "text": "Der Zug fährt um 08:30 Uhr ab. Bitte seien Sie pünktlich am Bahnhof. Wenn Sie eine Fahrkarte haben, müssen Sie nicht am Schalter warten. Sie können direkt zum Gleis 5 gehen.",
+   "options": [
+    "Den Schaffner suchen",
+    "Den Zug verpassen",
+    "Am Schalter warten",
+    "Direkt zum Gleis gehen"
+   ],
+   "answer": 3,
+   "explanation": "O texto diz: Sie können direkt zum Gleis 5 gehen."
+  },
+  {
+   "id": "x-de-a2-read-4",
+   "level": "A2",
+   "skill": "read",
+   "prompt": "O que Thomas quer saber?",
+   "text": "Hallo Anna, danke für die Einladung zur Party am Samstag. Ich komme sehr gerne. Soll ich etwas mitbringen? Vielleicht einen Salat oder Getränke? Sag mir einfach Bescheid! Liebe Grüße, Thomas.",
+   "options": [
+    "Ob er etwas mitbringen soll",
+    "Wo Anna wohnt",
+    "Wer zur Party kommt",
+    "Wann die Party anfängt"
+   ],
+   "answer": 0,
+   "explanation": "Thomas pergunta: Soll ich etwas mitbringen?"
+  },
+  {
+   "id": "x-de-a2-listen-1",
+   "level": "A2",
+   "skill": "listen",
+   "prompt": "Qual é o problema?",
+   "tts": "Ich habe meinen Schlüssel verloren.",
+   "options": [
+    "Er hat den Schlüssel gekauft",
+    "Er hat den Schlüssel repariert",
+    "Er hat den Schlüssel gefunden",
+    "Er hat den Schlüssel verloren"
+   ],
+   "answer": 3,
+   "explanation": "A frase dita foi 'Eu perdi minha chave'."
+  },
+  {
+   "id": "x-de-a2-listen-2",
+   "level": "A2",
+   "skill": "listen",
+   "prompt": "Qual é a previsão?",
+   "tts": "Das Wetter soll morgen besser werden.",
+   "options": [
+    "Es regnet morgen",
+    "Das Wetter wird besser",
+    "Es schneit morgen",
+    "Das Wetter bleibt schlecht"
+   ],
+   "answer": 1,
+   "explanation": "A frase dita foi 'O tempo deve ficar melhor amanhã'."
+  },
+  {
+   "id": "x-de-a2-listen-3",
+   "level": "A2",
+   "skill": "listen",
+   "prompt": "O que a pessoa solicita?",
+   "tts": "Könnten Sie bitte lauter sprechen?",
+   "options": [
+    "Langsamer zu sprechen",
+    "Lauter zu sprechen",
+    "Schneller zu sprechen",
+    "Leiser zu sprechen"
+   ],
+   "answer": 1,
+   "explanation": "A frase dita foi 'Você poderia falar mais alto, por favor?'."
+  },
+  {
+   "id": "x-de-a2-listen-4",
+   "level": "A2",
+   "skill": "listen",
+   "prompt": "O que a pessoa procura?",
+   "tts": "Ich suche eine Wohnung mit zwei Zimmern.",
+   "options": [
+    "Eine Wohnung mit einem Zimmer",
+    "Ein Haus mit Garten",
+    "Ein Haus mit zwei Zimmern",
+    "Eine Wohnung mit zwei Zimmern"
+   ],
+   "answer": 3,
+   "explanation": "A frase dita foi 'Eu procuro um apartamento com dois quartos'."
+  },
+  {
+   "id": "x-de-a2-write-1",
+   "level": "A2",
+   "skill": "write",
+   "prompt": "Particípio de schreiben",
+   "accept": [
+    "geschrieben"
+   ],
+   "explanation": "Ich habe geschrieben."
+  },
+  {
+   "id": "x-de-a2-write-2",
+   "level": "A2",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Ich stehe jeden Tag um sieben Uhr ____.",
+   "accept": [
+    "auf"
+   ],
+   "explanation": "Aufstehen é separável."
+  },
+  {
+   "id": "x-de-a2-write-3",
+   "level": "A2",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Kannst du ____ helfen? (me)",
+   "accept": [
+    "mir"
+   ],
+   "explanation": "Helfen + dativo."
+  },
+  {
+   "id": "x-de-a2-write-4",
+   "level": "A2",
+   "skill": "write",
+   "prompt": "Traduza (du): Você precisa trabalhar hoje?",
+   "accept": [
+    "Musst du heute arbeiten?"
+   ],
+   "explanation": "Müssen + infinitivo no fim."
+  },
+  {
+   "id": "x-de-b1-gram-1",
+   "level": "B1",
+   "skill": "gram",
+   "prompt": "Complete: Ich lerne Deutsch, weil ich in Wien ____.",
+   "options": [
+    "möchte studieren",
+    "studieren möchte",
+    "studiere möchte",
+    "möchte ich studieren"
+   ],
+   "answer": 1,
+   "explanation": "Weil manda o verbo conjugado para o fim."
+  },
+  {
+   "id": "x-de-b1-gram-2",
+   "level": "B1",
+   "skill": "gram",
+   "prompt": "Complete: Wenn ich Zeit ____, würde ich mitkommen.",
+   "options": [
+    "habe",
+    "hätte",
+    "hatte",
+    "haben"
+   ],
+   "answer": 1,
+   "explanation": "Hipótese: Konjunktiv II."
+  },
+  {
+   "id": "x-de-b1-gram-3",
+   "level": "B1",
+   "skill": "gram",
+   "prompt": "Complete: Das ist der Mann, ____ ich gestern gesehen habe.",
+   "options": [
+    "dem",
+    "den",
+    "der",
+    "dessen"
+   ],
+   "answer": 1,
+   "explanation": "Relativo no acusativo masculino."
+  },
+  {
+   "id": "x-de-b1-gram-4",
+   "level": "B1",
+   "skill": "gram",
+   "prompt": "Complete: Es regnet. ____ gehen wir spazieren. (mesmo assim)",
+   "options": [
+    "Obwohl",
+    "Weil",
+    "Deshalb",
+    "Trotzdem"
+   ],
+   "answer": 3,
+   "explanation": "Trotzdem = mesmo assim."
+  },
+  {
+   "id": "x-de-b1-vocab-1",
+   "level": "B1",
+   "skill": "vocab",
+   "prompt": "O que significa 'verfügbar'?",
+   "options": [
+    "disponível",
+    "pronto",
+    "importante",
+    "caro"
+   ],
+   "answer": 0,
+   "explanation": "Verfügbar = disponível."
+  },
+  {
+   "id": "x-de-b1-vocab-2",
+   "level": "B1",
+   "skill": "vocab",
+   "prompt": "Qual é o sinônimo de 'beabsichtigen' (pretender)?",
+   "options": [
+    "vorhaben",
+    "erlauben",
+    "vergessen",
+    "verbieten"
+   ],
+   "answer": 0,
+   "explanation": "'Vorhaben' é um sinônimo muito comum para ter a intenção de fazer algo."
+  },
+  {
+   "id": "x-de-b1-vocab-3",
+   "level": "B1",
+   "skill": "vocab",
+   "prompt": "O que significa 'sich auskennen'?",
+   "options": [
+    "perder-se",
+    "entender bem de um assunto",
+    "encontrar-se com alguém",
+    "esforçar-se"
+   ],
+   "answer": 1,
+   "explanation": "Ich kenne mich damit aus = entendo disso."
+  },
+  {
+   "id": "x-de-b1-vocab-4",
+   "level": "B1",
+   "skill": "vocab",
+   "prompt": "Como se diz 'rescindir um contrato'?",
+   "options": [
+    "einen Vertrag verlängern",
+    "einen Vertrag lesen",
+    "einen Vertrag kündigen",
+    "einen Vertrag unterschreiben"
+   ],
+   "answer": 2,
+   "explanation": "Kündigen = rescindir, pedir demissão."
+  },
+  {
+   "id": "x-de-b1-read-1",
+   "level": "B1",
+   "skill": "read",
+   "prompt": "Por que as empresas têm dificuldade em encontrar funcionários?",
+   "text": "Der Fachkräftemangel in Deutschland ist ein ernsthaftes Problem. Viele Unternehmen suchen händeringend nach qualifizierten Mitarbeitern, finden aber niemanden. Ein Grund dafür ist der demografische Wandel, da immer mehr Menschen in Rente gehen und weniger junge Leute nachrücken. Es ist notwendig, dass die Regierung mehr in die Bildung investiert.",
+   "options": [
+    "Zu viele Bewerber",
+    "Demografischer Wandel",
+    "Zu wenig Arbeit",
+    "Zu hohe Löhne"
+   ],
+   "answer": 1,
+   "explanation": "O texto cita o demografische Wandel como causa."
+  },
+  {
+   "id": "x-de-b1-read-2",
+   "level": "B1",
+   "skill": "read",
+   "prompt": "Qual é um dos riscos mencionados sobre a digitalização?",
+   "text": "Die Digitalisierung verändert unseren Alltag grundlegend. Ob im Büro, beim Einkaufen oder bei der Kommunikation mit Freunden: Fast alles läuft heute über das Internet. Einerseits bietet dies viele Vorteile, wie Effizienz und Schnelligkeit. Andererseits gibt es auch Gefahren, zum Beispiel für den Datenschutz. Wir müssen lernen, verantwortungsbewusst mit den neuen Technologien umzugehen.",
+   "options": [
+    "Mangel an Effizienz",
+    "Langsamkeit",
+    "Zu wenig Internet",
+    "Gefahr für den Datenschutz"
+   ],
+   "answer": 3,
+   "explanation": "O texto cita o Datenschutz como uma das Gefahren."
+  },
+  {
+   "id": "x-de-b1-read-3",
+   "level": "B1",
+   "skill": "read",
+   "prompt": "Quais são os planos imediatos do narrador?",
+   "text": "Ich habe mich dazu entschlossen, meinen Job zu kündigen. Nach zehn Jahren in derselben Firma brauchte ich einfach eine Veränderung. Ich habe noch keinen neuen Job, aber ich plane, erst einmal eine längere Reise zu machen, um den Kopf frei zu bekommen. Danach werde ich mich neu orientieren.",
+   "options": [
+    "Weiterarbeiten",
+    "Direkt einen neuen Job suchen",
+    "Zurück in die Firma gehen",
+    "Eine längere Reise machen"
+   ],
+   "answer": 3,
+   "explanation": "O narrador diz: ich plane, erst einmal eine längere Reise zu machen."
+  },
+  {
+   "id": "x-de-b1-read-4",
+   "level": "B1",
+   "skill": "read",
+   "prompt": "O que é importante para quem é vegano?",
+   "text": "Gesunde Ernährung spielt eine wichtige Rolle für das Wohlbefinden. Immer mehr Menschen verzichten auf Fleisch oder tierische Produkte. Veganismus ist kein Trend mehr, sondern eine Lebensweise für viele. Dennoch ist es wichtig, auf die Nährstoffversorgung zu achten, um Mangelerscheinungen zu vermeiden.",
+   "options": [
+    "Nur Fleisch essen",
+    "Auf Obst verzichten",
+    "Auf die Nährstoffversorgung achten",
+    "Weniger trinken"
+   ],
+   "answer": 2,
+   "explanation": "O texto diz: wichtig, auf die Nährstoffversorgung zu achten."
+  },
+  {
+   "id": "x-de-b1-listen-1",
+   "level": "B1",
+   "skill": "listen",
+   "prompt": "O que eles fizeram?",
+   "tts": "Trotz des schlechten Wetters sind wir spazieren gegangen.",
+   "options": [
+    "Gelernt",
+    "Spazieren gegangen",
+    "Zu Hause geblieben",
+    "Gekocht"
+   ],
+   "answer": 1,
+   "explanation": "A frase dita foi 'Apesar do tempo ruim, nós fomos caminhar'."
+  },
+  {
+   "id": "x-de-b1-listen-2",
+   "level": "B1",
+   "skill": "listen",
+   "prompt": "O que o falante expressa?",
+   "tts": "Hätten wir doch mehr Zeit gehabt!",
+   "options": [
+    "Bedauern (lamento)",
+    "Angst (medo)",
+    "Stolz (orgulho)",
+    "Freude (alegria)"
+   ],
+   "answer": 0,
+   "explanation": "A frase expressa um lamento por não ter tido mais tempo."
+  },
+  {
+   "id": "x-de-b1-listen-3",
+   "level": "B1",
+   "skill": "listen",
+   "prompt": "O que é necessário fazer?",
+   "tts": "Sie müssen unbedingt darauf achten, das Formular vollständig auszufüllen.",
+   "options": [
+    "Das Formular vollständig ausfüllen",
+    "Das Formular kopieren",
+    "Das Formular ignorieren",
+    "Das Formular wegschicken"
+   ],
+   "answer": 0,
+   "explanation": "A frase diz que é imprescindível preencher o formulário completamente."
+  },
+  {
+   "id": "x-de-b1-listen-4",
+   "level": "B1",
+   "skill": "listen",
+   "prompt": "Como a pessoa se sente?",
+   "tts": "Ich bin mir nicht sicher, ob das die richtige Entscheidung war.",
+   "options": [
+    "Unsicher",
+    "Sicher",
+    "Wütend",
+    "Glücklich"
+   ],
+   "answer": 0,
+   "explanation": "A frase expressa incerteza (unsicher) sobre a decisão."
+  },
+  {
+   "id": "x-de-b1-write-1",
+   "level": "B1",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Ich freue mich ____ das Wochenende. (que vai chegar)",
+   "accept": [
+    "auf"
+   ],
+   "explanation": "Sich freuen auf = algo futuro."
+  },
+  {
+   "id": "x-de-b1-write-2",
+   "level": "B1",
+   "skill": "write",
+   "prompt": "Complete (gut): Das ist ein ____ Film.",
+   "accept": [
+    "guter"
+   ],
+   "explanation": "Ein + masculino nominativo."
+  },
+  {
+   "id": "x-de-b1-write-3",
+   "level": "B1",
+   "skill": "write",
+   "prompt": "Complete (kommen, er, Präteritum): Er ____ zu spät.",
+   "accept": [
+    "kam"
+   ],
+   "explanation": "Verbo forte."
+  },
+  {
+   "id": "x-de-b1-write-4",
+   "level": "B1",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Ich habe keine Lust, ins Kino ____ gehen.",
+   "accept": [
+    "zu"
+   ],
+   "explanation": "Lust haben + zu + infinitivo."
+  },
+  {
+   "id": "x-de-b2-gram-1",
+   "level": "B2",
+   "skill": "gram",
+   "prompt": "Complete: Die Brücke ____ letztes Jahr gebaut.",
+   "options": [
+    "wurde",
+    "wird",
+    "hatte",
+    "würde"
+   ],
+   "answer": 0,
+   "explanation": "Passiva no passado."
+  },
+  {
+   "id": "x-de-b2-gram-2",
+   "level": "B2",
+   "skill": "gram",
+   "prompt": "Complete: ____ des schlechten Wetters fand das Konzert statt.",
+   "options": [
+    "Während dass",
+    "Trotzdem",
+    "Obwohl",
+    "Trotz"
+   ],
+   "answer": 3,
+   "explanation": "Trotz + genitivo."
+  },
+  {
+   "id": "x-de-b2-gram-3",
+   "level": "B2",
+   "skill": "gram",
+   "prompt": "Complete: Je mehr ich lese, ____ besser verstehe ich.",
+   "options": [
+    "desto",
+    "als",
+    "so dass",
+    "wie"
+   ],
+   "answer": 0,
+   "explanation": "Je... desto."
+  },
+  {
+   "id": "x-de-b2-gram-4",
+   "level": "B2",
+   "skill": "gram",
+   "prompt": "Complete: Er tut so, als ob er alles ____.",
+   "options": [
+    "wüsste",
+    "weiß er",
+    "gewusst",
+    "wissen"
+   ],
+   "answer": 0,
+   "explanation": "Als ob + Konjunktiv II."
+  },
+  {
+   "id": "x-de-b2-vocab-1",
+   "level": "B2",
+   "skill": "vocab",
+   "prompt": "Qual palavra completa melhor: Um produktiv zu arbeiten, muss man sich ____ können.",
+   "options": [
+    "verlaufen",
+    "konzentrieren",
+    "versammeln",
+    "verspäten"
+   ],
+   "answer": 1,
+   "explanation": "O verbo 'sich konzentrieren' é o mais adequado ao contexto de produtividade."
+  },
+  {
+   "id": "x-de-b2-vocab-2",
+   "level": "B2",
+   "skill": "vocab",
+   "prompt": "O que significa 'sich weigern'?",
+   "options": [
+    "acostumar-se",
+    "apressar-se",
+    "queixar-se",
+    "recusar-se"
+   ],
+   "answer": 3,
+   "explanation": "Er weigert sich zu gehen = ele se recusa a ir."
+  },
+  {
+   "id": "x-de-b2-vocab-3",
+   "level": "B2",
+   "skill": "vocab",
+   "prompt": "Complete: Ich habe großes ____ in meine Kollegen. (confiança)",
+   "options": [
+    "Verlangen",
+    "Verhalten",
+    "Vertrauen",
+    "Vergnügen"
+   ],
+   "answer": 2,
+   "explanation": "Vertrauen in + acusativo."
+  },
+  {
+   "id": "x-de-b2-vocab-4",
+   "level": "B2",
+   "skill": "vocab",
+   "prompt": "O que significa 'eventuell' em: 'Ich komme eventuell später'?",
+   "options": [
+    "com certeza",
+    "raramente",
+    "no fim das contas",
+    "talvez"
+   ],
+   "answer": 3,
+   "explanation": "Eventuell = possivelmente: falso amigo."
+  },
+  {
+   "id": "x-de-b2-read-1",
+   "level": "B2",
+   "skill": "read",
+   "prompt": "Was ist das Hauptproblem laut dem Text?",
+   "text": "Die Digitalisierung der Arbeitswelt bringt sowohl Vorteile als auch Herausforderungen mit sich. Während flexible Arbeitszeiten und Homeoffice die Work-Life-Balance verbessern können, klagen viele Beschäftigte über eine ständige Erreichbarkeit. Es wird deutlich, dass klare Regeln und eine bewusste Trennung zwischen Beruf und Privatleben notwendig sind, um Burnout zu vermeiden und langfristig leistungsfähig zu bleiben.",
+   "options": [
+    "Die ständige Erreichbarkeit durch Digitalisierung.",
+    "Dass Homeoffice generell schlecht ist.",
+    "Dass Burnout nicht existiert.",
+    "Dass Mitarbeiter nicht leistungsfähig sind."
+   ],
+   "answer": 0,
+   "explanation": "O texto destaca a ständige Erreichbarkeit como um desafio da digitalização."
+  },
+  {
+   "id": "x-de-b2-read-2",
+   "level": "B2",
+   "skill": "read",
+   "prompt": "Warum gibt es Widerstände gegen den Klimaschutz?",
+   "text": "Der Klimawandel erfordert schnelles Handeln von Politik und Gesellschaft. Experten betonen, dass der Ausstieg aus fossilen Brennstoffen unumgänglich ist, um die Erderwärmung auf ein erträgliches Maß zu begrenzen. Dennoch gibt es wirtschaftliche Widerstände, da viele Branchen fürchten, ihre Wettbewerbsfähigkeit zu verlieren. Ein Ausgleich zwischen Ökonomie und Ökologie bleibt die zentrale Aufgabe der kommenden Jahrzehnte.",
+   "options": [
+    "Wirtschaftliche Sorgen über Wettbewerbsfähigkeit.",
+    "Weil fossile Brennstoffe unendlich sind.",
+    "Weil Ökologie unwichtig ist.",
+    "Weil Experten Klimaschutz ablehnen."
+   ],
+   "answer": 0,
+   "explanation": "O texto menciona que setores econômicos temem perder a competitividade."
+  },
+  {
+   "id": "x-de-b2-read-3",
+   "level": "B2",
+   "skill": "read",
+   "prompt": "Was war der Grund für die Änderung?",
+   "text": "Die Stadtbibliothek hat ihre Öffnungszeiten erweitert, um den Bedürfnissen der Studierenden gerecht zu werden. Neben den klassischen Buchbeständen bietet sie nun auch Zugang zu digitalen Datenbanken und ruhigen Lernplätzen. Diese Maßnahmen wurden nach einer Umfrage unter den Nutzern eingeführt, die sich mehr Flexibilität gewünscht hatten. Die Auslastung ist seitdem deutlich gestiegen, was den Erfolg der Initiative zeigt.",
+   "options": [
+    "Wegen eines technischen Fehlers.",
+    "Um die Bibliothek zu schließen.",
+    "Weil zu wenige Bücher ausgeliehen wurden.",
+    "Die Ergebnisse einer Nutzerumfrage."
+   ],
+   "answer": 3,
+   "explanation": "A iniciativa foi baseada nos desejos expressos na pesquisa com usuários."
+  },
+  {
+   "id": "x-de-b2-read-4",
+   "level": "B2",
+   "skill": "read",
+   "prompt": "Welcher Trend wird beschrieben?",
+   "text": "Gesunde Ernährung spielt eine entscheidende Rolle für das Wohlbefinden. Immer mehr Menschen entscheiden sich für regionale und saisonale Produkte, um den ökologischen Fußabdruck zu reduzieren. Dieser Trend spiegelt ein wachsendes Bewusstsein für Nachhaltigkeit wider. Gleichzeitig wird der Konsum von hochverarbeitetem Fleisch kritisch hinterfragt, da er mit gesundheitlichen Risiken in Verbindung gebracht wird.",
+   "options": [
+    "Dass Gesundheit keine Rolle spielt.",
+    "Bewusstsein für Nachhaltigkeit und Ernährung.",
+    "Der Anstieg von Fleischkonsum.",
+    "Dass saisonale Produkte teurer sind."
+   ],
+   "answer": 1,
+   "explanation": "O texto fala sobre o aumento da consciência sobre sustentabilidade e dieta."
+  },
+  {
+   "id": "x-de-b2-listen-1",
+   "level": "B2",
+   "skill": "listen",
+   "prompt": "Warum fährt die Person mit dem Bus?",
+   "tts": "Da mein Auto in der Werkstatt ist, muss ich heute mit dem Bus fahren.",
+   "options": [
+    "Sie fährt gern Bus.",
+    "Das Benzin ist zu teuer.",
+    "Sie hat kein Auto.",
+    "Das Auto wird repariert."
+   ],
+   "answer": 3,
+   "explanation": "O fato de o carro estar na oficina (in der Werkstatt) implica que está em reparo."
+  },
+  {
+   "id": "x-de-b2-listen-2",
+   "level": "B2",
+   "skill": "listen",
+   "prompt": "Wie ist das Wetter?",
+   "tts": "Obwohl der Wetterbericht Regen angesagt hat, scheint heute die Sonne.",
+   "options": [
+    "Regnerisch.",
+    "Windig.",
+    "Schneereich.",
+    "Sonnig."
+   ],
+   "answer": 3,
+   "explanation": "A frase diz que apesar da previsão de chuva, faz sol."
+  },
+  {
+   "id": "x-de-b2-listen-3",
+   "level": "B2",
+   "skill": "listen",
+   "prompt": "Was möchte die Person tun?",
+   "tts": "Wenn ich mehr Zeit hätte, würde ich gerne einen Sprachkurs besuchen.",
+   "options": [
+    "Einen Sprachkurs besuchen.",
+    "Eine Reise buchen.",
+    "Einen Film sehen.",
+    "Einen Job suchen."
+   ],
+   "answer": 0,
+   "explanation": "A frase expressa um desejo condicional de frequentar um curso."
+  },
+  {
+   "id": "x-de-b2-listen-4",
+   "level": "B2",
+   "skill": "listen",
+   "prompt": "Was soll man tun?",
+   "tts": "Die Vorlesung beginnt um acht Uhr, also sollten wir pünktlich losfahren.",
+   "options": [
+    "Pünktlich losfahren.",
+    "Nicht zur Vorlesung gehen.",
+    "Zu Hause bleiben.",
+    "Viel später losfahren."
+   ],
+   "answer": 0,
+   "explanation": "A recomendação é sair pontualmente para chegar a tempo."
+  },
+  {
+   "id": "x-de-b2-write-1",
+   "level": "B2",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Das Formular muss sofort ausgefüllt ____.",
+   "accept": [
+    "werden"
+   ],
+   "explanation": "Passiva com modal."
+  },
+  {
+   "id": "x-de-b2-write-2",
+   "level": "B2",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Er ging, ohne sich ____ verabschieden.",
+   "accept": [
+    "zu"
+   ],
+   "explanation": "Ohne ... zu + infinitivo."
+  },
+  {
+   "id": "x-de-b2-write-3",
+   "level": "B2",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Das hängt ____ Wetter ab. (do)",
+   "accept": [
+    "vom"
+   ],
+   "explanation": "Abhängen von + dem."
+  },
+  {
+   "id": "x-de-b2-write-4",
+   "level": "B2",
+   "skill": "write",
+   "prompt": "Complete (kommen, passado irreal): Wenn du angerufen hättest, wäre ich ____.",
+   "accept": [
+    "gekommen"
+   ],
+   "explanation": "Wäre + particípio."
+  },
+  {
+   "id": "x-de-c1-gram-1",
+   "level": "C1",
+   "skill": "gram",
+   "prompt": "Complete: Er behauptet, er ____ nichts davon gewusst. (discurso indireto)",
+   "options": [
+    "hat er",
+    "habe",
+    "haben",
+    "sei"
+   ],
+   "answer": 1,
+   "explanation": "Konjunktiv I de haben."
+  },
+  {
+   "id": "x-de-c1-gram-2",
+   "level": "C1",
+   "skill": "gram",
+   "prompt": "Complete: Die ____ Ergebnisse überraschten alle. (que foram publicados ontem)",
+   "options": [
+    "gestern veröffentlichenden",
+    "gestern veröffentlichten",
+    "gestern zu veröffentlichen",
+    "veröffentlicht gestern"
+   ],
+   "answer": 1,
+   "explanation": "Particípio II como adjetivo."
+  },
+  {
+   "id": "x-de-c1-gram-3",
+   "level": "C1",
+   "skill": "gram",
+   "prompt": "Complete: ____ er sich beeilt hätte, hätte er den Zug verpasst.",
+   "options": [
+    "Selbst wenn",
+    "Indem",
+    "Sodass",
+    "Damit"
+   ],
+   "answer": 0,
+   "explanation": "Selbst wenn = mesmo que."
+  },
+  {
+   "id": "x-de-c1-gram-4",
+   "level": "C1",
+   "skill": "gram",
+   "prompt": "Complete: Das Problem ist nicht leicht ____.",
+   "options": [
+    "lösen",
+    "zu gelöst",
+    "zu lösen",
+    "gelöst zu"
+   ],
+   "answer": 2,
+   "explanation": "Sein + zu + infinitivo = pode ser feito."
+  },
+  {
+   "id": "x-de-c1-vocab-1",
+   "level": "C1",
+   "skill": "vocab",
+   "prompt": "Qual termo indica um aumento drástico? Die Preise sind ____ gestiegen.",
+   "options": [
+    "leicht",
+    "kaum",
+    "signifikant",
+    "ein bisschen"
+   ],
+   "answer": 2,
+   "explanation": "Signifikant indica um aumento relevante ou drástico."
+  },
+  {
+   "id": "x-de-c1-vocab-2",
+   "level": "C1",
+   "skill": "vocab",
+   "prompt": "Qual palavra descreve uma pessoa eloquente e convincente?",
+   "options": [
+    "ungeschickt",
+    "schweigsam",
+    "redegewandt",
+    "einfältig"
+   ],
+   "answer": 2,
+   "explanation": "Redegewandt significa ser muito bom com as palavras."
+  },
+  {
+   "id": "x-de-c1-vocab-3",
+   "level": "C1",
+   "skill": "vocab",
+   "prompt": "O que significa 'einen Standpunkt darlegen'?",
+   "options": [
+    "einen Standpunkt erklären",
+    "einen Standpunkt vergessen",
+    "einen Standpunkt verstecken",
+    "einen Standpunkt ändern"
+   ],
+   "answer": 0,
+   "explanation": "Darlegen significa expor ou explicar detalhadamente."
+  },
+  {
+   "id": "x-de-c1-vocab-4",
+   "level": "C1",
+   "skill": "vocab",
+   "prompt": "Qual palavra completa a ideia de 'consequência inevitável'? Dies ist die ____ Folge des Fehlers.",
+   "options": [
+    "unsichere",
+    "mögliche",
+    "zwangsläufige",
+    "zufällige"
+   ],
+   "answer": 2,
+   "explanation": "Zwangsläufig significa inevitável ou necessária."
+  },
+  {
+   "id": "x-de-c1-read-1",
+   "level": "C1",
+   "skill": "read",
+   "prompt": "Was kritisieren die Gegner des Grundeinkommens?",
+   "text": "Die Debatte über die Einführung eines bedingungslosen Grundeinkommens wird in Deutschland kontrovers geführt. Befürworter argumentieren, dass es soziale Sicherheit garantiere und die bürokratischen Hürden des aktuellen Sozialsystems abbauen könne. Kritiker hingegen warnen vor einer finanziellen Überlastung des Staates und befürchten, dass der Anreiz zur Erwerbsarbeit sinken könnte. Die empirische Datenlage ist bisher nicht eindeutig, da bisherige Modellversuche nur begrenzte Aussagekraft haben. Es bleibt ein Spannungsfeld zwischen ökonomischer Machbarkeit und dem Wunsch nach einer gerechteren Gesellschaftsform.",
+   "options": [
+    "Finanzielle Überlastung und geringere Arbeitsanreize.",
+    "Dass es nur für Reiche ist.",
+    "Dass es bereits erfolgreich getestet wurde.",
+    "Dass es zu bürokratisch ist."
+   ],
+   "answer": 0,
+   "explanation": "Os críticos temem o custo e a redução do incentivo ao trabalho."
+  },
+  {
+   "id": "x-de-c1-read-2",
+   "level": "C1",
+   "skill": "read",
+   "prompt": "Warum sind interkulturelle Kompetenzen wichtig?",
+   "text": "In einer zunehmend globalisierten Welt sind multikulturelle Kompetenzen für Führungskräfte unerlässlich. Es genügt nicht mehr, nur fachliche Expertise mitzubringen; vielmehr erfordert die Zusammenarbeit in internationalen Teams ein hohes Maß an Empathie und interkultureller Sensibilität. Missverständnisse aufgrund unterschiedlicher Kommunikationsstile können den Projekterfolg gefährden. Daher investieren viele Unternehmen massiv in interkulturelle Trainings, um das Bewusstsein für kulturelle Nuancen zu schärfen und eine produktive Unternehmenskultur über Grenzen hinweg zu etablieren.",
+   "options": [
+    "Um nur fachliche Expertise zu zeigen.",
+    "Um globale Märkte zu ignorieren.",
+    "Weil Empathie unnötig ist.",
+    "Um Missverständnisse in internationalen Teams zu vermeiden."
+   ],
+   "answer": 3,
+   "explanation": "O texto destaca a importância de evitar mal-entendidos culturais."
+  },
+  {
+   "id": "x-de-c1-read-3",
+   "level": "C1",
+   "skill": "read",
+   "prompt": "Was ist das Ziel der modernen Architektur?",
+   "text": "Die moderne Architektur steht vor der Herausforderung, ästhetische Ansprüche mit ökologischer Nachhaltigkeit zu versöhnen. Während in den vergangenen Jahrzehnten oft auf energieintensive Materialien wie Beton und Stahl gesetzt wurde, rückt nun Holz als nachwachsender Rohstoff verstärkt in den Fokus. Innovative Holzbauweisen ermöglichen es, die CO2-Bilanz von Gebäuden signifikant zu verbessern. Dennoch müssen brandschutztechnische Anforderungen und architektonische Visionen sorgfältig gegeneinander abgewogen werden, um zukunftsfähige Lösungen zu schaffen.",
+   "options": [
+    "Ästhetik und Nachhaltigkeit zu vereinen.",
+    "Nur Beton zu verwenden.",
+    "Brandschutz komplett zu ignorieren.",
+    "Gebäude unbezahlbar zu machen."
+   ],
+   "answer": 0,
+   "explanation": "O texto fala da conciliação entre estética e ecologia."
+  },
+  {
+   "id": "x-de-c1-read-4",
+   "level": "C1",
+   "skill": "read",
+   "prompt": "Was fördert laut Text das Lernen am besten?",
+   "text": "Die Psychologie des Lernens hat gezeigt, dass intrinsische Motivation der stärkste Motor für langfristigen Wissenserwerb ist. Äußere Belohnungen wie Noten oder Lob wirken oft nur kurzfristig und können den natürlichen Wissensdrang sogar unterdrücken. Um ein tiefgreifendes Verständnis zu fördern, müssen Lernumgebungen geschaffen werden, die Neugier wecken und es ermöglichen, individuelle Interessen zu verfolgen. Dabei ist es entscheidend, die Autonomie der Lernenden zu respektieren und ein unterstützendes Feedback-System zu etablieren.",
+   "options": [
+    "Intrinsische Motivation und Neugier.",
+    "Dass Lernende keine Autonomie haben.",
+    "Nur Lob und Noten.",
+    "Dass man externe Belohnungen erzwingt."
+   ],
+   "answer": 0,
+   "explanation": "A motivação intrínseca é descrita como o motor mais forte."
+  },
+  {
+   "id": "x-de-c1-listen-1",
+   "level": "C1",
+   "skill": "listen",
+   "prompt": "Was ist die Konsequenz?",
+   "tts": "Angesichts der steigenden Energiepreise müssen wir unsere Produktionsprozesse grundlegend optimieren.",
+   "options": [
+    "Preise werden nicht beachtet.",
+    "Produktion wird eingestellt.",
+    "Nichts ändert sich.",
+    "Optimierung der Produktionsprozesse."
+   ],
+   "answer": 3,
+   "explanation": "A frase implica a necessidade de otimização devido ao custo."
+  },
+  {
+   "id": "x-de-c1-listen-2",
+   "level": "C1",
+   "skill": "listen",
+   "prompt": "Was wird gefordert?",
+   "tts": "Es wäre äußerst wünschenswert, wenn alle Beteiligten an einem Strang ziehen würden.",
+   "options": [
+    "Dass jeder alleine arbeitet.",
+    "Dass jemand das Team verlässt.",
+    "Zusammenarbeit aller Beteiligten.",
+    "Dass die Arbeit pausiert."
+   ],
+   "answer": 2,
+   "explanation": "A expressão 'an einem Strang ziehen' significa cooperar."
+  },
+  {
+   "id": "x-de-c1-listen-3",
+   "level": "C1",
+   "skill": "listen",
+   "prompt": "Was ist wichtig?",
+   "tts": "Man darf nicht außer Acht lassen, dass diese Entscheidung erhebliche Auswirkungen auf das Unternehmen hat.",
+   "options": [
+    "Dass es keine Auswirkungen gibt.",
+    "Dass das Unternehmen unwichtig ist.",
+    "Die Auswirkungen der Entscheidung.",
+    "Dass man die Entscheidung ignoriert."
+   ],
+   "answer": 2,
+   "explanation": "A expressão 'außer Acht lassen' significa ignorar/esquecer."
+  },
+  {
+   "id": "x-de-c1-listen-4",
+   "level": "C1",
+   "skill": "listen",
+   "prompt": "Was ist die Voraussetzung?",
+   "tts": "Wir sind darauf angewiesen, dass die Lieferungen pünktlich bei uns eintreffen.",
+   "options": [
+    "Dass Lieferungen nicht wichtig sind.",
+    "Dass es keine Lieferungen gibt.",
+    "Dass wir nicht liefern.",
+    "Pünktliche Lieferung."
+   ],
+   "answer": 3,
+   "explanation": "A expressão 'darauf angewiesen sein' significa depender de algo."
+  },
+  {
+   "id": "x-de-c1-write-1",
+   "level": "C1",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Er hat eine wichtige Entscheidung ____. (tomou)",
+   "accept": [
+    "getroffen",
+    "gefällt"
+   ],
+   "explanation": "Eine Entscheidung treffen."
+  },
+  {
+   "id": "x-de-c1-write-2",
+   "level": "C1",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Das kommt nicht in ____. (está fora de cogitação)",
+   "accept": [
+    "Frage"
+   ],
+   "explanation": "Nicht in Frage kommen."
+  },
+  {
+   "id": "x-de-c1-write-3",
+   "level": "C1",
+   "skill": "write",
+   "prompt": "Complete (sein, Konjunktiv I): Sie sagte, sie ____ krank.",
+   "accept": [
+    "sei"
+   ],
+   "explanation": "Discurso indireto."
+  },
+  {
+   "id": "x-de-c1-write-4",
+   "level": "C1",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Er lernt, ____ er viel liest. (por meio de)",
+   "accept": [
+    "indem"
+   ],
+   "explanation": "Indem indica o meio."
+  },
+  {
+   "id": "x-de-c2-gram-1",
+   "level": "C2",
+   "skill": "gram",
+   "prompt": "Complete: ____ er es gewusst, hätte er anders gehandelt.",
+   "options": [
+    "Habe",
+    "Wäre",
+    "Wenn",
+    "Hätte"
+   ],
+   "answer": 3,
+   "explanation": "Condicional sem wenn: verbo em primeiro."
+  },
+  {
+   "id": "x-de-c2-gram-2",
+   "level": "C2",
+   "skill": "gram",
+   "prompt": "Complete: Es ____ denn, du hast eine bessere Idee. (a não ser que)",
+   "options": [
+    "wäre es",
+    "sei",
+    "war",
+    "ist"
+   ],
+   "answer": 1,
+   "explanation": "Es sei denn: expressão fixa."
+  },
+  {
+   "id": "x-de-c2-gram-3",
+   "level": "C2",
+   "skill": "gram",
+   "prompt": "Complete: Er mag noch so reich ____, glücklich ist er nicht.",
+   "options": [
+    "sei er",
+    "sein",
+    "gewesen",
+    "ist"
+   ],
+   "answer": 1,
+   "explanation": "Mag noch so ... sein = por mais que seja."
+  },
+  {
+   "id": "x-de-c2-gram-4",
+   "level": "C2",
+   "skill": "gram",
+   "prompt": "Complete: Dessen ____ hielt er an seinem Plan fest. (apesar disso)",
+   "options": [
+    "wegen dem",
+    "obwohl",
+    "trotzdem",
+    "ungeachtet"
+   ],
+   "answer": 3,
+   "explanation": "Dessen ungeachtet = não obstante."
+  },
+  {
+   "id": "x-de-c2-vocab-1",
+   "level": "C2",
+   "skill": "vocab",
+   "prompt": "O que significa 'einer Sache Vorschub leisten'?",
+   "options": [
+    "etwas verhindern",
+    "etwas beenden",
+    "etwas begünstigen",
+    "etwas ignorieren"
+   ],
+   "answer": 2,
+   "explanation": "Significa favorecer ou encorajar algo (geralmente negativo)."
+  },
+  {
+   "id": "x-de-c2-vocab-2",
+   "level": "C2",
+   "skill": "vocab",
+   "prompt": "Qual palavra define 'um esforço inútil'?",
+   "options": [
+    "Fortschritt",
+    "Sisyphusarbeit",
+    "Erfolg",
+    "Meisterleistung"
+   ],
+   "answer": 1,
+   "explanation": "Sisyphusarbeit refere-se a um esforço infindável e inútil."
+  },
+  {
+   "id": "x-de-c2-vocab-3",
+   "level": "C2",
+   "skill": "vocab",
+   "prompt": "O que é 'etwas ad acta legen'?",
+   "options": [
+    "etwas sorgfältig prüfen",
+    "etwas endgültig beiseitelegen",
+    "etwas sofort bearbeiten",
+    "etwas neu bewerten"
+   ],
+   "answer": 1,
+   "explanation": "Arquivar ou desistir definitivamente de um assunto."
+  },
+  {
+   "id": "x-de-c2-vocab-4",
+   "level": "C2",
+   "skill": "vocab",
+   "prompt": "Qual termo descreve 'algo evidente'? Es ist ____, dass...",
+   "options": [
+    "offenkundig",
+    "unsicher",
+    "verborgen",
+    "zweifelhaft"
+   ],
+   "answer": 0,
+   "explanation": "Offenkundig significa manifesto, evidente."
+  },
+  {
+   "id": "x-de-c2-read-1",
+   "level": "C2",
+   "skill": "read",
+   "prompt": "Welche Position nimmt der Konstruktivismus ein?",
+   "text": "Die epistemologische Grundfrage nach der Konstitution von Wissen hat Philosophen über Jahrhunderte hinweg beschäftigt. Dabei stellt sich die Problematik, inwieweit Erkenntnis als ein rein subjektiver Konstruktionsprozess verstanden werden kann oder ob sie in einer objektiven Realität fundiert ist. Der Konstruktivismus postuliert, dass die Wirklichkeit nicht einfach gegeben ist, sondern durch kognitive Prozesse und soziale Interaktionen aktiv gestaltet wird. Diese Sichtweise fordert klassische Wahrheitsbegriffe heraus und betont die Kontextabhängigkeit und Relativität menschlicher Erkenntnis. Eine solche Reflexion führt unweigerlich zu der Frage nach den Grenzen des Wissens und der Validität wissenschaftlicher Paradigmen im Wandel der Zeit.",
+   "options": [
+    "Dass soziale Interaktion keine Rolle spielt.",
+    "Dass Erkenntnis nur ein Zufall ist.",
+    "Dass Wahrheit absolut und objektiv ist.",
+    "Dass Wissen durch kognitive Prozesse aktiv konstruiert wird."
+   ],
+   "answer": 3,
+   "explanation": "O texto define a realidade como construída ativamente."
+  },
+  {
+   "id": "x-de-c2-read-2",
+   "level": "C2",
+   "skill": "read",
+   "prompt": "Was war ein Ziel der Avantgarde-Bewegung?",
+   "text": "In der Ästhetik des 20. Jahrhunderts wurde das Diktum von der Zweckmäßigkeit der Kunst radikal infrage gestellt. Die Avantgarde-Bewegungen suchten nicht mehr nach einer mimetischen Abbildung der Wirklichkeit, sondern fokussierten auf die Autonomie des Kunstwerks. Dies führte zu einer Abstraktion, die das Publikum oft vor erhebliche Rezeptionsprobleme stellte. Kunst wurde nicht mehr als bloßes Dekorationsmittel begriffen, sondern als ein Medium, das gesellschaftliche Machtstrukturen hinterfragen und transzendieren sollte. Dieser Bruch mit der Tradition markiert den Beginn einer Epoche, in der die Definition dessen, was als Kunst gilt, selbst zum Gegenstand des künstlerischen Diskurses wurde.",
+   "options": [
+    "Die Natur exakt abzubilden.",
+    "Die Autonomie des Kunstwerks zu betonen.",
+    "Die Tradition unhinterfragt zu bewahren.",
+    "Dekoration als Hauptziel zu setzen."
+   ],
+   "answer": 1,
+   "explanation": "O texto fala da busca pela autonomia da obra de arte."
+  },
+  {
+   "id": "x-de-c2-read-3",
+   "level": "C2",
+   "skill": "read",
+   "prompt": "Was ist eine Folge des demografischen Wandels?",
+   "text": "Die sozioökonomischen Implikationen des demografischen Wandels werden in der aktuellen politischen Debatte häufig unterschätzt. Ein alterndes Erwerbspersonenpotenzial steht einem steigenden Bedarf an pflegerischen und sozialen Dienstleistungen gegenüber, was die fiskalische Tragfähigkeit der Sozialversicherungssysteme langfristig gefährdet. Reformvorschläge wie die Anhebung des Renteneintrittsalters oder eine stärkere Erwerbsbeteiligung älterer Arbeitnehmer stoßen auf erheblichen gesellschaftlichen Widerstand. Es ist evident, dass kurzfristige Lösungen nicht ausreichen; stattdessen ist eine tiefgreifende strukturelle Neugestaltung der Altersvorsorge und eine nachhaltige Investition in Bildung und Integration notwendig.",
+   "options": [
+    "Dass soziale Dienste günstiger werden.",
+    "Gefahr für die Tragfähigkeit der Sozialsysteme.",
+    "Dass Arbeitnehmer nicht mehr arbeiten müssen.",
+    "Dass es zu viele junge Menschen gibt."
+   ],
+   "answer": 1,
+   "explanation": "O texto alerta para o risco à sustentabilidade fiscal dos sistemas sociais."
+  },
+  {
+   "id": "x-de-c2-read-4",
+   "level": "C2",
+   "skill": "read",
+   "prompt": "Was zeichnet den Rechtsstaat aus?",
+   "text": "Die Rechtswissenschaft unterscheidet in der Dogmatik scharf zwischen dem objektiven Recht und dem subjektiven Recht. Während das objektive Recht die Summe der geltenden Rechtsnormen darstellt, umschreibt das subjektive Recht die Befugnisse, die dem Einzelnen aus diesen Normen erwachsen. Diese Trennung ist essenziell für die Rechtsanwendung, da sie die Legitimation staatlichen Handelns von den Freiheitsrechten der Individuen abgrenzt. In einer Rechtsstaatsordnung ist das staatliche Handeln strikt an Gesetze gebunden, um Willkür zu verhindern. Diese Bindung bildet das Fundament für Rechtssicherheit und Vertrauensschutz, welche die Grundpfeiler des demokratischen Gemeinwesens bilden.",
+   "options": [
+    "Willkür ist die Basis des Rechts.",
+    "Subjektives Recht ist unwichtig.",
+    "Staatliches Handeln ist an Gesetze gebunden.",
+    "Dass es keine Rechtsnormen gibt."
+   ],
+   "answer": 2,
+   "explanation": "O texto afirma que o estado de direito vincula a ação estatal às leis para evitar arbitrariedades."
+  },
+  {
+   "id": "x-de-c2-listen-1",
+   "level": "C2",
+   "skill": "listen",
+   "prompt": "Was wird als notwendig erachtet?",
+   "tts": "Es ist unumgänglich, dass die diplomatischen Bemühungen intensiviert werden, um eine Eskalation zu verhindern.",
+   "options": [
+    "Dass Diplomatie unwichtig ist.",
+    "Eskalation des Konflikts.",
+    "Intensivierung der diplomatischen Bemühungen.",
+    "Dass man nichts tut."
+   ],
+   "answer": 2,
+   "explanation": "A palavra 'unumgänglich' significa indispensável."
+  },
+  {
+   "id": "x-de-c2-listen-2",
+   "level": "C2",
+   "skill": "listen",
+   "prompt": "Was meint der Sprecher?",
+   "tts": "Man sollte sich nicht der Illusion hingeben, dass dieses Problem von heute auf morgen gelöst werden kann.",
+   "options": [
+    "Das Problem ist einfach.",
+    "Das Problem ist bereits gelöst.",
+    "Das Problem existiert nicht.",
+    "Die Lösung dauert lange."
+   ],
+   "answer": 3,
+   "explanation": "A expressão 'sich der Illusion hingeben' significa acreditar em algo irreal."
+  },
+  {
+   "id": "x-de-c2-listen-3",
+   "level": "C2",
+   "skill": "listen",
+   "prompt": "Was wird über die Lage gesagt?",
+   "tts": "Die wirtschaftliche Gesamtlage ist durch ein hohes Maß an Volatilität gekennzeichnet.",
+   "options": [
+    "Sie ist sehr schwankungsanfällig.",
+    "Sie verbessert sich stetig.",
+    "Sie ist gar nicht vorhanden.",
+    "Sie ist sehr stabil."
+   ],
+   "answer": 0,
+   "explanation": "Volatilität significa instabilidade, flutuação."
+  },
+  {
+   "id": "x-de-c2-listen-4",
+   "level": "C2",
+   "skill": "listen",
+   "prompt": "Was ist die Pflicht der Verantwortlichen?",
+   "tts": "Es obliegt den Verantwortlichen, die notwendigen Schritte zur Sanierung einzuleiten.",
+   "options": [
+    "Dass sie die Lage ignorieren.",
+    "Dass sie das Unternehmen verlassen.",
+    "Dass sie nichts tun dürfen.",
+    "Sanierungsschritte einzuleiten."
+   ],
+   "answer": 3,
+   "explanation": "'Es obliegt jemandem' significa 'cabe a alguém' ou 'é dever de alguém'."
+  },
+  {
+   "id": "x-de-c2-write-1",
+   "level": "C2",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Das Gesetz tritt am 1. Januar in ____. (entra em vigor)",
+   "accept": [
+    "Kraft"
+   ],
+   "explanation": "In Kraft treten."
+  },
+  {
+   "id": "x-de-c2-write-2",
+   "level": "C2",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Er stellte sein Können unter ____. (demonstrou)",
+   "accept": [
+    "Beweis"
+   ],
+   "explanation": "Unter Beweis stellen."
+  },
+  {
+   "id": "x-de-c2-write-3",
+   "level": "C2",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Wir müssen das in Betracht ____. (levar em conta)",
+   "accept": [
+    "ziehen"
+   ],
+   "explanation": "In Betracht ziehen."
+  },
+  {
+   "id": "x-de-c2-write-4",
+   "level": "C2",
+   "skill": "write",
+   "prompt": "Complete com uma palavra: Man sollte die Risiken nicht außer ____ lassen.",
+   "accept": [
+    "Acht"
+   ],
+   "explanation": "Außer Acht lassen = ignorar."
+  }
+ ]
+}

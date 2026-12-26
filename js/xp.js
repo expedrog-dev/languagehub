@@ -9,6 +9,7 @@
     speedSeconds: 10,
     accuracyBonus: 25,    // sessão de quiz com 80% ou mais de acertos (mín. 3 questões)
     accuracyMin: 0.8,
+    exam: 100,            // prova de proficiência concluída
     streakStep: 0.1,      // +10% por dia de ofensiva a partir do 2º dia
     streakMaxMult: 1.5,
   };
