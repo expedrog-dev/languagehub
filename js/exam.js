@@ -140,7 +140,7 @@
     };
   }
   function play(s, q, l) {
-    if (!ui.speak(q.tts, 1, l.voice)) return app.toast("Este aparelho não conseguiu ler em voz alta. Toque em Não sei.");
+    if (!app.playItem(q)) return app.toast("Este aparelho não conseguiu ler em voz alta. Toque em Não sei.");
     s.plays++;
     renderItem(s);
   }
@@ -159,7 +159,7 @@
 
   function submit(s) {
     const q = s.items[s.idx];
-    ui.stopSpeaking();
+    app.stopMedia();
     const given = q.options ? (s.choice === null ? "" : q.order[s.choice].text) : s.typed.trim();
     const ok = q.options ? s.choice !== null && q.order[s.choice].right : core.checkWrite(given, q.accept);
     s.answers.push({ q, skill: q.skill, level: s.level, ok, given });

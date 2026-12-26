@@ -2350,7 +2350,8 @@
    "answer": "B",
    "explanation": "\"Power a TV for three hours\" = manter uma TV ligada por três horas.",
    "tts": "Recycling one aluminum can saves enough energy to power a TV for three hours.",
-   "transcript": "Recycling one aluminum can saves enough energy to power a TV for three hours."
+   "transcript": "Recycling one aluminum can saves enough energy to power a TV for three hours.",
+   "audio": "data/media/en/qa-1.mp3"
   },
   {
    "id": "qa-2",
@@ -2367,7 +2368,8 @@
    "answer": "A",
    "explanation": "\"Have trouble concentrating\" = ter dificuldade de se concentrar.",
    "tts": "Teenagers who sleep less than eight hours a night often have trouble concentrating at school.",
-   "transcript": "Teenagers who sleep less than eight hours a night often have trouble concentrating at school."
+   "transcript": "Teenagers who sleep less than eight hours a night often have trouble concentrating at school.",
+   "audio": "data/media/en/qa-2.mp3"
   },
   {
    "id": "qa-3",
@@ -2384,7 +2386,8 @@
    "answer": "A",
    "explanation": "\"Comes from rivers, not from ships\" = vem dos rios, e não dos navios.",
    "tts": "Most of the plastic in the ocean comes from rivers, not from ships.",
-   "transcript": "Most of the plastic in the ocean comes from rivers, not from ships."
+   "transcript": "Most of the plastic in the ocean comes from rivers, not from ships.",
+   "audio": "data/media/en/qa-3.mp3"
   },
   {
    "id": "qa-4",
@@ -2401,7 +2404,8 @@
    "answer": "D",
    "explanation": "\"Although\" introduz um contraste: apesar de conectar pessoas, muitos jovens dizem se sentir sozinhos (lonely).",
    "tts": "Although the internet connects people, many young people say they feel lonely.",
-   "transcript": "Although the internet connects people, many young people say they feel lonely."
+   "transcript": "Although the internet connects people, many young people say they feel lonely.",
+   "audio": "data/media/en/qa-4.mp3"
   },
   {
    "id": "qa-5",
@@ -2418,7 +2422,8 @@
    "answer": "D",
    "explanation": "\"Seventy\" = 70. Cuidado para não confundir com seventeen (17).",
    "tts": "About seventy percent of the Earth's surface is covered by water.",
-   "transcript": "About seventy percent of the Earth's surface is covered by water."
+   "transcript": "About seventy percent of the Earth's surface is covered by water.",
+   "audio": "data/media/en/qa-5.mp3"
   },
   {
    "id": "qa-6",
@@ -2435,7 +2440,8 @@
    "answer": "B",
    "explanation": "\"Nine fifteen\" = 9h15. \"Five thirty\" (5h30) é o horário em que ele fecha.",
    "tts": "The museum opens at nine fifteen and closes at five thirty.",
-   "transcript": "The museum opens at nine fifteen and closes at five thirty."
+   "transcript": "The museum opens at nine fifteen and closes at five thirty.",
+   "audio": "data/media/en/qa-6.mp3"
   },
   {
    "id": "qa-7",
@@ -2452,7 +2458,8 @@
    "answer": "D",
    "explanation": "\"Forty\" = 40 e \"half price\" = metade do preço, então o estudante paga 20 reais.",
    "tts": "The concert tickets cost forty reais, but students pay half price.",
-   "transcript": "The concert tickets cost forty reais, but students pay half price."
+   "transcript": "The concert tickets cost forty reais, but students pay half price.",
+   "audio": "data/media/en/qa-7.mp3"
   },
   {
    "id": "qa-8",
@@ -2469,7 +2476,8 @@
    "answer": "C",
    "explanation": "\"Nineteen eighty-eight\" = 1988. Em inglês, os anos costumam ser lidos em pares: 19 / 88.",
    "tts": "The current Brazilian Constitution was approved in nineteen eighty-eight.",
-   "transcript": "The current Brazilian Constitution was approved in nineteen eighty-eight."
+   "transcript": "The current Brazilian Constitution was approved in nineteen eighty-eight.",
+   "audio": "data/media/en/qa-8.mp3"
   },
   {
    "id": "qa-9",
@@ -2486,7 +2494,8 @@
    "answer": "C",
    "explanation": "\"Was built\" = was + particípio, a voz passiva no passado.",
    "tts": "The new hospital was built in less than a year.",
-   "transcript": "The new hospital was built in less than a year."
+   "transcript": "The new hospital was built in less than a year.",
+   "audio": "data/media/en/qa-9.mp3"
   },
   {
    "id": "qa-10",
@@ -2503,7 +2512,8 @@
    "answer": "A",
    "explanation": "\"Haven't you?\" é uma tag question: frase afirmativa (you have sent) com tag negativa, pedindo confirmação.",
    "tts": "You've already sent your application, haven't you?",
-   "transcript": "You've already sent your application, haven't you?"
+   "transcript": "You've already sent your application, haven't you?",
+   "audio": "data/media/en/qa-10.mp3"
   },
   {
    "id": "qa-11",
@@ -2520,7 +2530,8 @@
    "answer": "B",
    "explanation": "\"Doesn't use\" = doesn't + verbo base, a negativa do Simple Present.",
    "tts": "She doesn't use social media during the week.",
-   "transcript": "She doesn't use social media during the week."
+   "transcript": "She doesn't use social media during the week.",
+   "audio": "data/media/en/qa-11.mp3"
   },
   {
    "id": "qa-12",
@@ -2537,7 +2548,8 @@
    "answer": "C",
    "explanation": "\"Give up\" = desistir. \"Didn't give up\" = não desistiram (Simple Past negativo).",
    "tts": "They didn't give up, even after many problems.",
-   "transcript": "They didn't give up, even after many problems."
+   "transcript": "They didn't give up, even after many problems.",
+   "audio": "data/media/en/qa-12.mp3"
   },
   {
    "id": "qt-65",

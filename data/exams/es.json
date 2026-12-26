@@ -187,7 +187,8 @@
     "mal"
    ],
    "answer": 1,
-   "explanation": "A frase diz 'Yo estoy muy bien'."
+   "explanation": "A frase diz 'Yo estoy muy bien'.",
+   "audio": "data/media/es/x-es-a1-listen-1.mp3"
   },
   {
    "id": "x-es-a1-listen-2",
@@ -202,7 +203,8 @@
     "tres"
    ],
    "answer": 3,
-   "explanation": "A frase diz 'Tengo tres perros'."
+   "explanation": "A frase diz 'Tengo tres perros'.",
+   "audio": "data/media/es/x-es-a1-listen-2.mp3"
   },
   {
    "id": "x-es-a1-listen-3",
@@ -217,7 +219,8 @@
     "lunes"
    ],
    "answer": 2,
-   "explanation": "A frase diz 'los viernes'."
+   "explanation": "A frase diz 'los viernes'.",
+   "audio": "data/media/es/x-es-a1-listen-3.mp3"
   },
   {
    "id": "x-es-a1-listen-4",
@@ -232,7 +235,8 @@
     "banco"
    ],
    "answer": 2,
-   "explanation": "A frase diz 'en un hospital'."
+   "explanation": "A frase diz 'en un hospital'.",
+   "audio": "data/media/es/x-es-a1-listen-4.mp3"
   },
   {
    "id": "x-es-a1-write-1",
@@ -465,7 +469,8 @@
     "estavam dançando"
    ],
    "answer": 3,
-   "explanation": "A frase diz 'todos estaban bailando'."
+   "explanation": "A frase diz 'todos estaban bailando'.",
+   "audio": "data/media/es/x-es-a2-listen-1.mp3"
   },
   {
    "id": "x-es-a2-listen-2",
@@ -480,7 +485,8 @@
     "tinha muito trabalho"
    ],
    "answer": 3,
-   "explanation": "A frase diz 'porque tenía mucho trabajo'."
+   "explanation": "A frase diz 'porque tenía mucho trabajo'.",
+   "audio": "data/media/es/x-es-a2-listen-2.mp3"
   },
   {
    "id": "x-es-a2-listen-3",
@@ -495,7 +501,8 @@
     "é mais confortável"
    ],
    "answer": 3,
-   "explanation": "A frase diz 'es más cómodo'."
+   "explanation": "A frase diz 'es más cómodo'.",
+   "audio": "data/media/es/x-es-a2-listen-3.mp3"
   },
   {
    "id": "x-es-a2-listen-4",
@@ -510,7 +517,8 @@
     "comer"
    ],
    "answer": 1,
-   "explanation": "A frase diz 'saldremos a caminar'."
+   "explanation": "A frase diz 'saldremos a caminar'.",
+   "audio": "data/media/es/x-es-a2-listen-4.mp3"
   },
   {
    "id": "x-es-a2-write-1",
@@ -738,7 +746,8 @@
     "escrevendo"
    ],
    "answer": 0,
-   "explanation": "A frase diz 'prefiero que hablemos tranquilamente'."
+   "explanation": "A frase diz 'prefiero que hablemos tranquilamente'.",
+   "audio": "data/media/es/x-es-b1-listen-1.mp3"
   },
   {
    "id": "x-es-b1-listen-2",
@@ -753,7 +762,8 @@
     "orgulhosa"
    ],
    "answer": 0,
-   "explanation": "A frase diz 'estoy muy motivado para aprender'."
+   "explanation": "A frase diz 'estoy muy motivado para aprender'.",
+   "audio": "data/media/es/x-es-b1-listen-2.mp3"
   },
   {
    "id": "x-es-b1-listen-3",
@@ -768,7 +778,8 @@
     "cancelado o passeio"
    ],
    "answer": 2,
-   "explanation": "A frase diz 'habría traído un paraguas'."
+   "explanation": "A frase diz 'habría traído un paraguas'.",
+   "audio": "data/media/es/x-es-b1-listen-3.mp3"
   },
   {
    "id": "x-es-b1-listen-4",
@@ -783,7 +794,8 @@
     "estudar literatura"
    ],
    "answer": 0,
-   "explanation": "A frase diz 'Te recomiendo que leas este libro'."
+   "explanation": "A frase diz 'Te recomiendo que leas este libro'.",
+   "audio": "data/media/es/x-es-b1-listen-4.mp3"
   },
   {
    "id": "x-es-b1-write-1",
@@ -1010,7 +1022,8 @@
     "A pressão é causada pelo próprio cliente."
    ],
    "answer": 2,
-   "explanation": "A frase usa uma estrutura condicional no passado (hubieras terminado), implicando que o relatório não foi terminado."
+   "explanation": "A frase usa uma estrutura condicional no passado (hubieras terminado), implicando que o relatório não foi terminado.",
+   "audio": "data/media/es/x-es-b2-listen-1.mp3"
   },
   {
    "id": "x-es-b2-listen-2",
@@ -1025,7 +1038,8 @@
     "As obras foram finalizadas."
    ],
    "answer": 3,
-   "explanation": "A frase diz que 'hemos logrado terminar', ou seja, conseguiram concluir."
+   "explanation": "A frase diz que 'hemos logrado terminar', ou seja, conseguiram concluir.",
+   "audio": "data/media/es/x-es-b2-listen-2.mp3"
   },
   {
    "id": "x-es-b2-listen-3",
@@ -1040,7 +1054,8 @@
     "Ignorar o fato de que os planos mudaram."
    ],
    "answer": 1,
-   "explanation": "A sugestão é focar em estar todos de acordo (consenso) antes de decidir."
+   "explanation": "A sugestão é focar em estar todos de acordo (consenso) antes de decidir.",
+   "audio": "data/media/es/x-es-b2-listen-3.mp3"
   },
   {
    "id": "x-es-b2-listen-4",
@@ -1055,7 +1070,8 @@
     "Não há nenhum risco envolvido."
    ],
    "answer": 1,
-   "explanation": "A pessoa reconhece o risco, mas afirma que o potencial supera os obstáculos."
+   "explanation": "A pessoa reconhece o risco, mas afirma que o potencial supera os obstáculos.",
+   "audio": "data/media/es/x-es-b2-listen-4.mp3"
   },
   {
    "id": "x-es-b2-write-1",
@@ -1284,7 +1300,8 @@
     "O orçamento é insuficiente para as reformas."
    ],
    "answer": 3,
-   "explanation": "A frase afirma claramente que o orçamento é insuficiente."
+   "explanation": "A frase afirma claramente que o orçamento é insuficiente.",
+   "audio": "data/media/es/x-es-c1-listen-1.mp3"
   },
   {
    "id": "x-es-c1-listen-2",
@@ -1299,7 +1316,8 @@
     "Identificar o culpado da disputa."
    ],
    "answer": 0,
-   "explanation": "A pessoa afirma que o que urge (é urgente) é restablecer el diálogo."
+   "explanation": "A pessoa afirma que o que urge (é urgente) é restablecer el diálogo.",
+   "audio": "data/media/es/x-es-c1-listen-2.mp3"
   },
   {
    "id": "x-es-c1-listen-3",
@@ -1314,7 +1332,8 @@
     "As medidas drásticas foram desnecessárias."
    ],
    "answer": 0,
-   "explanation": "A condicional negativa no passado implica que as medidas evitaram um cenário pior."
+   "explanation": "A condicional negativa no passado implica que as medidas evitaram um cenário pior.",
+   "audio": "data/media/es/x-es-c1-listen-3.mp3"
   },
   {
    "id": "x-es-c1-listen-4",
@@ -1329,7 +1348,8 @@
     "Ignorar o resultado final."
    ],
    "answer": 2,
-   "explanation": "A pessoa usa 'es imperativo que asumamos nuestra responsabilidad'."
+   "explanation": "A pessoa usa 'es imperativo que asumamos nuestra responsabilidad'.",
+   "audio": "data/media/es/x-es-c1-listen-4.mp3"
   },
   {
    "id": "x-es-c1-write-1",
@@ -1559,7 +1579,8 @@
     "Raivoso/impaciente."
    ],
    "answer": 1,
-   "explanation": "A expressão 'cabría preguntarse' denota ceticismo e reflexão."
+   "explanation": "A expressão 'cabría preguntarse' denota ceticismo e reflexão.",
+   "audio": "data/media/es/x-es-c2-listen-1.mp3"
   },
   {
    "id": "x-es-c2-listen-2",
@@ -1574,7 +1595,8 @@
     "Resolve o problema definitivamente."
    ],
    "answer": 0,
-   "explanation": "A pessoa usa 'paliativo temporal que no ataca la raíz'."
+   "explanation": "A pessoa usa 'paliativo temporal que no ataca la raíz'.",
+   "audio": "data/media/es/x-es-c2-listen-2.mp3"
   },
   {
    "id": "x-es-c2-listen-3",
@@ -1589,7 +1611,8 @@
     "Satisfação total."
    ],
    "answer": 0,
-   "explanation": "A pessoa descreve a situação como 'sorprendente' e o contexto mostra decepção pela falta de consenso."
+   "explanation": "A pessoa descreve a situação como 'sorprendente' e o contexto mostra decepção pela falta de consenso.",
+   "audio": "data/media/es/x-es-c2-listen-3.mp3"
   },
   {
    "id": "x-es-c2-listen-4",
@@ -1604,7 +1627,8 @@
     "A irrelevância prática do debate."
    ],
    "answer": 3,
-   "explanation": "A pessoa critica que o debate se reduziu a algo sem relevância prática."
+   "explanation": "A pessoa critica que o debate se reduziu a algo sem relevância prática.",
+   "audio": "data/media/es/x-es-c2-listen-4.mp3"
   },
   {
    "id": "x-es-c2-write-1",

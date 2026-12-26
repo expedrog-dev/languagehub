@@ -187,7 +187,8 @@
     "twelve"
    ],
    "answer": 1,
-   "explanation": "O falante diz que tem dez anos."
+   "explanation": "O falante diz que tem dez anos.",
+   "audio": "data/media/en/x-en-a1-listen-1.mp3"
   },
   {
    "id": "x-en-a1-listen-2",
@@ -202,7 +203,8 @@
     "one"
    ],
    "answer": 1,
-   "explanation": "O áudio afirma que ele tem dois cachorros."
+   "explanation": "O áudio afirma que ele tem dois cachorros.",
+   "audio": "data/media/en/x-en-a1-listen-2.mp3"
   },
   {
    "id": "x-en-a1-listen-3",
@@ -217,7 +219,8 @@
     "cloudy"
    ],
    "answer": 0,
-   "explanation": "O falante descreve que está chovendo."
+   "explanation": "O falante descreve que está chovendo.",
+   "audio": "data/media/en/x-en-a1-listen-3.mp3"
   },
   {
    "id": "x-en-a1-listen-4",
@@ -232,7 +235,8 @@
     "window"
    ],
    "answer": 2,
-   "explanation": "O pedido foi para abrir a porta."
+   "explanation": "O pedido foi para abrir a porta.",
+   "audio": "data/media/en/x-en-a1-listen-4.mp3"
   },
   {
    "id": "x-en-a1-write-1",
@@ -461,7 +465,8 @@
     "time"
    ],
    "answer": 1,
-   "explanation": "Onde está indo refere-se a uma direção."
+   "explanation": "Onde está indo refere-se a uma direção.",
+   "audio": "data/media/en/x-en-a2-listen-1.mp3"
   },
   {
    "id": "x-en-a2-listen-2",
@@ -476,7 +481,8 @@
     "nine"
    ],
    "answer": 2,
-   "explanation": "O áudio menciona sete horas."
+   "explanation": "O áudio menciona sete horas.",
+   "audio": "data/media/en/x-en-a2-listen-2.mp3"
   },
   {
    "id": "x-en-a2-listen-3",
@@ -491,7 +497,8 @@
     "cooking"
    ],
    "answer": 0,
-   "explanation": "O pedido é por ajuda."
+   "explanation": "O pedido é por ajuda.",
+   "audio": "data/media/en/x-en-a2-listen-3.mp3"
   },
   {
    "id": "x-en-a2-listen-4",
@@ -506,7 +513,8 @@
     "excited"
    ],
    "answer": 3,
-   "explanation": "A pessoa expressa animação."
+   "explanation": "A pessoa expressa animação.",
+   "audio": "data/media/en/x-en-a2-listen-4.mp3"
   },
   {
    "id": "x-en-a2-write-1",
@@ -733,7 +741,8 @@
     "one year"
    ],
    "answer": 1,
-   "explanation": "O tempo mencionado é cinco anos."
+   "explanation": "O tempo mencionado é cinco anos.",
+   "audio": "data/media/en/x-en-b1-listen-1.mp3"
   },
   {
    "id": "x-en-b1-listen-2",
@@ -748,7 +757,8 @@
     "delay"
    ],
    "answer": 2,
-   "explanation": "A sugestão é reconsiderar a decisão."
+   "explanation": "A sugestão é reconsiderar a decisão.",
+   "audio": "data/media/en/x-en-b1-listen-2.mp3"
   },
   {
    "id": "x-en-b1-listen-3",
@@ -763,7 +773,8 @@
     "continued"
    ],
    "answer": 3,
-   "explanation": "O jogo continuou apesar da chuva."
+   "explanation": "O jogo continuou apesar da chuva.",
+   "audio": "data/media/en/x-en-b1-listen-3.mp3"
   },
   {
    "id": "x-en-b1-listen-4",
@@ -778,7 +789,8 @@
     "text"
    ],
    "answer": 2,
-   "explanation": "A promessa foi de ligar."
+   "explanation": "A promessa foi de ligar.",
+   "audio": "data/media/en/x-en-b1-listen-4.mp3"
   },
   {
    "id": "x-en-b1-write-1",
@@ -1005,7 +1017,8 @@
     "A rota foi alterada"
    ],
    "answer": 1,
-   "explanation": "O texto menciona claramente que o trem sofrerá um atraso (delayed)."
+   "explanation": "O texto menciona claramente que o trem sofrerá um atraso (delayed).",
+   "audio": "data/media/en/x-en-b2-listen-1.mp3"
   },
   {
    "id": "x-en-b2-listen-2",
@@ -1020,7 +1033,8 @@
     "Reescrever o capítulo"
    ],
    "answer": 1,
-   "explanation": "O falante pede para verificar (double-check) o relatório antes de enviá-lo."
+   "explanation": "O falante pede para verificar (double-check) o relatório antes de enviá-lo.",
+   "audio": "data/media/en/x-en-b2-listen-2.mp3"
   },
   {
    "id": "x-en-b2-listen-3",
@@ -1035,7 +1049,8 @@
     "Contratar um arquiteto"
    ],
    "answer": 2,
-   "explanation": "O falante menciona planejar a reforma da cozinha (renovate the kitchen)."
+   "explanation": "O falante menciona planejar a reforma da cozinha (renovate the kitchen).",
+   "audio": "data/media/en/x-en-b2-listen-3.mp3"
   },
   {
    "id": "x-en-b2-listen-4",
@@ -1050,7 +1065,8 @@
     "Pegar o ônibus"
    ],
    "answer": 1,
-   "explanation": "A recomendação dada é usar o metrô (take the subway) por ser mais rápido."
+   "explanation": "A recomendação dada é usar o metrô (take the subway) por ser mais rápido.",
+   "audio": "data/media/en/x-en-b2-listen-4.mp3"
   },
   {
    "id": "x-en-b2-write-1",
@@ -1278,7 +1294,8 @@
     "Não foram conclusivos"
    ],
    "answer": 3,
-   "explanation": "O falante diz que os resultados estavam 'far from conclusive' (longe de serem conclusivos)."
+   "explanation": "O falante diz que os resultados estavam 'far from conclusive' (longe de serem conclusivos).",
+   "audio": "data/media/en/x-en-c1-listen-1.mp3"
   },
   {
    "id": "x-en-c1-listen-2",
@@ -1293,7 +1310,8 @@
     "Foi ratificada"
    ],
    "answer": 3,
-   "explanation": "O falante afirma que o comitê finalmente ratificou (ratified) a proposta."
+   "explanation": "O falante afirma que o comitê finalmente ratificou (ratified) a proposta.",
+   "audio": "data/media/en/x-en-c1-listen-2.mp3"
   },
   {
    "id": "x-en-c1-listen-3",
@@ -1308,7 +1326,8 @@
     "Escolher apenas um caminho"
    ],
    "answer": 0,
-   "explanation": "O desafio é encontrar um equilíbrio (delicate balance) entre responsabilidade fiscal e inovação."
+   "explanation": "O desafio é encontrar um equilíbrio (delicate balance) entre responsabilidade fiscal e inovação.",
+   "audio": "data/media/en/x-en-c1-listen-3.mp3"
   },
   {
    "id": "x-en-c1-listen-4",
@@ -1323,7 +1342,8 @@
     "Baseou-se em dados empíricos"
    ],
    "answer": 0,
-   "explanation": "O falante explica que a conclusão foi inválida por depender de evidências anedóticas."
+   "explanation": "O falante explica que a conclusão foi inválida por depender de evidências anedóticas.",
+   "audio": "data/media/en/x-en-c1-listen-4.mp3"
   },
   {
    "id": "x-en-c1-write-1",
@@ -1551,7 +1571,8 @@
     "Entender o professor"
    ],
    "answer": 2,
-   "explanation": "O falante diz que teve dificuldade em sintetizar (struggled to synthesize) os conceitos."
+   "explanation": "O falante diz que teve dificuldade em sintetizar (struggled to synthesize) os conceitos.",
+   "audio": "data/media/en/x-en-c2-listen-1.mp3"
   },
   {
    "id": "x-en-c2-listen-2",
@@ -1566,7 +1587,8 @@
     "Que não tem associações"
    ],
    "answer": 2,
-   "explanation": "O falante diz ser desonesto (disingenuous) alegar imparcialidade total."
+   "explanation": "O falante diz ser desonesto (disingenuous) alegar imparcialidade total.",
+   "audio": "data/media/en/x-en-c2-listen-2.mp3"
   },
   {
    "id": "x-en-c2-listen-3",
@@ -1581,7 +1603,8 @@
     "Muitos padrões detectados"
    ],
    "answer": 1,
-   "explanation": "O falante diz que ainda não detectaram (yet to discern) padrões significativos."
+   "explanation": "O falante diz que ainda não detectaram (yet to discern) padrões significativos.",
+   "audio": "data/media/en/x-en-c2-listen-3.mp3"
   },
   {
    "id": "x-en-c2-listen-4",
@@ -1596,7 +1619,8 @@
     "Interpretações simplistas"
    ],
    "answer": 3,
-   "explanation": "O falante recomenda evitar (eschew) interpretações simplistas."
+   "explanation": "O falante recomenda evitar (eschew) interpretações simplistas.",
+   "audio": "data/media/en/x-en-c2-listen-4.mp3"
   },
   {
    "id": "x-en-c2-write-1",

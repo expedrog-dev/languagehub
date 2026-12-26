@@ -191,7 +191,11 @@
     },
     "audio": {
      "type": "string",
-     "description": "Áudio de pronúncia (quiz de texto)"
+     "description": "Gravação em mp3: pronúncia (quiz de texto) ou a fala da questão de escuta"
+    },
+    "passage": {
+     "type": "string",
+     "description": "Texto de leitura mostrado acima da pergunta; repete em cada questão, porque a ordem é sorteada"
     },
     "video": {
      "type": [
@@ -202,7 +206,7 @@
     },
     "tts": {
      "type": "string",
-     "description": "Frase em inglês lida pela voz sintetizada (questão de áudio)"
+     "description": "Fala da questão de escuta; a voz do aparelho a lê se a gravação não abrir"
     },
     "transcript": {
      "type": "string",

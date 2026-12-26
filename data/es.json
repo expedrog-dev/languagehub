@@ -252,6 +252,16 @@
    "accent": "#E8665B"
   },
   {
+   "id": "es-lectura-avisos",
+   "name": "Avisos y mensajes",
+   "summary": "Cartazes, mensagens de celular e e-mails curtos do dia a dia.",
+   "kind": "grammar",
+   "group": "leitura",
+   "level": "A2",
+   "icon": "bubble",
+   "accent": "#3FA7A0"
+  },
+  {
    "id": "es-lectura",
    "name": "Comprensión de lectura",
    "summary": "Textos curtos no estilo do ENEM e do vestibular: ideia central, inferência e referência.",
@@ -260,6 +270,26 @@
    "level": "B1",
    "icon": "book",
    "accent": "#F5814A"
+  },
+  {
+   "id": "es-lectura-noticias",
+   "name": "Noticias breves",
+   "summary": "Notícias curtas sobre cidade, meio ambiente, tecnologia e cultura.",
+   "kind": "grammar",
+   "group": "leitura",
+   "level": "B1",
+   "icon": "history",
+   "accent": "#4A9BD9"
+  },
+  {
+   "id": "es-lectura-opinion",
+   "name": "Opinión y relatos",
+   "summary": "Artigos de opinião, crônicas e pequenos contos no estilo do ENEM e do vestibular.",
+   "kind": "grammar",
+   "group": "leitura",
+   "level": "B2",
+   "icon": "quote",
+   "accent": "#B565C4"
   },
   {
    "id": "es-escucha-cotidiana",
@@ -1860,6 +1890,208 @@
    "front": "\"Según el autor...\" pede a sua opinião?",
    "back": "Não: pede o que está no texto (cuidado com alternativas verdadeiras que o texto não diz)",
    "skill": "es-lectura-a"
+  },
+  {
+   "id": "es-lectura-avisos-c1",
+   "themeId": "es-lectura-avisos",
+   "front": "O que significa \"el retraso\"?",
+   "back": "o atraso",
+   "typeAnswer": [
+    "atraso"
+   ],
+   "skill": "es-lectura-avisos-b"
+  },
+  {
+   "id": "es-lectura-avisos-c2",
+   "themeId": "es-lectura-avisos",
+   "front": "O que significa \"salvo los lunes\"?",
+   "back": "exceto às segundas",
+   "typeAnswer": [
+    "exceto às segundas",
+    "menos às segundas",
+    "exceto segunda"
+   ],
+   "skill": "es-lectura-avisos-b"
+  },
+  {
+   "id": "es-lectura-avisos-c3",
+   "themeId": "es-lectura-avisos",
+   "front": "O que significa \"adelantar una reunión\"?",
+   "back": "antecipar uma reunião",
+   "typeAnswer": [
+    "antecipar uma reunião",
+    "adiantar uma reunião"
+   ],
+   "skill": "es-lectura-avisos-b"
+  },
+  {
+   "id": "es-lectura-avisos-c4",
+   "themeId": "es-lectura-avisos",
+   "front": "O que significa \"la maceta\"?",
+   "back": "o vaso de planta",
+   "typeAnswer": [
+    "vaso",
+    "vaso de planta"
+   ],
+   "skill": "es-lectura-avisos-b"
+  },
+  {
+   "id": "es-lectura-avisos-c5",
+   "themeId": "es-lectura-avisos",
+   "front": "O que significa \"el bocadillo\"?",
+   "back": "o sanduíche",
+   "typeAnswer": [
+    "sanduíche",
+    "lanche"
+   ],
+   "skill": "es-lectura-avisos-b"
+  },
+  {
+   "id": "es-lectura-avisos-c6",
+   "themeId": "es-lectura-avisos",
+   "front": "O que significa \"las molestias\"?",
+   "back": "os incômodos",
+   "typeAnswer": [
+    "incômodos",
+    "incômodo",
+    "transtornos"
+   ],
+   "skill": "es-lectura-avisos-b"
+  },
+  {
+   "id": "es-lectura-noticias-c1",
+   "themeId": "es-lectura-noticias",
+   "front": "O que significa \"la hora punta\"?",
+   "back": "o horário de pico",
+   "typeAnswer": [
+    "horário de pico",
+    "hora do rush",
+    "hora de pico"
+   ],
+   "skill": "es-lectura-noticias-b"
+  },
+  {
+   "id": "es-lectura-noticias-c2",
+   "themeId": "es-lectura-noticias",
+   "front": "O que significa \"caducar\"?",
+   "back": "vencer, perder a validade",
+   "typeAnswer": [
+    "vencer",
+    "perder a validade",
+    "expirar"
+   ],
+   "skill": "es-lectura-noticias-b"
+  },
+  {
+   "id": "es-lectura-noticias-c3",
+   "themeId": "es-lectura-noticias",
+   "front": "O que significa \"agotarse\"?",
+   "back": "esgotar-se",
+   "typeAnswer": [
+    "esgotar",
+    "esgotar-se",
+    "acabar"
+   ],
+   "skill": "es-lectura-noticias-b"
+  },
+  {
+   "id": "es-lectura-noticias-c4",
+   "themeId": "es-lectura-noticias",
+   "front": "O que significa \"a cambio\"?",
+   "back": "em troca",
+   "typeAnswer": [
+    "em troca"
+   ],
+   "skill": "es-lectura-noticias-b"
+  },
+  {
+   "id": "es-lectura-noticias-c5",
+   "themeId": "es-lectura-noticias",
+   "front": "O que significa \"el oficio\"?",
+   "back": "a profissão",
+   "typeAnswer": [
+    "profissão",
+    "ofício"
+   ],
+   "skill": "es-lectura-noticias-b"
+  },
+  {
+   "id": "es-lectura-noticias-c6",
+   "themeId": "es-lectura-noticias",
+   "front": "O que significa \"negarse a\"?",
+   "back": "recusar-se a",
+   "typeAnswer": [
+    "recusar-se a",
+    "negar-se a",
+    "recusar"
+   ],
+   "skill": "es-lectura-noticias-b"
+  },
+  {
+   "id": "es-lectura-opinion-c1",
+   "themeId": "es-lectura-opinion",
+   "front": "O que significa \"ahorrar\"?",
+   "back": "poupar, economizar",
+   "typeAnswer": [
+    "poupar",
+    "economizar"
+   ],
+   "skill": "es-lectura-opinion-b"
+  },
+  {
+   "id": "es-lectura-opinion-c2",
+   "themeId": "es-lectura-opinion",
+   "front": "O que significa \"no cabe un alfiler\"?",
+   "back": "está lotado",
+   "typeAnswer": [
+    "está lotado",
+    "não cabe mais ninguém",
+    "não cabe uma agulha"
+   ],
+   "skill": "es-lectura-opinion-b"
+  },
+  {
+   "id": "es-lectura-opinion-c3",
+   "themeId": "es-lectura-opinion",
+   "front": "O que significa \"el decorado\"?",
+   "back": "o cenário",
+   "typeAnswer": [
+    "cenário"
+   ],
+   "skill": "es-lectura-opinion-b"
+  },
+  {
+   "id": "es-lectura-opinion-c4",
+   "themeId": "es-lectura-opinion",
+   "front": "O que significa \"quejarse\"?",
+   "back": "reclamar, queixar-se",
+   "typeAnswer": [
+    "reclamar",
+    "queixar-se"
+   ],
+   "skill": "es-lectura-opinion-b"
+  },
+  {
+   "id": "es-lectura-opinion-c5",
+   "themeId": "es-lectura-opinion",
+   "front": "O que significa \"en las afueras\"?",
+   "back": "nos arredores da cidade",
+   "typeAnswer": [
+    "nos arredores",
+    "na periferia"
+   ],
+   "skill": "es-lectura-opinion-b"
+  },
+  {
+   "id": "es-lectura-opinion-c6",
+   "themeId": "es-lectura-opinion",
+   "front": "O que significa \"se suele decir\"?",
+   "back": "costuma-se dizer",
+   "typeAnswer": [
+    "costuma-se dizer",
+    "costumam dizer"
+   ],
+   "skill": "es-lectura-opinion-b"
   }
  ],
  "quizzes": [
@@ -4868,7 +5100,7 @@
    "type": "text",
    "themeId": "es-lectura",
    "skill": "es-lectura-a",
-   "prompt": "\"Cada vez más jóvenes españoles aprenden a cocinar con vídeos de internet. Antes, las recetas pasaban de abuelos a nietos; hoy, una pantalla cumple ese papel. Aun así, muchos dicen que el plato de la abuela sigue siendo insuperable.\" Qual é a ideia central?",
+   "prompt": "Qual é a ideia central?",
    "options": {
     "A": "A forma de aprender a cozinhar mudou",
     "B": "As avós não cozinham mais",
@@ -4876,14 +5108,15 @@
     "D": "Os jovens não gostam de cozinhar"
    },
    "answer": "A",
-   "explanation": "O texto contrapõe o antes e o hoje no jeito de aprender."
+   "explanation": "O texto contrapõe o antes e o hoje no jeito de aprender.",
+   "passage": "Cada vez más jóvenes españoles aprenden a cocinar con vídeos de internet. Antes, las recetas pasaban de abuelos a nietos; hoy, una pantalla cumple ese papel. Aun así, muchos dicen que el plato de la abuela sigue siendo insuperable."
   },
   {
    "id": "es-lectura-q2",
    "type": "text",
    "themeId": "es-lectura",
    "skill": "es-lectura-b",
-   "prompt": "No mesmo texto sobre receitas (vídeos e avós), \"insuperable\" sugere que o prato da avó...",
+   "prompt": "\"Insuperable\" sugere que o prato da avó...",
    "options": {
     "A": "é difícil de fazer",
     "B": "saiu de moda",
@@ -4891,7 +5124,8 @@
     "D": "continua sendo o melhor"
    },
    "answer": "D",
-   "explanation": "Insuperable = que não se pode superar."
+   "explanation": "Insuperable = que não se pode superar.",
+   "passage": "Cada vez más jóvenes españoles aprenden a cocinar con vídeos de internet. Antes, las recetas pasaban de abuelos a nietos; hoy, una pantalla cumple ese papel. Aun así, muchos dicen que el plato de la abuela sigue siendo insuperable."
   },
   {
    "id": "es-lectura-q3",
@@ -4998,7 +5232,8 @@
    "answer": "B",
    "explanation": "A pessoa pergunta especificamente sobre o horário de saída do ônibus.",
    "tts": "Disculpe, ¿a qué hora sale el próximo autobús hacia el centro? Necesito llegar antes de las diez para una cita importante.",
-   "transcript": "Disculpe, ¿a qué hora sale el próximo autobús hacia el centro? Necesito llegar antes de las diez para una cita importante."
+   "transcript": "Disculpe, ¿a qué hora sale el próximo autobús hacia el centro? Necesito llegar antes de las diez para una cita importante.",
+   "audio": "data/media/es/es-escucha-cotidiana-q1.mp3"
   },
   {
    "id": "es-escucha-cotidiana-q2",
@@ -5015,7 +5250,8 @@
    "answer": "C",
    "explanation": "A pessoa menciona check-in e reserva, termos comuns de hotel.",
    "tts": "Buenos días, tengo una reserva a nombre de García. ¿Podría hacer el check-in ahora o es muy temprano?",
-   "transcript": "Buenos días, tengo una reserva a nombre de García. ¿Podría hacer el check-in ahora o es muy temprano?"
+   "transcript": "Buenos días, tengo una reserva a nombre de García. ¿Podría hacer el check-in ahora o es muy temprano?",
+   "audio": "data/media/es/es-escucha-cotidiana-q2.mp3"
   },
   {
    "id": "es-escucha-cotidiana-q3",
@@ -5032,7 +5268,8 @@
    "answer": "B",
    "explanation": "A pessoa pergunta pela localização da farmácia.",
    "tts": "Por favor, ¿me puede decir dónde está la farmacia más cercana? Mi hijo tiene mucha tos y necesito medicina.",
-   "transcript": "Por favor, ¿me puede decir dónde está la farmacia más cercana? Mi hijo tiene mucha tos y necesito medicina."
+   "transcript": "Por favor, ¿me puede decir dónde está la farmacia más cercana? Mi hijo tiene mucha tos y necesito medicina.",
+   "audio": "data/media/es/es-escucha-cotidiana-q3.mp3"
   },
   {
    "id": "es-escucha-cotidiana-q4",
@@ -5049,7 +5286,8 @@
    "answer": "B",
    "explanation": "Pedir a conta e perguntar sobre forma de pagamento é comum em restaurantes.",
    "tts": "La cuenta, por favor. ¿Aceptan tarjeta de crédito o solo efectivo?",
-   "transcript": "La cuenta, por favor. ¿Aceptan tarjeta de crédito o solo efectivo?"
+   "transcript": "La cuenta, por favor. ¿Aceptan tarjeta de crédito o solo efectivo?",
+   "audio": "data/media/es/es-escucha-cotidiana-q4.mp3"
   },
   {
    "id": "es-escucha-cotidiana-q5",
@@ -5066,7 +5304,8 @@
    "answer": "A",
    "explanation": "As instruções de girar e seguir indicam direção.",
    "tts": "Gira a la derecha en la próxima calle y sigue recto hasta encontrar el banco.",
-   "transcript": "Gira a la derecha en la próxima calle y sigue recto hasta encontrar el banco."
+   "transcript": "Gira a la derecha en la próxima calle y sigue recto hasta encontrar el banco.",
+   "audio": "data/media/es/es-escucha-cotidiana-q5.mp3"
   },
   {
    "id": "es-escucha-cotidiana-q6",
@@ -5083,7 +5322,8 @@
    "answer": "B",
    "explanation": "A pergunta sobre custo e oferta refere-se a uma compra.",
    "tts": "¿Cuánto cuesta este suéter? Está en oferta, ¿verdad?",
-   "transcript": "¿Cuánto cuesta este suéter? Está en oferta, ¿verdad?"
+   "transcript": "¿Cuánto cuesta este suéter? Está en oferta, ¿verdad?",
+   "audio": "data/media/es/es-escucha-cotidiana-q6.mp3"
   },
   {
    "id": "es-escucha-cotidiana-q7",
@@ -5100,7 +5340,8 @@
    "answer": "B",
    "explanation": "Pedir para mudar de mesa por causa do frio é o objetivo.",
    "tts": "¿Podemos cambiar de mesa? Esta está muy cerca de la puerta y hace mucho frío.",
-   "transcript": "¿Podemos cambiar de mesa? Esta está muy cerca de la puerta y hace mucho frío."
+   "transcript": "¿Podemos cambiar de mesa? Esta está muy cerca de la puerta y hace mucho frío.",
+   "audio": "data/media/es/es-escucha-cotidiana-q7.mp3"
   },
   {
    "id": "es-escucha-cotidiana-q8",
@@ -5117,7 +5358,8 @@
    "answer": "C",
    "explanation": "A pessoa menciona a chave da habitación 302.",
    "tts": "¿Tienes la llave de la habitación 302? La olvidé en el mostrador.",
-   "transcript": "¿Tienes la llave de la habitación 302? La olvidé en el mostrador."
+   "transcript": "¿Tienes la llave de la habitación 302? La olvidé en el mostrador.",
+   "audio": "data/media/es/es-escucha-cotidiana-q8.mp3"
   },
   {
    "id": "es-escucha-cotidiana-q9",
@@ -5134,7 +5376,8 @@
    "answer": "C",
    "explanation": "A mensagem informa sobre um atraso no metrô.",
    "tts": "El metro tiene un retraso de diez minutos por una avería técnica.",
-   "transcript": "El metro tiene un retraso de diez minutos por una avería técnica."
+   "transcript": "El metro tiene un retraso de diez minutos por una avería técnica.",
+   "audio": "data/media/es/es-escucha-cotidiana-q9.mp3"
   },
   {
    "id": "es-escucha-cotidiana-q10",
@@ -5151,7 +5394,8 @@
    "answer": "B",
    "explanation": "A pessoa pede um novo copo de água.",
    "tts": "¿Me puede traer otro vaso de agua, por favor? Este está sucio.",
-   "transcript": "¿Me puede traer otro vaso de agua, por favor? Este está sucio."
+   "transcript": "¿Me puede traer otro vaso de agua, por favor? Este está sucio.",
+   "audio": "data/media/es/es-escucha-cotidiana-q10.mp3"
   },
   {
    "id": "es-escucha-cotidiana-q11",
@@ -5168,7 +5412,8 @@
    "answer": "A",
    "explanation": "A pessoa justifica a falta com uma entrevista.",
    "tts": "Mañana no puedo ir a la clase porque tengo una entrevista de trabajo.",
-   "transcript": "Mañana no puedo ir a la clase porque tengo una entrevista de trabajo."
+   "transcript": "Mañana no puedo ir a la clase porque tengo una entrevista de trabajo.",
+   "audio": "data/media/es/es-escucha-cotidiana-q11.mp3"
   },
   {
    "id": "es-escucha-cotidiana-q12",
@@ -5185,7 +5430,8 @@
    "answer": "A",
    "explanation": "Cajero automático é o termo para caixa eletrônico.",
    "tts": "¿Sabes dónde puedo encontrar un cajero automático en esta zona?",
-   "transcript": "¿Sabes dónde puedo encontrar un cajero automático en esta zona?"
+   "transcript": "¿Sabes dónde puedo encontrar un cajero automático en esta zona?",
+   "audio": "data/media/es/es-escucha-cotidiana-q12.mp3"
   },
   {
    "id": "es-escucha-avanzada-q1",
@@ -5202,7 +5448,8 @@
    "answer": "C",
    "explanation": "O texto fala sobre o crescimento da economia nacional.",
    "tts": "Las autoridades informaron que la economía nacional creció un tres por ciento este año, superando las expectativas iniciales de los expertos.",
-   "transcript": "Las autoridades informaron que la economía nacional creció un tres por ciento este año, superando las expectativas iniciales de los expertos."
+   "transcript": "Las autoridades informaron que la economía nacional creció un tres por ciento este año, superando las expectativas iniciales de los expertos.",
+   "audio": "data/media/es/es-escucha-avanzada-q1.mp3"
   },
   {
    "id": "es-escucha-avanzada-q2",
@@ -5219,7 +5466,8 @@
    "answer": "C",
    "explanation": "A expressão 'En mi opinión' introduz um ponto de vista pessoal.",
    "tts": "En mi opinión, el transporte público debería ser gratuito para todos los estudiantes, ya que esto fomentaría la educación y reduciría el tráfico.",
-   "transcript": "En mi opinión, el transporte público debería ser gratuito para todos los estudiantes, ya que esto fomentaría la educación y reduciría el tráfico."
+   "transcript": "En mi opinión, el transporte público debería ser gratuito para todos los estudiantes, ya que esto fomentaría la educación y reduciría el tráfico.",
+   "audio": "data/media/es/es-escucha-avanzada-q2.mp3"
   },
   {
    "id": "es-escucha-avanzada-q3",
@@ -5236,7 +5484,8 @@
    "answer": "B",
    "explanation": "O compromisso é sobre a redução das emissões.",
    "tts": "Tras la reunión, los líderes internacionales se comprometieron a reducir las emisiones de carbono en un cincuenta por ciento para el año dos mil treinta.",
-   "transcript": "Tras la reunión, los líderes internacionales se comprometieron a reducir las emisiones de carbono en un cincuenta por ciento para el año dos mil treinta."
+   "transcript": "Tras la reunión, los líderes internacionales se comprometieron a reducir las emisiones de carbono en un cincuenta por ciento para el año dos mil treinta.",
+   "audio": "data/media/es/es-escucha-avanzada-q3.mp3"
   },
   {
    "id": "es-escucha-avanzada-q4",
@@ -5253,7 +5502,8 @@
    "answer": "C",
    "explanation": "O falante defende o plano como necessário para modernizar.",
    "tts": "Aunque muchos critican el nuevo plan urbanístico, creo que es necesario para modernizar nuestra ciudad y mejorar la calidad de vida.",
-   "transcript": "Aunque muchos critican el nuevo plan urbanístico, creo que es necesario para modernizar nuestra ciudad y mejorar la calidad de vida."
+   "transcript": "Aunque muchos critican el nuevo plan urbanístico, creo que es necesario para modernizar nuestra ciudad y mejorar la calidad de vida.",
+   "audio": "data/media/es/es-escucha-avanzada-q4.mp3"
   },
   {
    "id": "es-escucha-avanzada-q5",
@@ -5270,7 +5520,8 @@
    "answer": "A",
    "explanation": "A mudança refere-se aos dias e horários de abertura.",
    "tts": "El museo nacional anunció que, a partir del próximo mes, abrirá sus puertas los domingos por la tarde para atraer a más familias.",
-   "transcript": "El museo nacional anunció que, a partir del próximo mes, abrirá sus puertas los domingos por la tarde para atraer a más familias."
+   "transcript": "El museo nacional anunció que, a partir del próximo mes, abrirá sus puertas los domingos por la tarde para atraer a más familias.",
+   "audio": "data/media/es/es-escucha-avanzada-q5.mp3"
   },
   {
    "id": "es-escucha-avanzada-q6",
@@ -5287,7 +5538,8 @@
    "answer": "A",
    "explanation": "O falante recomenda a experiência pelo autoconhecimento.",
    "tts": "Sinceramente, creo que viajar solo es una experiencia que todos deberían vivir al menos una vez, pues ayuda a conocerse mejor.",
-   "transcript": "Sinceramente, creo que viajar solo es una experiencia que todos deberían vivir al menos una vez, pues ayuda a conocerse mejor."
+   "transcript": "Sinceramente, creo que viajar solo es una experiencia que todos deberían vivir al menos una vez, pues ayuda a conocerse mejor.",
+   "audio": "data/media/es/es-escucha-avanzada-q6.mp3"
   },
   {
    "id": "es-escucha-avanzada-q7",
@@ -5304,7 +5556,8 @@
    "answer": "B",
    "explanation": "O texto informa a perda da final.",
    "tts": "El equipo local perdió la final del campeonato ayer por la noche, a pesar de haber jugado mejor que su adversario durante todo el partido.",
-   "transcript": "El equipo local perdió la final del campeonato ayer por la noche, a pesar de haber jugado mejor que su adversario durante todo el partido."
+   "transcript": "El equipo local perdió la final del campeonato ayer por la noche, a pesar de haber jugado mejor que su adversario durante todo el partido.",
+   "audio": "data/media/es/es-escucha-avanzada-q7.mp3"
   },
   {
    "id": "es-escucha-avanzada-q8",
@@ -5321,7 +5574,8 @@
    "answer": "D",
    "explanation": "O falante aponta um efeito negativo da tecnologia.",
    "tts": "Considero que la tecnología ha cambiado nuestra forma de comunicarnos, pero a veces nos hace olvidar las relaciones personales reales.",
-   "transcript": "Considero que la tecnología ha cambiado nuestra forma de comunicarnos, pero a veces nos hace olvidar las relaciones personales reales."
+   "transcript": "Considero que la tecnología ha cambiado nuestra forma de comunicarnos, pero a veces nos hace olvidar las relaciones personales reales.",
+   "audio": "data/media/es/es-escucha-avanzada-q8.mp3"
   },
   {
    "id": "es-escucha-avanzada-q9",
@@ -5338,7 +5592,8 @@
    "answer": "B",
    "explanation": "A informação é sobre o fechamento para reformas.",
    "tts": "La biblioteca municipal cerrará por reformas durante los próximos dos meses, tiempo en el que los servicios se trasladarán a un edificio temporal.",
-   "transcript": "La biblioteca municipal cerrará por reformas durante los próximos dos meses, tiempo en el que los servicios se trasladarán a un edificio temporal."
+   "transcript": "La biblioteca municipal cerrará por reformas durante los próximos dos meses, tiempo en el que los servicios se trasladarán a un edificio temporal.",
+   "audio": "data/media/es/es-escucha-avanzada-q9.mp3"
   },
   {
    "id": "es-escucha-avanzada-q10",
@@ -5355,7 +5610,8 @@
    "answer": "B",
    "explanation": "O falante expressa preferência por tranquilidade no trabalho.",
    "tts": "Personalmente, prefiero trabajar en un ambiente tranquilo antes que en una oficina llena de gente, aunque sea menos colaborativo.",
-   "transcript": "Personalmente, prefiero trabajar en un ambiente tranquilo antes que en una oficina llena de gente, aunque sea menos colaborativo."
+   "transcript": "Personalmente, prefiero trabajar en un ambiente tranquilo antes que en una oficina llena de gente, aunque sea menos colaborativo.",
+   "audio": "data/media/es/es-escucha-avanzada-q10.mp3"
   },
   {
    "id": "es-escucha-avanzada-q11",
@@ -5372,7 +5628,8 @@
    "answer": "B",
    "explanation": "A previsão é de queda de temperatura.",
    "tts": "Se espera que la próxima semana las temperaturas bajen drásticamente, por lo que las autoridades recomiendan tomar precauciones con los niños y ancianos.",
-   "transcript": "Se espera que la próxima semana las temperaturas bajen drásticamente, por lo que las autoridades recomiendan tomar precauciones con los niños y ancianos."
+   "transcript": "Se espera que la próxima semana las temperaturas bajen drásticamente, por lo que las autoridades recomiendan tomar precauciones con los niños y ancianos.",
+   "audio": "data/media/es/es-escucha-avanzada-q11.mp3"
   },
   {
    "id": "es-escucha-avanzada-q12",
@@ -5389,7 +5646,392 @@
    "answer": "B",
    "explanation": "O falante coloca a leitura como fundamental.",
    "tts": "En mi criterio, la lectura es fundamental para el desarrollo intelectual, por encima de cualquier otro medio digital existente actualmente.",
-   "transcript": "En mi criterio, la lectura es fundamental para el desarrollo intelectual, por encima de cualquier otro medio digital existente actualmente."
+   "transcript": "En mi criterio, la lectura es fundamental para el desarrollo intelectual, por encima de cualquier otro medio digital existente actualmente.",
+   "audio": "data/media/es/es-escucha-avanzada-q12.mp3"
+  },
+  {
+   "id": "es-lectura-avisos-q1",
+   "type": "text",
+   "themeId": "es-lectura-avisos",
+   "skill": "es-lectura-avisos-a",
+   "passage": "Estimados vecinos: el jueves 14 no habrá agua en el edificio de nueve a doce de la mañana. Vamos a cambiar una tubería del segundo piso. Recomendamos llenar una botella la noche anterior. Disculpen las molestias. La administración.",
+   "prompt": "O que os moradores devem fazer?",
+   "options": {
+    "A": "Guardar água na noite anterior",
+    "B": "Ligar para a administração",
+    "C": "Sair do prédio até o meio-dia",
+    "D": "Trocar o cano do apartamento"
+   },
+   "answer": "A",
+   "explanation": "\"Recomendamos llenar una botella la noche anterior.\""
+  },
+  {
+   "id": "es-lectura-avisos-q2",
+   "type": "text",
+   "themeId": "es-lectura-avisos",
+   "skill": "es-lectura-avisos-b",
+   "passage": "Estimados vecinos: el jueves 14 no habrá agua en el edificio de nueve a doce de la mañana. Vamos a cambiar una tubería del segundo piso. Recomendamos llenar una botella la noche anterior. Disculpen las molestias. La administración.",
+   "prompt": "No aviso, \"molestias\" quer dizer...",
+   "options": {
+    "A": "doenças",
+    "B": "incômodos",
+    "C": "dúvidas",
+    "D": "despesas"
+   },
+   "answer": "B",
+   "explanation": "\"Disculpen las molestias\" é a fórmula para pedir desculpas pelo incômodo."
+  },
+  {
+   "id": "es-lectura-avisos-q3",
+   "type": "text",
+   "themeId": "es-lectura-avisos",
+   "skill": "es-lectura-avisos-a",
+   "passage": "Hola, Lucía. Ya estoy en la estación, pero el tren sale con media hora de retraso. No me esperes para cenar: comeré un bocadillo aquí. ¿Puedes dejar la llave debajo de la maceta? Un beso, Mamá.",
+   "prompt": "Por que a mãe vai chegar mais tarde?",
+   "options": {
+    "A": "Ela perdeu o trem",
+    "B": "Ela vai jantar com amigos",
+    "C": "Ela esqueceu a chave na estação",
+    "D": "O trem está atrasado"
+   },
+   "answer": "D",
+   "explanation": "\"El tren sale con media hora de retraso.\""
+  },
+  {
+   "id": "es-lectura-avisos-q4",
+   "type": "text",
+   "themeId": "es-lectura-avisos",
+   "skill": "es-lectura-avisos-b",
+   "passage": "Hola, Lucía. Ya estoy en la estación, pero el tren sale con media hora de retraso. No me esperes para cenar: comeré un bocadillo aquí. ¿Puedes dejar la llave debajo de la maceta? Un beso, Mamá.",
+   "prompt": "O que a mãe pede para Lucía?",
+   "options": {
+    "A": "Que prepare um lanche",
+    "B": "Que regue a planta",
+    "C": "Que a busque na estação",
+    "D": "Que deixe a chave fora de casa"
+   },
+   "answer": "D",
+   "explanation": "Ela quer entrar sozinha: a chave fica \"debajo de la maceta\", embaixo do vaso."
+  },
+  {
+   "id": "es-lectura-avisos-q5",
+   "type": "text",
+   "themeId": "es-lectura-avisos",
+   "skill": "es-lectura-avisos-a",
+   "passage": "PISCINA MUNICIPAL. Abierta todos los días, salvo los lunes. Es obligatorio ducharse antes de entrar y usar gorro. Los menores de doce años deben venir con un adulto. Entrada gratuita para mayores de sesenta y cinco.",
+   "prompt": "Quando a piscina fica fechada?",
+   "options": {
+    "A": "Às segundas-feiras",
+    "B": "Quando não há adultos",
+    "C": "Todos os dias",
+    "D": "Só aos domingos"
+   },
+   "answer": "A",
+   "explanation": "\"Salvo los lunes\" = exceto às segundas."
+  },
+  {
+   "id": "es-lectura-avisos-q6",
+   "type": "text",
+   "themeId": "es-lectura-avisos",
+   "skill": "es-lectura-avisos-b",
+   "passage": "PISCINA MUNICIPAL. Abierta todos los días, salvo los lunes. Es obligatorio ducharse antes de entrar y usar gorro. Los menores de doce años deben venir con un adulto. Entrada gratuita para mayores de sesenta y cinco.",
+   "prompt": "Um menino de dez anos pode entrar na piscina?",
+   "options": {
+    "A": "Sim, e nunca paga entrada",
+    "B": "Não, só a partir dos doze",
+    "C": "Sim, se for com um adulto",
+    "D": "Sim, sozinho e sem touca"
+   },
+   "answer": "C",
+   "explanation": "Quem tem menos de doze anos precisa ir acompanhado de um adulto."
+  },
+  {
+   "id": "es-lectura-avisos-q7",
+   "type": "text",
+   "themeId": "es-lectura-avisos",
+   "skill": "es-lectura-avisos-a",
+   "passage": "Hola, equipo: la reunión del martes se adelanta al lunes a las diez, porque la sala estará ocupada. Traed, por favor, los datos de ventas de marzo. Quien no pueda venir, que me avise antes del viernes. Gracias, Álvaro.",
+   "prompt": "O que mudou na reunião?",
+   "options": {
+    "A": "Mudou de assunto",
+    "B": "Passou para a sexta",
+    "C": "Foi cancelada",
+    "D": "Passou para um dia antes"
+   },
+   "answer": "D",
+   "explanation": "\"Se adelanta\" = foi antecipada, de terça para segunda."
+  },
+  {
+   "id": "es-lectura-avisos-q8",
+   "type": "text",
+   "themeId": "es-lectura-avisos",
+   "skill": "es-lectura-avisos-b",
+   "passage": "Hola, equipo: la reunión del martes se adelanta al lunes a las diez, porque la sala estará ocupada. Traed, por favor, los datos de ventas de marzo. Quien no pueda venir, que me avise antes del viernes. Gracias, Álvaro.",
+   "prompt": "Quem precisa escrever para Álvaro?",
+   "options": {
+    "A": "Quem não puder ir",
+    "B": "Todos os que forem",
+    "C": "Quem já tem os dados",
+    "D": "Quem cuida da sala"
+   },
+   "answer": "A",
+   "explanation": "\"Quien no pueda venir, que me avise.\""
+  },
+  {
+   "id": "es-lectura-noticias-q1",
+   "type": "text",
+   "themeId": "es-lectura-noticias",
+   "skill": "es-lectura-noticias-a",
+   "passage": "Un pueblo de montaña ha convertido su antigua escuela en un taller compartido. El edificio llevaba diez años cerrado por falta de alumnos. Ahora, carpinteros, costureras y programadores trabajan bajo el mismo techo y pagan un alquiler simbólico. A cambio, cada uno dedica dos tardes al mes a enseñar su oficio a los vecinos. La alcaldesa asegura que tres familias ya se han mudado al pueblo.",
+   "prompt": "O que os profissionais dão em troca do aluguel barato?",
+   "options": {
+    "A": "Produtos para a prefeitura",
+    "B": "Aulas para os moradores",
+    "C": "Reformas na antiga escola",
+    "D": "Dinheiro para as famílias"
+   },
+   "answer": "B",
+   "explanation": "\"Cada uno dedica dos tardes al mes a enseñar su oficio a los vecinos.\""
+  },
+  {
+   "id": "es-lectura-noticias-q2",
+   "type": "text",
+   "themeId": "es-lectura-noticias",
+   "skill": "es-lectura-noticias-b",
+   "passage": "Un pueblo de montaña ha convertido su antigua escuela en un taller compartido. El edificio llevaba diez años cerrado por falta de alumnos. Ahora, carpinteros, costureras y programadores trabajan bajo el mismo techo y pagan un alquiler simbólico. A cambio, cada uno dedica dos tardes al mes a enseñar su oficio a los vecinos. La alcaldesa asegura que tres familias ya se han mudado al pueblo.",
+   "prompt": "No texto, \"oficio\" significa...",
+   "options": {
+    "A": "escritório",
+    "B": "horário",
+    "C": "profissão",
+    "D": "documento"
+   },
+   "answer": "C",
+   "explanation": "Oficio é a profissão ou o trabalho manual que cada um sabe fazer."
+  },
+  {
+   "id": "es-lectura-noticias-q3",
+   "type": "text",
+   "themeId": "es-lectura-noticias",
+   "skill": "es-lectura-noticias-a",
+   "passage": "Desde esta semana, los autobuses de la ciudad aceptan bicicletas fuera de las horas punta. La medida responde a una petición de los ciclistas de los barrios altos, que bajan al centro sin problemas, pero sufren para volver a casa. Cada autobús puede llevar dos bicicletas. Si el vehículo va lleno, el conductor puede negarse a dejarlas subir.",
+   "prompt": "Por que os ciclistas pediram a medida?",
+   "options": {
+    "A": "As bicicletas eram roubadas",
+    "B": "O centro não tem ciclovias",
+    "C": "O ônibus é mais barato à noite",
+    "D": "A volta para casa é uma subida difícil"
+   },
+   "answer": "D",
+   "explanation": "Eles descem bem ao centro, mas \"sufren para volver a casa\", nos bairros altos."
+  },
+  {
+   "id": "es-lectura-noticias-q4",
+   "type": "text",
+   "themeId": "es-lectura-noticias",
+   "skill": "es-lectura-noticias-b",
+   "passage": "Desde esta semana, los autobuses de la ciudad aceptan bicicletas fuera de las horas punta. La medida responde a una petición de los ciclistas de los barrios altos, que bajan al centro sin problemas, pero sufren para volver a casa. Cada autobús puede llevar dos bicicletas. Si el vehículo va lleno, el conductor puede negarse a dejarlas subir.",
+   "prompt": "\"Horas punta\" são os horários em que...",
+   "options": {
+    "A": "há mais trânsito e passageiros",
+    "B": "começa o último turno",
+    "C": "a passagem é gratuita",
+    "D": "os ônibus não circulam"
+   },
+   "answer": "A",
+   "explanation": "Hora punta é o horário de pico, por isso as bicicletas só entram fora dele."
+  },
+  {
+   "id": "es-lectura-noticias-q5",
+   "type": "text",
+   "themeId": "es-lectura-noticias",
+   "skill": "es-lectura-noticias-a",
+   "passage": "Un grupo de estudiantes ha creado una aplicación que avisa cuando un alimento de la nevera está a punto de caducar. El usuario fotografía el producto y el programa le propone una receta para aprovecharlo. Los autores reconocen que todavía falla con los envases transparentes. Aun así, el proyecto ha ganado el premio de la feria de ciencias y se podrá descargar gratis en otoño.",
+   "prompt": "Para que serve o aplicativo?",
+   "options": {
+    "A": "Comparar preços de alimentos",
+    "B": "Evitar que a comida vá para o lixo",
+    "C": "Vender receitas prontas",
+    "D": "Ensinar a tirar boas fotos"
+   },
+   "answer": "B",
+   "explanation": "Ele avisa antes do vencimento e sugere uma receita \"para aprovecharlo\"."
+  },
+  {
+   "id": "es-lectura-noticias-q6",
+   "type": "text",
+   "themeId": "es-lectura-noticias",
+   "skill": "es-lectura-noticias-b",
+   "passage": "Un grupo de estudiantes ha creado una aplicación que avisa cuando un alimento de la nevera está a punto de caducar. El usuario fotografía el producto y el programa le propone una receta para aprovecharlo. Los autores reconocen que todavía falla con los envases transparentes. Aun así, el proyecto ha ganado el premio de la feria de ciencias y se podrá descargar gratis en otoño.",
+   "prompt": "O que se entende por \"aun así\" no texto?",
+   "options": {
+    "A": "Por causa da falha, o projeto perdeu",
+    "B": "Mesmo com a falha, o projeto venceu",
+    "C": "O prêmio veio antes da falha",
+    "D": "A falha já foi corrigida"
+   },
+   "answer": "B",
+   "explanation": "\"Aun así\" indica concessão: há um defeito, mas ele não impediu o prêmio."
+  },
+  {
+   "id": "es-lectura-noticias-q7",
+   "type": "text",
+   "themeId": "es-lectura-noticias",
+   "skill": "es-lectura-noticias-a",
+   "passage": "El museo de la ciudad abrirá por primera vez de noche. Los viernes de junio, el público podrá recorrer las salas con una linterna y escuchar historias contadas por los propios vigilantes. La directora explica que ellos conocen los cuadros mejor que nadie, porque pasan ocho horas al día a su lado. Las entradas para la primera noche se agotaron en veinte minutos.",
+   "prompt": "Quem vai contar as histórias aos visitantes?",
+   "options": {
+    "A": "Os pintores dos quadros",
+    "B": "Guias vindos de fora",
+    "C": "Os seguranças do museu",
+    "D": "A diretora do museu"
+   },
+   "answer": "C",
+   "explanation": "\"Historias contadas por los propios vigilantes.\""
+  },
+  {
+   "id": "es-lectura-noticias-q8",
+   "type": "text",
+   "themeId": "es-lectura-noticias",
+   "skill": "es-lectura-noticias-b",
+   "passage": "El museo de la ciudad abrirá por primera vez de noche. Los viernes de junio, el público podrá recorrer las salas con una linterna y escuchar historias contadas por los propios vigilantes. La directora explica que ellos conocen los cuadros mejor que nadie, porque pasan ocho horas al día a su lado. Las entradas para la primera noche se agotaron en veinte minutos.",
+   "prompt": "O que mostra que a ideia agradou ao público?",
+   "options": {
+    "A": "Os ingressos acabaram muito rápido",
+    "B": "As lanternas foram um presente",
+    "C": "O museu abre todas as noites",
+    "D": "Os vigias trabalham oito horas"
+   },
+   "answer": "A",
+   "explanation": "\"Se agotaron en veinte minutos\" = esgotaram em vinte minutos."
+  },
+  {
+   "id": "es-lectura-opinion-q1",
+   "type": "text",
+   "themeId": "es-lectura-opinion",
+   "skill": "es-lectura-opinion-a",
+   "passage": "Nos dicen que la tecnología nos ahorra tiempo, y es verdad: ya no hacemos cola en el banco ni buscamos una calle en un mapa de papel. Lo curioso es que nadie parece tener más tiempo que antes. Cada minuto ganado se llena enseguida con otra tarea, otra pantalla, otro aviso. Quizá el problema no sean las máquinas, sino nuestra incapacidad de dejar un hueco vacío. Hemos olvidado que aburrirse también es una forma de descansar y, a veces, el comienzo de una buena idea.",
+   "prompt": "Qual é a tese do autor?",
+   "options": {
+    "A": "As máquinas não poupam tempo algum",
+    "B": "Não sabemos deixar tempo livre de verdade",
+    "C": "Os bancos deveriam ter mais filas",
+    "D": "O tédio é a causa do cansaço atual"
+   },
+   "answer": "B",
+   "explanation": "O problema está em \"nuestra incapacidad de dejar un hueco vacío\", e não nas máquinas."
+  },
+  {
+   "id": "es-lectura-opinion-q2",
+   "type": "text",
+   "themeId": "es-lectura-opinion",
+   "skill": "es-lectura-opinion-b",
+   "passage": "Nos dicen que la tecnología nos ahorra tiempo, y es verdad: ya no hacemos cola en el banco ni buscamos una calle en un mapa de papel. Lo curioso es que nadie parece tener más tiempo que antes. Cada minuto ganado se llena enseguida con otra tarea, otra pantalla, otro aviso. Quizá el problema no sean las máquinas, sino nuestra incapacidad de dejar un hueco vacío. Hemos olvidado que aburrirse también es una forma de descansar y, a veces, el comienzo de una buena idea.",
+   "prompt": "Com \"aburrirse también es una forma de descansar\", o autor...",
+   "options": {
+    "A": "recomenda dormir mais cedo",
+    "B": "dá um valor positivo ao tédio",
+    "C": "critica quem descansa demais",
+    "D": "mostra que está entediado"
+   },
+   "answer": "B",
+   "explanation": "Ele liga o tédio ao descanso e ao começo de uma boa ideia."
+  },
+  {
+   "id": "es-lectura-opinion-q3",
+   "type": "text",
+   "themeId": "es-lectura-opinion",
+   "skill": "es-lectura-opinion-a",
+   "passage": "Mi abuelo guardaba en el garaje una caja con la etiqueta \"Cuerdas demasiado cortas para servir de algo\". De niño me reía: ¿para qué conservar lo inútil? Cuando murió, tuvimos que vaciar la casa y abrí la caja. Dentro había, en efecto, trozos de cuerda, ninguno más largo que mi mano. Atado a uno de ellos encontré un papel: \"Para que mi nieto pregunte\". Aquella tarde no tiré nada.",
+   "prompt": "Para que o avô guardava a caixa?",
+   "options": {
+    "A": "Para esconder dinheiro da família",
+    "B": "Para vender as cordas mais tarde",
+    "C": "Para despertar a curiosidade do neto",
+    "D": "Para consertar coisas na garagem"
+   },
+   "answer": "C",
+   "explanation": "O bilhete revela a intenção: \"Para que mi nieto pregunte\"."
+  },
+  {
+   "id": "es-lectura-opinion-q4",
+   "type": "text",
+   "themeId": "es-lectura-opinion",
+   "skill": "es-lectura-opinion-b",
+   "passage": "Mi abuelo guardaba en el garaje una caja con la etiqueta \"Cuerdas demasiado cortas para servir de algo\". De niño me reía: ¿para qué conservar lo inútil? Cuando murió, tuvimos que vaciar la casa y abrí la caja. Dentro había, en efecto, trozos de cuerda, ninguno más largo que mi mano. Atado a uno de ellos encontré un papel: \"Para que mi nieto pregunte\". Aquella tarde no tiré nada.",
+   "prompt": "A frase final sugere que o narrador...",
+   "options": {
+    "A": "passou a dar valor ao que parecia inútil",
+    "B": "encontrou um uso para as cordas",
+    "C": "não teve tempo de esvaziar a casa",
+    "D": "ficou irritado com a brincadeira"
+   },
+   "answer": "A",
+   "explanation": "Antes ele ria do que era inútil; depois do bilhete, não jogou nada fora."
+  },
+  {
+   "id": "es-lectura-opinion-q5",
+   "type": "text",
+   "themeId": "es-lectura-opinion",
+   "skill": "es-lectura-opinion-a",
+   "passage": "Cada verano, mi ciudad se vende como un paraíso. En los folletos, las calles aparecen limpias, blancas y, sobre todo, vacías. Quien vive aquí sabe que esa foto se toma a las seis de la mañana. A las once ya no cabe un alfiler, el pan cuesta el doble y mi vecina, que nació en esta plaza, busca piso en las afueras. No estoy en contra de los visitantes: yo también viajo. Solo pregunto qué quedará por visitar cuando ya no viva nadie en el decorado.",
+   "prompt": "O que preocupa o autor?",
+   "options": {
+    "A": "Que os folhetos tenham fotos ruins",
+    "B": "Que os moradores acabem indo embora",
+    "C": "Que a praça seja reformada",
+    "D": "Que faltem turistas no verão"
+   },
+   "answer": "B",
+   "explanation": "A vizinha já procura casa fora, e ele imagina a cidade sem \"nadie en el decorado\"."
+  },
+  {
+   "id": "es-lectura-opinion-q6",
+   "type": "text",
+   "themeId": "es-lectura-opinion",
+   "skill": "es-lectura-opinion-b",
+   "passage": "Cada verano, mi ciudad se vende como un paraíso. En los folletos, las calles aparecen limpias, blancas y, sobre todo, vacías. Quien vive aquí sabe que esa foto se toma a las seis de la mañana. A las once ya no cabe un alfiler, el pan cuesta el doble y mi vecina, que nació en esta plaza, busca piso en las afueras. No estoy en contra de los visitantes: yo también viajo. Solo pregunto qué quedará por visitar cuando ya no viva nadie en el decorado.",
+   "prompt": "Ao chamar a cidade de \"decorado\", o autor sugere que ela...",
+   "options": {
+    "A": "está mais bonita do que antes",
+    "B": "serve para gravar filmes",
+    "C": "vira um cenário, sem vida real",
+    "D": "foi pintada para o verão"
+   },
+   "answer": "C",
+   "explanation": "Decorado = cenário. A imagem critica uma cidade feita só para ser vista."
+  },
+  {
+   "id": "es-lectura-opinion-q7",
+   "type": "text",
+   "themeId": "es-lectura-opinion",
+   "skill": "es-lectura-opinion-a",
+   "passage": "Se suele decir que los jóvenes ya no leen. Basta subir a un autobús para dudarlo: leen mensajes, subtítulos, letras de canciones, discusiones interminables. Lo que ha cambiado no es la cantidad, sino la paciencia. Un texto largo exige quedarse, y quedarse se ha vuelto difícil para todos, también para los adultos que se quejan mientras miran el móvil. Antes de culpar a una generación, convendría preguntarse quién le enseñó a tener tanta prisa.",
+   "prompt": "Segundo o autor, o que mudou na leitura?",
+   "options": {
+    "A": "A quantidade do que se lê",
+    "B": "O gosto por letras de música",
+    "C": "O preço dos livros impressos",
+    "D": "A paciência para textos longos"
+   },
+   "answer": "D",
+   "explanation": "\"Lo que ha cambiado no es la cantidad, sino la paciencia.\""
+  },
+  {
+   "id": "es-lectura-opinion-q8",
+   "type": "text",
+   "themeId": "es-lectura-opinion",
+   "skill": "es-lectura-opinion-b",
+   "passage": "Se suele decir que los jóvenes ya no leen. Basta subir a un autobús para dudarlo: leen mensajes, subtítulos, letras de canciones, discusiones interminables. Lo que ha cambiado no es la cantidad, sino la paciencia. Un texto largo exige quedarse, y quedarse se ha vuelto difícil para todos, también para los adultos que se quejan mientras miran el móvil. Antes de culpar a una generación, convendría preguntarse quién le enseñó a tener tanta prisa.",
+   "prompt": "A última frase insinua que...",
+   "options": {
+    "A": "os adultos também são responsáveis",
+    "B": "os jovens leem mais rápido",
+    "C": "a escola deveria proibir o celular",
+    "D": "a pressa ajuda a ler melhor"
+   },
+   "answer": "A",
+   "explanation": "Ao perguntar \"quién le enseñó\", ele devolve parte da culpa aos adultos."
   }
  ],
  "skills": [
@@ -5728,6 +6370,42 @@
    "themeId": "es-escucha-avanzada",
    "name": "Opiniões e relatos",
    "tip": "Tente distinguir fatos de opiniões pessoais dos falantes."
+  },
+  {
+   "id": "es-lectura-avisos-a",
+   "themeId": "es-lectura-avisos",
+   "name": "Ideia central e detalhe",
+   "tip": "Procure quem fala, para quem e o que muda: dia, hora e lugar."
+  },
+  {
+   "id": "es-lectura-avisos-b",
+   "themeId": "es-lectura-avisos",
+   "name": "Inferência e vocabulário",
+   "tip": "Palavras pequenas mudam tudo: salvo, solo, ya, todavía."
+  },
+  {
+   "id": "es-lectura-noticias-a",
+   "themeId": "es-lectura-noticias",
+   "name": "Ideia central e detalhe",
+   "tip": "O primeiro período costuma responder o quê, quem e onde."
+  },
+  {
+   "id": "es-lectura-noticias-b",
+   "themeId": "es-lectura-noticias",
+   "name": "Inferência e vocabulário",
+   "tip": "Repare nos conectores: por eso, en cambio, aunque, mientras."
+  },
+  {
+   "id": "es-lectura-opinion-a",
+   "themeId": "es-lectura-opinion",
+   "name": "Ideia central e detalhe",
+   "tip": "Separe o que o autor defende do que ele só cita para discordar."
+  },
+  {
+   "id": "es-lectura-opinion-b",
+   "themeId": "es-lectura-opinion",
+   "name": "Inferência e vocabulário",
+   "tip": "Ironia, imagem e tom: pergunte por que o autor escolheu aquela palavra."
   }
  ],
  "groups": [

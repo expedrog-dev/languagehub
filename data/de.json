@@ -262,6 +262,16 @@
    "accent": "#F5814A"
   },
   {
+   "id": "de-lesen-nachrichten",
+   "name": "Mitteilungen und Schilder",
+   "summary": "Avisos, placas, mensagens de celular e e-mails curtos.",
+   "kind": "grammar",
+   "group": "leitura",
+   "level": "A2",
+   "icon": "bubble",
+   "accent": "#3FA7A0"
+  },
+  {
    "id": "de-lesen",
    "name": "Leseverstehen",
    "summary": "Textos curtos: ideia central, detalhe, inferência e referência.",
@@ -270,6 +280,26 @@
    "level": "B1",
    "icon": "book",
    "accent": "#8E6BD6"
+  },
+  {
+   "id": "de-lesen-zeitung",
+   "name": "Kurze Zeitungstexte",
+   "summary": "Notícias curtas sobre cidade, meio ambiente, tecnologia e cultura.",
+   "kind": "grammar",
+   "group": "leitura",
+   "level": "B1",
+   "icon": "history",
+   "accent": "#4A9BD9"
+  },
+  {
+   "id": "de-lesen-meinung",
+   "name": "Meinung und Erzählung",
+   "summary": "Artigos de opinião, crônicas e pequenos contos, com inferência e ironia.",
+   "kind": "grammar",
+   "group": "leitura",
+   "level": "B2",
+   "icon": "quote",
+   "accent": "#B565C4"
   },
   {
    "id": "de-hoeren",
@@ -1892,6 +1922,209 @@
    "front": "O que fazer ao encontrar uma palavra desconhecida?",
    "back": "Tentar deduzir pelo contexto (Não pare a leitura imediatamente)",
    "skill": "de-lesen-a"
+  },
+  {
+   "id": "de-lesen-nachrichten-c1",
+   "themeId": "de-lesen-nachrichten",
+   "front": "O que significa \"der Stau\"?",
+   "back": "o congestionamento",
+   "typeAnswer": [
+    "congestionamento",
+    "engarrafamento",
+    "trânsito"
+   ],
+   "skill": "de-lesen-nachrichten-b"
+  },
+  {
+   "id": "de-lesen-nachrichten-c2",
+   "themeId": "de-lesen-nachrichten",
+   "front": "O que significa \"absagen\"?",
+   "back": "cancelar, desmarcar",
+   "typeAnswer": [
+    "cancelar",
+    "desmarcar"
+   ],
+   "skill": "de-lesen-nachrichten-b"
+  },
+  {
+   "id": "de-lesen-nachrichten-c3",
+   "themeId": "de-lesen-nachrichten",
+   "front": "O que significa \"außer Freitag\"?",
+   "back": "exceto sexta-feira",
+   "typeAnswer": [
+    "exceto sexta",
+    "menos sexta",
+    "exceto sexta-feira"
+   ],
+   "skill": "de-lesen-nachrichten-b"
+  },
+  {
+   "id": "de-lesen-nachrichten-c4",
+   "themeId": "de-lesen-nachrichten",
+   "front": "O que significa \"vorbeikommen\"?",
+   "back": "dar uma passada, aparecer",
+   "typeAnswer": [
+    "dar uma passada",
+    "passar",
+    "aparecer"
+   ],
+   "skill": "de-lesen-nachrichten-b"
+  },
+  {
+   "id": "de-lesen-nachrichten-c5",
+   "themeId": "de-lesen-nachrichten",
+   "front": "O que significa \"abholen\"?",
+   "back": "buscar, retirar",
+   "typeAnswer": [
+    "buscar",
+    "retirar",
+    "pegar"
+   ],
+   "skill": "de-lesen-nachrichten-b"
+  },
+  {
+   "id": "de-lesen-nachrichten-c6",
+   "themeId": "de-lesen-nachrichten",
+   "front": "O que significa \"geschlossen\"?",
+   "back": "fechado",
+   "typeAnswer": [
+    "fechado"
+   ],
+   "skill": "de-lesen-nachrichten-b"
+  },
+  {
+   "id": "de-lesen-zeitung-c1",
+   "themeId": "de-lesen-zeitung",
+   "front": "O que significa \"trotzdem\"?",
+   "back": "mesmo assim",
+   "typeAnswer": [
+    "mesmo assim",
+    "apesar disso",
+    "ainda assim"
+   ],
+   "skill": "de-lesen-zeitung-b"
+  },
+  {
+   "id": "de-lesen-zeitung-c2",
+   "themeId": "de-lesen-zeitung",
+   "front": "O que significa \"obwohl\"?",
+   "back": "embora",
+   "typeAnswer": [
+    "embora",
+    "apesar de",
+    "ainda que"
+   ],
+   "skill": "de-lesen-zeitung-b"
+  },
+  {
+   "id": "de-lesen-zeitung-c3",
+   "themeId": "de-lesen-zeitung",
+   "front": "O que significa \"deshalb\"?",
+   "back": "por isso",
+   "typeAnswer": [
+    "por isso"
+   ],
+   "skill": "de-lesen-zeitung-b"
+  },
+  {
+   "id": "de-lesen-zeitung-c4",
+   "themeId": "de-lesen-zeitung",
+   "front": "O que significa \"kostenlos\"?",
+   "back": "grátis",
+   "typeAnswer": [
+    "grátis",
+    "gratuito",
+    "de graça"
+   ],
+   "skill": "de-lesen-zeitung-b"
+  },
+  {
+   "id": "de-lesen-zeitung-c5",
+   "themeId": "de-lesen-zeitung",
+   "front": "O que significa \"abwechselnd\"?",
+   "back": "alternadamente, em revezamento",
+   "typeAnswer": [
+    "alternadamente",
+    "em revezamento",
+    "revezando"
+   ],
+   "skill": "de-lesen-zeitung-b"
+  },
+  {
+   "id": "de-lesen-zeitung-c6",
+   "themeId": "de-lesen-zeitung",
+   "front": "O que significa \"die Freiwilligen\"?",
+   "back": "os voluntários",
+   "typeAnswer": [
+    "voluntários",
+    "os voluntários"
+   ],
+   "skill": "de-lesen-zeitung-b"
+  },
+  {
+   "id": "de-lesen-meinung-c1",
+   "themeId": "de-lesen-meinung",
+   "front": "O que significa \"entsorgen\"?",
+   "back": "descartar",
+   "typeAnswer": [
+    "descartar",
+    "jogar fora"
+   ],
+   "skill": "de-lesen-meinung-b"
+  },
+  {
+   "id": "de-lesen-meinung-c2",
+   "themeId": "de-lesen-meinung",
+   "front": "O que significa \"der Feierabend\"?",
+   "back": "o fim do expediente",
+   "typeAnswer": [
+    "fim do expediente"
+   ],
+   "skill": "de-lesen-meinung-b"
+  },
+  {
+   "id": "de-lesen-meinung-c3",
+   "themeId": "de-lesen-meinung",
+   "front": "O que significa \"lästig\"?",
+   "back": "incômodo, chato",
+   "typeAnswer": [
+    "chato",
+    "incômodo"
+   ],
+   "skill": "de-lesen-meinung-b"
+  },
+  {
+   "id": "de-lesen-meinung-c4",
+   "themeId": "de-lesen-meinung",
+   "front": "O que significa \"die Langeweile\"?",
+   "back": "o tédio",
+   "typeAnswer": [
+    "tédio"
+   ],
+   "skill": "de-lesen-meinung-b"
+  },
+  {
+   "id": "de-lesen-meinung-c5",
+   "themeId": "de-lesen-meinung",
+   "front": "O que significa \"jedoch\"?",
+   "back": "porém, no entanto",
+   "typeAnswer": [
+    "porém",
+    "no entanto",
+    "contudo",
+    "todavia"
+   ],
+   "skill": "de-lesen-meinung-b"
+  },
+  {
+   "id": "de-lesen-meinung-c6",
+   "themeId": "de-lesen-meinung",
+   "front": "O que significa \"wegwerfen\"?",
+   "back": "jogar fora",
+   "typeAnswer": [
+    "jogar fora"
+   ],
+   "skill": "de-lesen-meinung-b"
   }
  ],
  "quizzes": [
@@ -5020,7 +5253,7 @@
    "type": "text",
    "themeId": "de-lesen",
    "skill": "de-lesen-a",
-   "prompt": "\"In Berlin gibt es viele historische Sehenswürdigkeiten. Touristen aus der ganzen Welt besuchen das Brandenburger Tor und die Museumsinsel. Die Stadt ist auch für ihr modernes Nachtleben bekannt. Man kann dort gut essen und einkaufen. Berlin ist immer eine Reise wert, egal ob im Sommer oder im Winter.\"\n\nQual é o foco principal do texto?",
+   "prompt": "Qual é o foco principal do texto?",
    "options": {
     "A": "O custo de vida em Berlim",
     "B": "A história política da Alemanha",
@@ -5028,14 +5261,15 @@
     "D": "O clima de Berlim no inverno"
    },
    "answer": "C",
-   "explanation": "O texto descreve pontos turísticos e atividades para visitantes em Berlim."
+   "explanation": "O texto descreve pontos turísticos e atividades para visitantes em Berlim.",
+   "passage": "In Berlin gibt es viele historische Sehenswürdigkeiten. Touristen aus der ganzen Welt besuchen das Brandenburger Tor und die Museumsinsel. Die Stadt ist auch für ihr modernes Nachtleben bekannt. Man kann dort gut essen und einkaufen. Berlin ist immer eine Reise wert, egal ob im Sommer oder im Winter."
   },
   {
    "id": "de-lesen-q2",
    "type": "text",
    "themeId": "de-lesen",
    "skill": "de-lesen-a",
-   "prompt": "\"Viele Menschen arbeiten heute im Homeoffice. Das spart Zeit, weil man nicht pendeln muss. Man kann flexibler arbeiten und hat mehr Zeit für die Familie. Aber es gibt auch Nachteile: Der Kontakt zu Kollegen fehlt oft und die Grenze zwischen Arbeit und Privatleben verschwindet manchmal.\"\n\nSegundo o texto, qual é uma desvantagem do home office?",
+   "prompt": "Segundo o texto, qual é uma desvantagem do home office?",
    "options": {
     "A": "A falta de contato com colegas",
     "B": "A flexibilidade de horários",
@@ -5043,14 +5277,15 @@
     "D": "Ter mais tempo para a família"
    },
    "answer": "A",
-   "explanation": "O texto cita explicitamente a falta de contato com colegas como um ponto negativo."
+   "explanation": "O texto cita explicitamente a falta de contato com colegas como um ponto negativo.",
+   "passage": "Viele Menschen arbeiten heute im Homeoffice. Das spart Zeit, weil man nicht pendeln muss. Man kann flexibler arbeiten und hat mehr Zeit für die Familie. Aber es gibt auch Nachteile: Der Kontakt zu Kollegen fehlt oft und die Grenze zwischen Arbeit und Privatleben verschwindet manchmal."
   },
   {
    "id": "de-lesen-q3",
    "type": "text",
    "themeId": "de-lesen",
    "skill": "de-lesen-a",
-   "prompt": "\"Obst und Gemüse sind wichtig für eine gesunde Ernährung. Man sollte mindestens fünf Portionen am Tag essen. Äpfel und Bananen sind sehr beliebt, aber auch Brokkoli und Tomaten enthalten viele Vitamine. Wer gesund bleiben möchte, sollte wenig Zucker und Fett essen und viel Wasser trinken.\"\n\nO que o texto recomenda para quem quer ser saudável?",
+   "prompt": "O que o texto recomenda para quem quer ser saudável?",
    "options": {
     "A": "Comer apenas frutas e vegetais",
     "B": "Beber sucos em vez de água",
@@ -5058,14 +5293,15 @@
     "D": "Comer pouca gordura e açúcar"
    },
    "answer": "D",
-   "explanation": "A recomendação final é ingerir pouco açúcar e gordura."
+   "explanation": "A recomendação final é ingerir pouco açúcar e gordura.",
+   "passage": "Obst und Gemüse sind wichtig für eine gesunde Ernährung. Man sollte mindestens fünf Portionen am Tag essen. Äpfel und Bananen sind sehr beliebt, aber auch Brokkoli und Tomaten enthalten viele Vitamine. Wer gesund bleiben möchte, sollte wenig Zucker und Fett essen und viel Wasser trinken."
   },
   {
    "id": "de-lesen-q4",
    "type": "text",
    "themeId": "de-lesen",
    "skill": "de-lesen-a",
-   "prompt": "\"Gestern gab es ein schweres Gewitter im Süden von Deutschland. Es hat den ganzen Tag geregnet und der Wind war sehr stark. Viele Züge konnten nicht fahren. Heute ist das Wetter wieder besser, die Sonne scheint und es ist warm. Am Wochenende soll es so bleiben.\"\n\nComo estava o tempo ontem no sul da Alemanha?",
+   "prompt": "Como estava o tempo ontem no sul da Alemanha?",
    "options": {
     "A": "Ensolarado e muito quente",
     "B": "Chuvoso e com ventos fortes",
@@ -5073,14 +5309,15 @@
     "D": "Nevando e com pouco vento"
    },
    "answer": "B",
-   "explanation": "O texto menciona chuva o dia todo e vento forte devido a um temporal."
+   "explanation": "O texto menciona chuva o dia todo e vento forte devido a um temporal.",
+   "passage": "Gestern gab es ein schweres Gewitter im Süden von Deutschland. Es hat den ganzen Tag geregnet und der Wind war sehr stark. Viele Züge konnten nicht fahren. Heute ist das Wetter wieder besser, die Sonne scheint und es ist warm. Am Wochenende soll es so bleiben."
   },
   {
    "id": "de-lesen-q5",
    "type": "text",
    "themeId": "de-lesen",
    "skill": "de-lesen-b",
-   "prompt": "No texto anterior, o que significa 'Gewitter'?",
+   "prompt": "O que significa \"Gewitter\"?",
    "options": {
     "A": "Calor",
     "B": "Arco-íris",
@@ -5088,14 +5325,15 @@
     "D": "Geada"
    },
    "answer": "C",
-   "explanation": "Gewitter refere-se a uma tempestade com raios e trovões."
+   "explanation": "Gewitter refere-se a uma tempestade com raios e trovões.",
+   "passage": "Gestern gab es ein schweres Gewitter im Süden von Deutschland. Es hat den ganzen Tag geregnet und der Wind war sehr stark. Viele Züge konnten nicht fahren. Heute ist das Wetter wieder besser, die Sonne scheint und es ist warm. Am Wochenende soll es so bleiben."
   },
   {
    "id": "de-lesen-q6",
    "type": "text",
    "themeId": "de-lesen",
    "skill": "de-lesen-b",
-   "prompt": "No texto sobre home office, o que significa o verbo 'pendeln'?",
+   "prompt": "O que significa o verbo \"pendeln\"?",
    "options": {
     "A": "Dormir durante o dia",
     "B": "Pousar um avião",
@@ -5103,14 +5341,15 @@
     "D": "Organizar documentos"
    },
    "answer": "C",
-   "explanation": "Pendeln descreve o movimento pendular de quem mora longe do trabalho."
+   "explanation": "Pendeln descreve o movimento pendular de quem mora longe do trabalho.",
+   "passage": "Viele Menschen arbeiten heute im Homeoffice. Das spart Zeit, weil man nicht pendeln muss. Man kann flexibler arbeiten und hat mehr Zeit für die Familie. Aber es gibt auch Nachteile: Der Kontakt zu Kollegen fehlt oft und die Grenze zwischen Arbeit und Privatleben verschwindet manchmal."
   },
   {
    "id": "de-lesen-q7",
    "type": "text",
    "themeId": "de-lesen",
    "skill": "de-lesen-b",
-   "prompt": "No texto sobre Berlim, a expressão 'immer eine Reise wert' significa:",
+   "prompt": "A expressão \"immer eine Reise wert\" significa:",
    "options": {
     "A": "Sempre é proibido viajar",
     "B": "Sempre custa caro viajar",
@@ -5118,14 +5357,15 @@
     "D": "Sempre é difícil viajar"
    },
    "answer": "C",
-   "explanation": "Significa que o destino sempre justifica o investimento da viagem."
+   "explanation": "Significa que o destino sempre justifica o investimento da viagem.",
+   "passage": "In Berlin gibt es viele historische Sehenswürdigkeiten. Touristen aus der ganzen Welt besuchen das Brandenburger Tor und die Museumsinsel. Die Stadt ist auch für ihr modernes Nachtleben bekannt. Man kann dort gut essen und einkaufen. Berlin ist immer eine Reise wert, egal ob im Sommer oder im Winter."
   },
   {
    "id": "de-lesen-q8",
    "type": "text",
    "themeId": "de-lesen",
    "skill": "de-lesen-b",
-   "prompt": "Qual o significado de 'Portionen' no texto sobre alimentação?",
+   "prompt": "O que significa \"Portionen\"?",
    "options": {
     "A": "Pacotes",
     "B": "Pratos",
@@ -5133,7 +5373,8 @@
     "D": "Pedaços"
    },
    "answer": "C",
-   "explanation": "Portionen refere-se à quantidade de alimento recomendada."
+   "explanation": "Portionen refere-se à quantidade de alimento recomendada.",
+   "passage": "Obst und Gemüse sind wichtig für eine gesunde Ernährung. Man sollte mindestens fünf Portionen am Tag essen. Äpfel und Bananen sind sehr beliebt, aber auch Brokkoli und Tomaten enthalten viele Vitamine. Wer gesund bleiben möchte, sollte wenig Zucker und Fett essen und viel Wasser trinken."
   },
   {
    "id": "de-hoeren-q1",
@@ -5150,7 +5391,8 @@
    "answer": "B",
    "explanation": "O áudio informa claramente 'fünfzehn Uhr dreißig' (15:30).",
    "tts": "Entschuldigung, wissen Sie, wann der nächste Bus nach Hamburg fährt? Ja, der Bus fährt um fünfzehn Uhr dreißig von Bahnsteig vier ab. Vielen Dank.",
-   "transcript": "Entschuldigung, wissen Sie, wann der nächste Bus nach Hamburg fährt? Ja, der Bus fährt um fünfzehn Uhr dreißig von Bahnsteig vier ab. Vielen Dank."
+   "transcript": "Entschuldigung, wissen Sie, wann der nächste Bus nach Hamburg fährt? Ja, der Bus fährt um fünfzehn Uhr dreißig von Bahnsteig vier ab. Vielen Dank.",
+   "audio": "data/media/de/de-hoeren-q1.mp3"
   },
   {
    "id": "de-hoeren-q2",
@@ -5167,7 +5409,8 @@
    "answer": "C",
    "explanation": "A vendedora diz que o total é 'sechs Euro achtzig'.",
    "tts": "Guten Tag. Ich hätte gern zwei Kilo Äpfel und ein Pfund Tomaten. Das macht zusammen sechs Euro achtzig. Hier sind zehn Euro. Und drei Euro zwanzig zurück.",
-   "transcript": "Guten Tag. Ich hätte gern zwei Kilo Äpfel und ein Pfund Tomaten. Das macht zusammen sechs Euro achtzig. Hier sind zehn Euro. Und drei Euro zwanzig zurück."
+   "transcript": "Guten Tag. Ich hätte gern zwei Kilo Äpfel und ein Pfund Tomaten. Das macht zusammen sechs Euro achtzig. Hier sind zehn Euro. Und drei Euro zwanzig zurück.",
+   "audio": "data/media/de/de-hoeren-q2.mp3"
   },
   {
    "id": "de-hoeren-q3",
@@ -5184,7 +5427,8 @@
    "answer": "C",
    "explanation": "O falante diz 'Ich feiere meinen Geburtstag' (comemoro meu aniversário).",
    "tts": "Hallo Lukas, hast du am Samstag Zeit? Ich feiere meinen Geburtstag. Wir fangen um achtzehn Uhr an. Es gibt Pizza und Musik. Kommst du?",
-   "transcript": "Hallo Lukas, hast du am Samstag Zeit? Ich feiere meinen Geburtstag. Wir fangen um achtzehn Uhr an. Es gibt Pizza und Musik. Kommst du?"
+   "transcript": "Hallo Lukas, hast du am Samstag Zeit? Ich feiere meinen Geburtstag. Wir fangen um achtzehn Uhr an. Es gibt Pizza und Musik. Kommst du?",
+   "audio": "data/media/de/de-hoeren-q3.mp3"
   },
   {
    "id": "de-hoeren-q4",
@@ -5201,7 +5445,8 @@
    "answer": "B",
    "explanation": "A resposta é 'nur mit ein bisschen Milch' (só com um pouco de leite).",
    "tts": "Möchten Sie den Kaffee mit Milch und Zucker? Nein danke, nur mit ein bisschen Milch. Und möchten Sie auch ein Stück Kuchen? Ja, gern.",
-   "transcript": "Möchten Sie den Kaffee mit Milch und Zucker? Nein danke, nur mit ein bisschen Milch. Und möchten Sie auch ein Stück Kuchen? Ja, gern."
+   "transcript": "Möchten Sie den Kaffee mit Milch und Zucker? Nein danke, nur mit ein bisschen Milch. Und möchten Sie auch ein Stück Kuchen? Ja, gern.",
+   "audio": "data/media/de/de-hoeren-q4.mp3"
   },
   {
    "id": "de-hoeren-q5",
@@ -5218,7 +5463,8 @@
    "answer": "B",
    "explanation": "O anúncio diz 'Dieser Zug hält heute nicht in Augsburg'.",
    "tts": "Achtung an Gleis eins. Der Regionalexpress nach München läuft jetzt ein. Bitte Vorsicht bei der Einfahrt. Dieser Zug hält heute nicht in Augsburg.",
-   "transcript": "Achtung an Gleis eins. Der Regionalexpress nach München läuft jetzt ein. Bitte Vorsicht bei der Einfahrt. Dieser Zug hält heute nicht in Augsburg."
+   "transcript": "Achtung an Gleis eins. Der Regionalexpress nach München läuft jetzt ein. Bitte Vorsicht bei der Einfahrt. Dieser Zug hält heute nicht in Augsburg.",
+   "audio": "data/media/de/de-hoeren-q5.mp3"
   },
   {
    "id": "de-hoeren-q6",
@@ -5235,7 +5481,8 @@
    "answer": "C",
    "explanation": "O locutor anuncia uma oferta de 'Orangen'.",
    "tts": "Liebe Kunden, heute haben wir ein besonderes Angebot in der Obstabteilung. Drei Kilo Orangen für nur zwei Euro. Greifen Sie zu!",
-   "transcript": "Liebe Kunden, heute haben wir ein besonderes Angebot in der Obstabteilung. Drei Kilo Orangen für nur zwei Euro. Greifen Sie zu!"
+   "transcript": "Liebe Kunden, heute haben wir ein besonderes Angebot in der Obstabteilung. Drei Kilo Orangen für nur zwei Euro. Greifen Sie zu!",
+   "audio": "data/media/de/de-hoeren-q6.mp3"
   },
   {
    "id": "de-hoeren-q7",
@@ -5252,7 +5499,8 @@
    "answer": "B",
    "explanation": "A previsão diz 'Im Süden scheint den ganzen Tag die Sonne'.",
    "tts": "Und hier das Wetter für morgen. Es wird im Norden bewölkt, aber trocken. Im Süden scheint den ganzen Tag die Sonne bei Temperaturen bis zu fünfzehn Grad.",
-   "transcript": "Und hier das Wetter für morgen. Es wird im Norden bewölkt, aber trocken. Im Süden scheint den ganzen Tag die Sonne bei Temperaturen bis zu fünfzehn Grad."
+   "transcript": "Und hier das Wetter für morgen. Es wird im Norden bewölkt, aber trocken. Im Süden scheint den ganzen Tag die Sonne bei Temperaturen bis zu fünfzehn Grad.",
+   "audio": "data/media/de/de-hoeren-q7.mp3"
   },
   {
    "id": "de-hoeren-q8",
@@ -5269,7 +5517,8 @@
    "answer": "C",
    "explanation": "A mensagem pede 'hinterlassen Sie eine Nachricht' (deixe uma mensagem).",
    "tts": "Hier ist die Mailbox von Stefan Meier. Ich bin zurzeit nicht erreichbar. Bitte hinterlassen Sie eine Nachricht nach dem Ton.",
-   "transcript": "Hier ist die Mailbox von Stefan Meier. Ich bin zurzeit nicht erreichbar. Bitte hinterlassen Sie eine Nachricht nach dem Ton."
+   "transcript": "Hier ist die Mailbox von Stefan Meier. Ich bin zurzeit nicht erreichbar. Bitte hinterlassen Sie eine Nachricht nach dem Ton.",
+   "audio": "data/media/de/de-hoeren-q8.mp3"
   },
   {
    "id": "de-hoeren-q9",
@@ -5286,7 +5535,8 @@
    "answer": "A",
    "explanation": "Verschoben significa que o compromisso foi movido/adiado.",
    "tts": "Guten Tag, hier spricht die Praxis Dr. Müller. Ihr Termin am Mittwoch muss leider verschoben werden. Bitte rufen Sie uns zurück.",
-   "transcript": "Guten Tag, hier spricht die Praxis Dr. Müller. Ihr Termin am Mittwoch muss leider verschoben werden. Bitte rufen Sie uns zurück."
+   "transcript": "Guten Tag, hier spricht die Praxis Dr. Müller. Ihr Termin am Mittwoch muss leider verschoben werden. Bitte rufen Sie uns zurück.",
+   "audio": "data/media/de/de-hoeren-q9.mp3"
   },
   {
    "id": "de-hoeren-q10",
@@ -5303,7 +5553,8 @@
    "answer": "C",
    "explanation": "O destino anunciado é 'New York'.",
    "tts": "Passagiere für den Flug LH 402 nach New York werden gebeten, zum Gate B 12 zu kommen. Der Abflug ist in dreißig Minuten.",
-   "transcript": "Passagiere für den Flug LH 402 nach New York werden gebeten, zum Gate B 12 zu kommen. Der Abflug ist in dreißig Minuten."
+   "transcript": "Passagiere für den Flug LH 402 nach New York werden gebeten, zum Gate B 12 zu kommen. Der Abflug ist in dreißig Minuten.",
+   "audio": "data/media/de/de-hoeren-q10.mp3"
   },
   {
    "id": "de-hoeren-q11",
@@ -5320,7 +5571,8 @@
    "answer": "D",
    "explanation": "O pedido foi 'Schnitzel mit Kartoffelsalat'.",
    "tts": "Was darf es sein? Ich nehme das Schnitzel mit Kartoffelsalat. Und zu trinken? Ein kleines Bier, bitte. Kommt sofort.",
-   "transcript": "Was darf es sein? Ich nehme das Schnitzel mit Kartoffelsalat. Und zu trinken? Ein kleines Bier, bitte. Kommt sofort."
+   "transcript": "Was darf es sein? Ich nehme das Schnitzel mit Kartoffelsalat. Und zu trinken? Ein kleines Bier, bitte. Kommt sofort.",
+   "audio": "data/media/de/de-hoeren-q11.mp3"
   },
   {
    "id": "de-hoeren-q12",
@@ -5337,7 +5589,392 @@
    "answer": "A",
    "explanation": "A orientação é 'Gehen Sie in den zweiten Stock' (segundo andar).",
    "tts": "Entschuldigung, wo finde ich die Herrenabteilung? Gehen Sie in den zweiten Stock, dort finden Sie Anzüge, Hemden und Hosen.",
-   "transcript": "Entschuldigung, wo finde ich die Herrenabteilung? Gehen Sie in den zweiten Stock, dort finden Sie Anzüge, Hemden und Hosen."
+   "transcript": "Entschuldigung, wo finde ich die Herrenabteilung? Gehen Sie in den zweiten Stock, dort finden Sie Anzüge, Hemden und Hosen.",
+   "audio": "data/media/de/de-hoeren-q12.mp3"
+  },
+  {
+   "id": "de-lesen-nachrichten-q1",
+   "type": "text",
+   "themeId": "de-lesen-nachrichten",
+   "skill": "de-lesen-nachrichten-a",
+   "passage": "Liebe Nachbarn, am Samstag feiere ich meinen Geburtstag. Es kann bis Mitternacht etwas lauter werden. Wenn es Sie stört, rufen Sie mich bitte einfach an. Oder noch besser: Kommen Sie auf ein Stück Kuchen vorbei! Viele Grüße, Jana Wolf, dritter Stock",
+   "prompt": "Por que Jana escreveu o bilhete?",
+   "options": {
+    "A": "Para dizer que vai se mudar",
+    "B": "Para avisar que vai haver barulho",
+    "C": "Para reclamar dos vizinhos",
+    "D": "Para vender bolos no prédio"
+   },
+   "answer": "B",
+   "explanation": "\"Es kann bis Mitternacht etwas lauter werden.\""
+  },
+  {
+   "id": "de-lesen-nachrichten-q2",
+   "type": "text",
+   "themeId": "de-lesen-nachrichten",
+   "skill": "de-lesen-nachrichten-b",
+   "passage": "Liebe Nachbarn, am Samstag feiere ich meinen Geburtstag. Es kann bis Mitternacht etwas lauter werden. Wenn es Sie stört, rufen Sie mich bitte einfach an. Oder noch besser: Kommen Sie auf ein Stück Kuchen vorbei! Viele Grüße, Jana Wolf, dritter Stock",
+   "prompt": "O que Jana propõe no final?",
+   "options": {
+    "A": "Que a festa seja no domingo",
+    "B": "Que os vizinhos tragam um bolo",
+    "C": "Que os vizinhos apareçam na festa",
+    "D": "Que ninguém telefone para ela"
+   },
+   "answer": "C",
+   "explanation": "\"Kommen Sie auf ein Stück Kuchen vorbei!\" é um convite."
+  },
+  {
+   "id": "de-lesen-nachrichten-q3",
+   "type": "text",
+   "themeId": "de-lesen-nachrichten",
+   "skill": "de-lesen-nachrichten-a",
+   "passage": "Hallo Tim, ich stehe noch im Stau und komme erst um halb acht. Kannst du schon die Kinokarten abholen? Sie sind auf meinen Namen reserviert. Das Geld gebe ich dir später. Bis gleich, Mia",
+   "prompt": "A que horas Mia vai chegar?",
+   "options": {
+    "A": "Às 7h em ponto",
+    "B": "Às 8h em ponto",
+    "C": "Às 7h30 da noite",
+    "D": "Às 8h30 da noite"
+   },
+   "answer": "C",
+   "explanation": "\"Halb acht\" é meia hora antes das oito: sete e meia."
+  },
+  {
+   "id": "de-lesen-nachrichten-q4",
+   "type": "text",
+   "themeId": "de-lesen-nachrichten",
+   "skill": "de-lesen-nachrichten-b",
+   "passage": "Hallo Tim, ich stehe noch im Stau und komme erst um halb acht. Kannst du schon die Kinokarten abholen? Sie sind auf meinen Namen reserviert. Das Geld gebe ich dir später. Bis gleich, Mia",
+   "prompt": "Por que Mia vai se atrasar?",
+   "options": {
+    "A": "Está presa no trânsito",
+    "B": "Saiu tarde do cinema",
+    "C": "Está sem dinheiro",
+    "D": "Perdeu os ingressos"
+   },
+   "answer": "A",
+   "explanation": "\"Im Stau stehen\" = estar parado no congestionamento."
+  },
+  {
+   "id": "de-lesen-nachrichten-q5",
+   "type": "text",
+   "themeId": "de-lesen-nachrichten",
+   "skill": "de-lesen-nachrichten-a",
+   "passage": "Stadtbibliothek: Vom 3. bis 17. August bleibt die Bibliothek wegen Renovierung geschlossen. Bücher können Sie in dieser Zeit in den Kasten neben dem Eingang werfen. Neue Ausweise bekommen Sie erst wieder ab dem 18. August.",
+   "prompt": "O que dá para fazer durante a reforma?",
+   "options": {
+    "A": "Fazer a carteirinha",
+    "B": "Devolver livros",
+    "C": "Pegar livros novos",
+    "D": "Estudar na sala"
+   },
+   "answer": "B",
+   "explanation": "Os livros podem ir para a caixa ao lado da entrada."
+  },
+  {
+   "id": "de-lesen-nachrichten-q6",
+   "type": "text",
+   "themeId": "de-lesen-nachrichten",
+   "skill": "de-lesen-nachrichten-b",
+   "passage": "Stadtbibliothek: Vom 3. bis 17. August bleibt die Bibliothek wegen Renovierung geschlossen. Bücher können Sie in dieser Zeit in den Kasten neben dem Eingang werfen. Neue Ausweise bekommen Sie erst wieder ab dem 18. August.",
+   "prompt": "\"Erst wieder ab dem 18. August\" significa que as carteirinhas...",
+   "options": {
+    "A": "são feitas até o dia 18",
+    "B": "perdem a validade no dia 18",
+    "C": "só voltam a ser feitas no dia 18",
+    "D": "ficam mais caras no dia 18"
+   },
+   "answer": "C",
+   "explanation": "\"Erst\" com data indica \"só a partir de\"."
+  },
+  {
+   "id": "de-lesen-nachrichten-q7",
+   "type": "text",
+   "themeId": "de-lesen-nachrichten",
+   "skill": "de-lesen-nachrichten-a",
+   "passage": "Sehr geehrte Frau Keller, leider muss ich den Termin am Mittwoch absagen, weil mein Sohn krank ist. Haben Sie nächste Woche Zeit? Ich kann jeden Tag außer Freitag. Mit freundlichen Grüßen, Daniel Braun",
+   "prompt": "O que Daniel quer?",
+   "options": {
+    "A": "Levar o filho junto",
+    "B": "Confirmar a quarta-feira",
+    "C": "Pedir uma receita médica",
+    "D": "Marcar outra data"
+   },
+   "answer": "D",
+   "explanation": "Ele cancela a quarta e pergunta por um horário na semana seguinte."
+  },
+  {
+   "id": "de-lesen-nachrichten-q8",
+   "type": "text",
+   "themeId": "de-lesen-nachrichten",
+   "skill": "de-lesen-nachrichten-b",
+   "passage": "Sehr geehrte Frau Keller, leider muss ich den Termin am Mittwoch absagen, weil mein Sohn krank ist. Haben Sie nächste Woche Zeit? Ich kann jeden Tag außer Freitag. Mit freundlichen Grüßen, Daniel Braun",
+   "prompt": "Em que dia da próxima semana ele não pode?",
+   "options": {
+    "A": "Sexta-feira",
+    "B": "Quarta-feira",
+    "C": "Quinta-feira",
+    "D": "Segunda-feira"
+   },
+   "answer": "A",
+   "explanation": "\"Jeden Tag außer Freitag\" = todos os dias, menos sexta."
+  },
+  {
+   "id": "de-lesen-zeitung-q1",
+   "type": "text",
+   "themeId": "de-lesen-zeitung",
+   "skill": "de-lesen-zeitung-a",
+   "passage": "In einer kleinen Stadt gibt es seit Mai einen Kühlschrank für alle. Er steht vor dem Rathaus. Wer zu viel eingekauft hat, legt Lebensmittel hinein, und wer etwas braucht, nimmt es kostenlos mit. Freiwillige kontrollieren jeden Morgen, ob alles frisch ist. Fleisch und Fisch sind deshalb nicht erlaubt. Die Idee funktioniert so gut, dass bald ein zweiter Kühlschrank am Bahnhof stehen soll.",
+   "prompt": "Como funciona a geladeira?",
+   "options": {
+    "A": "Quem tem sobra deixa e quem precisa leva",
+    "B": "A prefeitura vende comida mais barata",
+    "C": "Cada família tem um dia para usar",
+    "D": "Voluntários cozinham para os moradores"
+   },
+   "answer": "A",
+   "explanation": "Quem comprou demais coloca ali, e quem precisa leva \"kostenlos\", de graça."
+  },
+  {
+   "id": "de-lesen-zeitung-q2",
+   "type": "text",
+   "themeId": "de-lesen-zeitung",
+   "skill": "de-lesen-zeitung-b",
+   "passage": "In einer kleinen Stadt gibt es seit Mai einen Kühlschrank für alle. Er steht vor dem Rathaus. Wer zu viel eingekauft hat, legt Lebensmittel hinein, und wer etwas braucht, nimmt es kostenlos mit. Freiwillige kontrollieren jeden Morgen, ob alles frisch ist. Fleisch und Fisch sind deshalb nicht erlaubt. Die Idee funktioniert so gut, dass bald ein zweiter Kühlschrank am Bahnhof stehen soll.",
+   "prompt": "Por que carne e peixe não são permitidos?",
+   "options": {
+    "A": "Não cabem na geladeira",
+    "B": "Ninguém costuma comer",
+    "C": "É preciso garantir que tudo esteja fresco",
+    "D": "São produtos caros demais"
+   },
+   "answer": "C",
+   "explanation": "\"Deshalb\" liga a proibição ao controle diário do frescor."
+  },
+  {
+   "id": "de-lesen-zeitung-q3",
+   "type": "text",
+   "themeId": "de-lesen-zeitung",
+   "skill": "de-lesen-zeitung-a",
+   "passage": "Viele Schüler tippen heute schneller, als sie mit der Hand schreiben. Eine Schule geht nun einen anderen Weg: Einmal pro Woche schreiben alle Klassen einen echten Brief, mit Papier und Stift. Die Briefe gehen an ein Seniorenheim in der Nähe. Am Anfang fanden viele Jugendliche das langweilig. Inzwischen warten sie ungeduldig auf die Antworten.",
+   "prompt": "Para quem os alunos escrevem?",
+   "options": {
+    "A": "Para um jornal da cidade",
+    "B": "Para os próprios pais",
+    "C": "Para alunos de outra escola",
+    "D": "Para idosos de uma casa próxima"
+   },
+   "answer": "D",
+   "explanation": "\"Seniorenheim in der Nähe\" = casa de idosos ali perto."
+  },
+  {
+   "id": "de-lesen-zeitung-q4",
+   "type": "text",
+   "themeId": "de-lesen-zeitung",
+   "skill": "de-lesen-zeitung-b",
+   "passage": "Viele Schüler tippen heute schneller, als sie mit der Hand schreiben. Eine Schule geht nun einen anderen Weg: Einmal pro Woche schreiben alle Klassen einen echten Brief, mit Papier und Stift. Die Briefe gehen an ein Seniorenheim in der Nähe. Am Anfang fanden viele Jugendliche das langweilig. Inzwischen warten sie ungeduldig auf die Antworten.",
+   "prompt": "Como mudou a opinião dos jovens?",
+   "options": {
+    "A": "Do tédio passou ao entusiasmo",
+    "B": "Do medo passou à raiva",
+    "C": "Do interesse passou ao cansaço",
+    "D": "Continuou igual desde o começo"
+   },
+   "answer": "A",
+   "explanation": "No começo achavam \"langweilig\"; agora esperam as respostas \"ungeduldig\", com impaciência."
+  },
+  {
+   "id": "de-lesen-zeitung-q5",
+   "type": "text",
+   "themeId": "de-lesen-zeitung",
+   "skill": "de-lesen-zeitung-a",
+   "passage": "Obwohl es im Sommer kaum geregnet hat, sind die Parks der Stadt grün geblieben. Der Grund: Seit letztem Jahr sammelt die Stadt das Regenwasser vom Dach der Sporthalle in großen Tanks unter der Erde. Damit gießen die Gärtner früh am Morgen, weil dann weniger Wasser verdunstet. Trinkwasser wird für die Pflanzen nicht mehr benutzt.",
+   "prompt": "De onde vem a água que rega os parques?",
+   "options": {
+    "A": "Da chuva guardada em tanques",
+    "B": "Da rede de água potável",
+    "C": "De um rio perto do ginásio",
+    "D": "De poços abertos no parque"
+   },
+   "answer": "A",
+   "explanation": "A cidade guarda a água da chuva que cai no telhado do ginásio."
+  },
+  {
+   "id": "de-lesen-zeitung-q6",
+   "type": "text",
+   "themeId": "de-lesen-zeitung",
+   "skill": "de-lesen-zeitung-b",
+   "passage": "Obwohl es im Sommer kaum geregnet hat, sind die Parks der Stadt grün geblieben. Der Grund: Seit letztem Jahr sammelt die Stadt das Regenwasser vom Dach der Sporthalle in großen Tanks unter der Erde. Damit gießen die Gärtner früh am Morgen, weil dann weniger Wasser verdunstet. Trinkwasser wird für die Pflanzen nicht mehr benutzt.",
+   "prompt": "Por que os jardineiros regam de manhã cedo?",
+   "options": {
+    "A": "Porque chove mais à tarde",
+    "B": "Porque se perde menos água",
+    "C": "Porque o parque ainda está fechado",
+    "D": "Porque os tanques enchem à noite"
+   },
+   "answer": "B",
+   "explanation": "\"Weil dann weniger Wasser verdunstet\": evapora menos água."
+  },
+  {
+   "id": "de-lesen-zeitung-q7",
+   "type": "text",
+   "themeId": "de-lesen-zeitung",
+   "skill": "de-lesen-zeitung-a",
+   "passage": "Das alte Kino am Marktplatz sollte eigentlich zum Jahresende schließen. Dann gründeten zweihundert Einwohner einen Verein und kauften es gemeinsam. Seitdem verkaufen sie abwechselnd Karten, putzen den Saal und wählen die Filme aus. Reich wird dabei niemand. Trotzdem ist der Saal fast jeden Abend voll.",
+   "prompt": "Quem salvou o cinema?",
+   "options": {
+    "A": "Um diretor de cinema",
+    "B": "Um empresário rico",
+    "C": "Um grupo de moradores",
+    "D": "A prefeitura da cidade"
+   },
+   "answer": "C",
+   "explanation": "Duzentos moradores criaram uma associação e compraram o cinema juntos."
+  },
+  {
+   "id": "de-lesen-zeitung-q8",
+   "type": "text",
+   "themeId": "de-lesen-zeitung",
+   "skill": "de-lesen-zeitung-b",
+   "passage": "Das alte Kino am Marktplatz sollte eigentlich zum Jahresende schließen. Dann gründeten zweihundert Einwohner einen Verein und kauften es gemeinsam. Seitdem verkaufen sie abwechselnd Karten, putzen den Saal und wählen die Filme aus. Reich wird dabei niemand. Trotzdem ist der Saal fast jeden Abend voll.",
+   "prompt": "O que quer dizer \"Reich wird dabei niemand\"?",
+   "options": {
+    "A": "Ninguém quer trabalhar ali",
+    "B": "Os ricos não vão ao cinema",
+    "C": "O ingresso é caro demais",
+    "D": "O cinema não dá muito dinheiro"
+   },
+   "answer": "D",
+   "explanation": "Ninguém fica rico com isso: o objetivo não é o lucro."
+  },
+  {
+   "id": "de-lesen-meinung-q1",
+   "type": "text",
+   "themeId": "de-lesen-meinung",
+   "skill": "de-lesen-meinung-a",
+   "passage": "Früher stand auf jeder Packung, wie man etwas repariert. Heute steht dort, wo man es neu kaufen kann. Natürlich ist ein neuer Toaster billiger als ein Nachmittag beim Elektriker. Aber der Preis auf dem Schild ist nicht der ganze Preis: Jemand muss den alten Toaster entsorgen, und irgendwo wächst der Müllberg weiter. Wer repariert, spart vielleicht kein Geld. Er lernt jedoch, wie die Dinge funktionieren, und wirft das nächste nicht so leicht weg.",
+   "prompt": "Qual é a posição do autor?",
+   "options": {
+    "A": "Consertar vale a pena, mesmo sem economia",
+    "B": "Os eletricistas deveriam cobrar menos",
+    "C": "As embalagens têm texto demais",
+    "D": "Comprar novo é sempre a melhor escolha"
+   },
+   "answer": "A",
+   "explanation": "Quem conserta talvez não poupe dinheiro, mas aprende e desperdiça menos."
+  },
+  {
+   "id": "de-lesen-meinung-q2",
+   "type": "text",
+   "themeId": "de-lesen-meinung",
+   "skill": "de-lesen-meinung-b",
+   "passage": "Früher stand auf jeder Packung, wie man etwas repariert. Heute steht dort, wo man es neu kaufen kann. Natürlich ist ein neuer Toaster billiger als ein Nachmittag beim Elektriker. Aber der Preis auf dem Schild ist nicht der ganze Preis: Jemand muss den alten Toaster entsorgen, und irgendwo wächst der Müllberg weiter. Wer repariert, spart vielleicht kein Geld. Er lernt jedoch, wie die Dinge funktionieren, und wirft das nächste nicht so leicht weg.",
+   "prompt": "\"Der Preis auf dem Schild ist nicht der ganze Preis\" quer dizer que...",
+   "options": {
+    "A": "a loja cobra uma taxa no caixa",
+    "B": "o preço vai subir em breve",
+    "C": "há custos que a etiqueta não mostra",
+    "D": "a etiqueta está errada"
+   },
+   "answer": "C",
+   "explanation": "O custo escondido é o descarte e o lixo que cresce."
+  },
+  {
+   "id": "de-lesen-meinung-q3",
+   "type": "text",
+   "themeId": "de-lesen-meinung",
+   "skill": "de-lesen-meinung-a",
+   "passage": "Der Mann saß jeden Tag um vier auf derselben Bank und las dieselbe Zeitung. Eines Tages fragte ihn ein Mädchen, warum er nie eine neue kaufe. \"In dieser hier\", sagte er, \"ist meine Frau noch auf dem Foto vom Stadtfest.\" Das Mädchen setzte sich neben ihn. Am nächsten Tag brachte sie eine Zeitung mit, legte sie auf die Bank und sagte: \"Zum Draufsitzen. Es soll regnen.\"",
+   "prompt": "Por que o homem lê sempre o mesmo jornal?",
+   "options": {
+    "A": "Porque ele escreveu a reportagem",
+    "B": "Porque não gosta de notícias novas",
+    "C": "Porque a esposa aparece numa foto",
+    "D": "Porque não tem dinheiro para outro"
+   },
+   "answer": "C",
+   "explanation": "\"Ist meine Frau noch auf dem Foto vom Stadtfest.\""
+  },
+  {
+   "id": "de-lesen-meinung-q4",
+   "type": "text",
+   "themeId": "de-lesen-meinung",
+   "skill": "de-lesen-meinung-b",
+   "passage": "Der Mann saß jeden Tag um vier auf derselben Bank und las dieselbe Zeitung. Eines Tages fragte ihn ein Mädchen, warum er nie eine neue kaufe. \"In dieser hier\", sagte er, \"ist meine Frau noch auf dem Foto vom Stadtfest.\" Das Mädchen setzte sich neben ihn. Am nächsten Tag brachte sie eine Zeitung mit, legte sie auf die Bank und sagte: \"Zum Draufsitzen. Es soll regnen.\"",
+   "prompt": "O gesto final da menina mostra que ela...",
+   "options": {
+    "A": "entendeu e cuida dele com delicadeza",
+    "B": "acha o velho jornal sem valor",
+    "C": "quer que ele leia notícias novas",
+    "D": "está com pressa por causa da chuva"
+   },
+   "answer": "A",
+   "explanation": "Ela traz um jornal só para sentar em cima, sem tocar no que é importante para ele."
+  },
+  {
+   "id": "de-lesen-meinung-q5",
+   "type": "text",
+   "themeId": "de-lesen-meinung",
+   "skill": "de-lesen-meinung-a",
+   "passage": "Alle reden vom Homeoffice, als wäre es ein Geschenk. Keine Fahrt, kein Chef im Nacken, Kaffee aus der eigenen Tasse. Ich gebe zu: Die ersten Wochen waren herrlich. Dann merkte ich, dass ich um zehn Uhr abends noch E-Mails beantwortete, weil der Schreibtisch neben dem Bett stand. Der Weg zur Arbeit war lästig, aber er hatte eine Funktion: Er war eine Tür zwischen zwei Leben. Heute gehe ich nach Feierabend einmal um den Block, nur um nach Hause zu kommen.",
+   "prompt": "Que problema o autor percebeu no trabalho em casa?",
+   "options": {
+    "A": "O trabalho invadiu a vida pessoal",
+    "B": "O caminho ficou mais longo",
+    "C": "O café de casa era pior",
+    "D": "O chefe ligava o dia inteiro"
+   },
+   "answer": "A",
+   "explanation": "Ele respondia e-mails às dez da noite, com a mesa ao lado da cama."
+  },
+  {
+   "id": "de-lesen-meinung-q6",
+   "type": "text",
+   "themeId": "de-lesen-meinung",
+   "skill": "de-lesen-meinung-b",
+   "passage": "Alle reden vom Homeoffice, als wäre es ein Geschenk. Keine Fahrt, kein Chef im Nacken, Kaffee aus der eigenen Tasse. Ich gebe zu: Die ersten Wochen waren herrlich. Dann merkte ich, dass ich um zehn Uhr abends noch E-Mails beantwortete, weil der Schreibtisch neben dem Bett stand. Der Weg zur Arbeit war lästig, aber er hatte eine Funktion: Er war eine Tür zwischen zwei Leben. Heute gehe ich nach Feierabend einmal um den Block, nur um nach Hause zu kommen.",
+   "prompt": "Por que ele dá uma volta no quarteirão?",
+   "options": {
+    "A": "Para comprar café",
+    "B": "Para fazer exercício com o chefe",
+    "C": "Para marcar o fim do expediente",
+    "D": "Para chegar cedo ao escritório"
+   },
+   "answer": "C",
+   "explanation": "A volta substitui o trajeto, a \"Tür zwischen zwei Leben\"."
+  },
+  {
+   "id": "de-lesen-meinung-q7",
+   "type": "text",
+   "themeId": "de-lesen-meinung",
+   "skill": "de-lesen-meinung-a",
+   "passage": "Man sagt, Kinder brauchen Grenzen. Das stimmt. Weniger gern sagt man, dass sie auch Langeweile brauchen. Zwischen Schwimmkurs, Klavier und Englisch bleibt in manchen Familien kein Nachmittag frei. Die Eltern meinen es gut, und genau das macht es so schwer, darüber zu sprechen. Doch wer immer beschäftigt wird, lernt nie, sich selbst zu beschäftigen. Vielleicht wäre das schönste Geschenk zum nächsten Geburtstag ein Kalender mit leeren Seiten.",
+   "prompt": "O que o texto defende?",
+   "options": {
+    "A": "Limites atrapalham a infância",
+    "B": "Os pais não se importam com os filhos",
+    "C": "As crianças precisam de tempo livre",
+    "D": "As crianças devem fazer mais cursos"
+   },
+   "answer": "C",
+   "explanation": "Quem está sempre ocupado \"lernt nie, sich selbst zu beschäftigen\"."
+  },
+  {
+   "id": "de-lesen-meinung-q8",
+   "type": "text",
+   "themeId": "de-lesen-meinung",
+   "skill": "de-lesen-meinung-b",
+   "passage": "Man sagt, Kinder brauchen Grenzen. Das stimmt. Weniger gern sagt man, dass sie auch Langeweile brauchen. Zwischen Schwimmkurs, Klavier und Englisch bleibt in manchen Familien kein Nachmittag frei. Die Eltern meinen es gut, und genau das macht es so schwer, darüber zu sprechen. Doch wer immer beschäftigt wird, lernt nie, sich selbst zu beschäftigen. Vielleicht wäre das schönste Geschenk zum nächsten Geburtstag ein Kalender mit leeren Seiten.",
+   "prompt": "O \"Kalender mit leeren Seiten\" representa...",
+   "options": {
+    "A": "tardes sem compromissos",
+    "B": "um curso de desenho",
+    "C": "um presente barato",
+    "D": "a falta de planejamento"
+   },
+   "answer": "A",
+   "explanation": "As páginas vazias são o tempo sem agenda que falta às crianças."
   }
  ],
  "skills": [
@@ -5676,6 +6313,42 @@
    "themeId": "de-hoeren",
    "name": "Anúncios e Notícias",
    "tip": "Anúncios públicos costumam usar uma linguagem mais formal e clara."
+  },
+  {
+   "id": "de-lesen-nachrichten-a",
+   "themeId": "de-lesen-nachrichten",
+   "name": "Ideia central e detalhe",
+   "tip": "Procure quem fala, para quem e o que muda: dia, hora e lugar."
+  },
+  {
+   "id": "de-lesen-nachrichten-b",
+   "themeId": "de-lesen-nachrichten",
+   "name": "Inferência e vocabulário",
+   "tip": "Atenção às palavras pequenas: nur, erst, schon, außer."
+  },
+  {
+   "id": "de-lesen-zeitung-a",
+   "themeId": "de-lesen-zeitung",
+   "name": "Ideia central e detalhe",
+   "tip": "O primeiro período costuma responder o quê, quem e onde."
+  },
+  {
+   "id": "de-lesen-zeitung-b",
+   "themeId": "de-lesen-zeitung",
+   "name": "Inferência e vocabulário",
+   "tip": "Repare nos conectores: deshalb, trotzdem, obwohl, während."
+  },
+  {
+   "id": "de-lesen-meinung-a",
+   "themeId": "de-lesen-meinung",
+   "name": "Ideia central e detalhe",
+   "tip": "Separe o que o autor defende do que ele só cita para discordar."
+  },
+  {
+   "id": "de-lesen-meinung-b",
+   "themeId": "de-lesen-meinung",
+   "name": "Inferência e vocabulário",
+   "tip": "Ironia, imagem e tom: pergunte por que o autor escolheu aquela palavra."
   }
  ],
  "groups": [
