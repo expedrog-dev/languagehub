@@ -1,0 +1,16 @@
+{
+  "name": "languageHub",
+  "short_name": "languageHub",
+  "description": "Caderno de inglês, espanhol e alemão com flashcards, quizzes e provas de nível.",
+  "lang": "pt-BR",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F2F5EE",
+  "theme_color": "#F2F5EE",
+  "icons": [
+    { "src": "data/media/icone-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "data/media/icone-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -2,13 +2,15 @@
 //
 // Estados (cloud.status):
 //   checking → ainda descobrindo
-//   offline  → não há servidor (GitHub Pages, arquivo local): tudo fica no navegador
+//   offline  → não há servidor (GitHub Pages, arquivo local) ou internet: tudo fica no navegador
+//              (com noNet = true, a conta volta sozinha quando a internet voltar)
 //   guest    → servidor ok, mas ninguém logado: estuda no navegador e vê o ranking
 //   signed   → logado: progresso salvo na conta e placar no ranking
 (function (LH) {
   const API = "api";
   const cloud = {
     status: "checking",
+    noNet: false,
     sync: "local",          // local | loading | saving | saved | error
     user: null,             // { id, name, email }
     board: { week: null, all: null }, // último ranking baixado
@@ -49,10 +51,12 @@
     if (location.protocol === "file:") { cloud.status = "offline"; notify(); return; }
     try {
       const { user } = await call("me", { timeout: 10000 });
+      cloud.noNet = false;
       if (!user) { cloud.status = "guest"; notify(); return; }
       await enter(user);
     } catch (e) {
       cloud.status = e.status === 401 ? "guest" : "offline";
+      cloud.noNet = !!e.network;
       notify();
     }
   }
@@ -68,16 +72,36 @@
 
   // ---------- Conta ----------
   async function register(name, email, password) {
-    const { user } = await call("auth/register", { method: "POST", body: { name, email, password } });
+    const { user, recoveryCode } = await call("auth/register", { method: "POST", body: { name, email, password } });
     await enter(user);
+    return recoveryCode;
   }
   async function login(email, password) {
     const { user } = await call("auth/login", { method: "POST", body: { email, password } });
     await enter(user);
   }
+  async function resetPassword(email, code, password) {
+    const { user, recoveryCode } = await call("auth/reset", { method: "POST", body: { email, code, password } });
+    await enter(user);
+    return recoveryCode;
+  }
+  const changePassword = (current, password) => call("auth/password", { method: "POST", body: { current, password } });
+  async function newRecovery(password) {
+    const { recoveryCode } = await call("auth/recovery", { method: "POST", body: { password } });
+    if (cloud.user) cloud.user.hasRecovery = true;
+    return recoveryCode;
+  }
+  async function deleteAccount(password) {
+    await call("me", { method: "DELETE", body: { password } });
+    leave();
+  }
   async function logout() {
     await flush();
     try { await call("auth/logout", { method: "POST" }); } catch (e) {}
+    leave();
+  }
+  function leave() {
+    clearTimeout(progTimer);
     cloud.user = null;
     cloud.status = "guest";
     progReady = false;
@@ -213,8 +237,10 @@
     if (document.visibilityState === "hidden") { clearTimeout(progTimer); pushProgress({ keepalive: true }); }
   });
 
+  window.addEventListener("online", () => { if (cloud.noNet) init(); else if (cloud.sync === "error") scheduleProgress(0); });
+
   Object.assign(cloud, {
-    init, register, login, logout, rename, widget: method => call("widget", { method }), loadBoard, leaderboard, flush,
+    init, register, login, logout, rename, resetPassword, changePassword, newRecovery, deleteAccount, widget: method => call("widget", { method }), loadBoard, leaderboard, flush,
     isSignedIn: () => cloud.status === "signed",
     hasServer: () => cloud.status === "guest" || cloud.status === "signed",
     canSave: () => cloud.status === "signed",

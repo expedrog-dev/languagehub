@@ -13,9 +13,12 @@ const { MongoMemoryServer } = createRequire(path.join(path.resolve(depsDir), "x.
 const mongo = await MongoMemoryServer.create();
 Object.assign(process.env, { MONGODB_URI: mongo.getUri(), MONGODB_DB: "languagehub-dev", SESSION_SECRET: "so-para-teste-local-123456", NODE_ENV: "development" });
 
-const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".mp4": "video/mp4", ".webmanifest": "application/manifest+json" };
+// os mesmos cabeçalhos da Vercel, para os testes pegarem o que a segurança bloquear
+const { headers: RULES } = JSON.parse(await readFile(path.join(root, "vercel.json"), "utf8"));
+const TYPES = { ".mp3": "audio/mpeg", ".woff2": "font/woff2", ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".mp4": "video/mp4", ".webmanifest": "application/manifest+json" };
 http.createServer(async (req, res) => {
   const url = decodeURIComponent(req.url.split("?")[0]);
+  for (const r of RULES) if (r.source === "/(.*)" || r.source === url) for (const h of r.headers) res.setHeader(h.key, h.value);
   try {
     if (/^\/api\/[a-z/]+$/.test(url)) {
       const mod = await import(pathToFileURL(path.join(root, url + ".js")).href);

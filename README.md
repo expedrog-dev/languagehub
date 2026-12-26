@@ -23,20 +23,24 @@ Veja `.env.example`. Para rodar localmente com o servidor: `npm install` e `verc
 
 | Coleção | Conteúdo |
 | --- | --- |
-| `users` | Conta: e-mail (único), nome, hash da senha (bcrypt), datas |
+| `users` | Conta: e-mail (único), nome, hash da senha (bcrypt), hash do código de recuperação, versão da sessão, datas |
 | `progress` | Progresso de cada aluno (`_id` = id da conta, `data` = cartões, quizzes, XP, ofensiva) |
 | `leaderboard` | Placar de cada aluno (XP total, XP da semana, ofensiva), calculado pelo servidor |
 | `widgetTokens` | Hash da chave do widget de cada aluno (a chave em si nunca é guardada) |
-| `loginAttempts` | Trava tentativas erradas de login (8 a cada 15 min por e-mail), apaga sozinha |
+| `loginAttempts` | Trava tentativas de senha e de código (8 a cada 15 min), apaga sozinha |
 
 ## API (`/api`)
 
 | Rota | Função |
 | --- | --- |
-| `POST /api/auth/register` | Cria a conta e já entra |
+| `POST /api/auth/register` | Cria a conta, já entra e devolve o código de recuperação (uma única vez) |
 | `POST /api/auth/login` | Entra |
 | `POST /api/auth/logout` | Sai |
-| `GET /api/me` · `PATCH /api/me` | Quem está logado · trocar o nome |
+| `POST /api/auth/password` | Troca a senha e desconecta os outros aparelhos |
+| `POST /api/auth/recovery` | Gera um código de recuperação novo |
+| `POST /api/auth/reset` | "Esqueci a senha": e-mail + código criam uma senha nova |
+| `GET /api/me` · `PATCH /api/me` · `DELETE /api/me` | Quem está logado · trocar o nome · excluir a conta e os dados |
+| `GET /api/lembrete?hora=19:00` | Evento diário para o calendário |
 | `GET /api/progress` · `PUT /api/progress` | Ler e salvar o progresso |
 | `GET /api/leaderboard?period=week\|all` | Ranking com os nomes |
 | `POST /api/widget` · `DELETE /api/widget` | Criar a chave do widget · desligar |
@@ -49,8 +53,8 @@ A sessão fica num cookie `httpOnly` assinado; o navegador nunca vê a senha nem
 | Língua | Temas | Questões | Flashcards | Itens de prova |
 | --- | --- | --- | --- | --- |
 | Inglês | 24 | 220 | 114 | 120 |
-| Espanhol | 28 | 232 | 156 | 120 |
-| Alemão | 28 | 228 | 162 | 120 |
+| Espanhol | 31 | 256 | 174 | 120 |
+| Alemão | 31 | 252 | 180 | 120 |
 
 Os temas ficam sempre separados por categoria. O progresso dos cartões é por língua; XP e ofensiva são da pessoa.
 
@@ -83,6 +87,10 @@ Vai do A1 ao C2 em etapas de 10 questões (gramática, vocabulário, leitura, es
 | `js/app.js` | Telas e fluxos do app |
 | `js/langs.js` | Línguas disponíveis |
 | `js/exam.js`, `js/exam-core.js` | Prova de proficiência (tela e regras) |
+| `js/conta.js` | Código de recuperação, senha e exclusão da conta |
+| `js/ajustes.js`, `js/theme.js` | Ajustes, tema escuro, lembrete e instalação |
+| `sw.js`, `manifest.webmanifest` | App instalável e uso sem internet |
+| `privacidade.html` | Privacidade |
 | `js/widgets.js`, `js/widget-script.js` | Janela de widgets e código do iPhone |
 | `widget.html`, `js/widget-panel.js`, `js/resumo.js` | Mini-painel e resumo do dia |
 | `data/content.json`, `data/es.json`, `data/de.json` | Temas, questões e flashcards de cada língua |
@@ -90,4 +98,8 @@ Vai do A1 ao C2 em etapas de 10 questões (gramática, vocabulário, leitura, es
 | `data/palavras.js` | Palavra do dia |
 | `data/media/` | Áudios e vídeos das questões |
 
-Sem servidor, o ranking mostra só você. O listening usa a voz do próprio navegador.
+Sem servidor, o ranking mostra só você.
+
+A escuta usa gravações em voz sintética (Piper: LJSpeech, davefx e Thorsten, de domínio público ou CC0). Se a gravação não abrir, a voz do aparelho lê a frase.
+
+Arquivo novo que a página carrega entra também na lista `SHELL` do `sw.js`; o teste avisa se faltar.

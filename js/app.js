@@ -87,7 +87,7 @@
     const chip = $("#chip-sync");
     if (!chip) return;
     const c = LH.cloud;
-    const st = c && c.canSave() ? c.sync : "local";
+    const st = !c ? "local" : c.canSave() ? c.sync : c.noNet && store.load().user.id ? "error" : "local";
     if (st === "local") { chip.hidden = true; return; }
     const [txt, title] = SYNC_TEXT[st] || SYNC_TEXT.saved;
     chip.hidden = false;
@@ -220,7 +220,7 @@
         ${groupChips}
         ${themes}
       </section>
-      <button class="link-btn home-widgets" data-act="widgets">${ICON.pin} Widgets para o celular e o computador</button>`;
+      <footer class="home-foot"><button class="link-btn" data-act="widgets">${ICON.pin} Widgets</button><button class="link-btn" data-act="ajustes">Ajustes e lembrete</button><a class="link-btn" href="privacidade.html">Privacidade</a></footer>`;
 
     const input = $("#busca-home");
     const quick = $("#quick");
@@ -249,6 +249,7 @@
       if (act === "lang") return setLang(b.dataset.lang);
       if (act === "exam") { location.hash = "#provas"; return; }
       if (act === "widgets") return LH.widgets.open({ toast, esc, showAuth });
+      if (act === "ajustes") return LH.ajustes.open({ toast });
       if (act === "start") startNow();
       if (act === "all") goSearch(state.homeQuery);
       if (act === "cards") startThemeCards(th);
@@ -269,7 +270,7 @@
   }
   const contentCache = {};
   function loadContent(lang) {
-    contentCache[lang] = contentCache[lang] || fetch(`${langs.get(lang).content}?v=13`, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+    contentCache[lang] = contentCache[lang] || fetch(`${langs.get(lang).content}?v=16`, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
     contentCache[lang].catch(() => { delete contentCache[lang]; });
     return contentCache[lang];
   }
@@ -499,6 +500,15 @@
       renderCards();
     }, 520);
   }
+  // Quem estuda sem conta vê o convite só depois de terminar uma rodada
+  function inviteHtml() {
+    const u = LH.cloud && LH.cloud.user;
+    if (u && !u.hasRecovery) return `<div class="note invite"><p><b>Proteja sua conta.</b> Você ainda não tem um código de recuperação. Sem ele, não dá para entrar se esquecer a senha.</p><button class="btn btn-ink" data-auth-open="recovery">Criar código</button></div>`;
+    if (!LH.cloud || LH.cloud.status !== "guest") return "";
+    return `<div class="note invite"><p><b>Gostou?</b> Seu progresso está só neste navegador. Com uma conta grátis ele fica guardado e abre em qualquer aparelho.</p><button class="btn btn-ink" data-auth-open="register">Criar conta</button></div>`;
+  }
+  view.addEventListener("click", e => { const b = e.target.closest("[data-auth-open]"); if (!b) return; if (b.dataset.authOpen === "recovery") LH.conta.open("recovery"); else showAuth(b.dataset.authOpen); });
+
   function renderCardsSummary() {
     const s = state.session;
     const reviewed = s.tally.again + s.tally.hard + s.tally.good + s.tally.easy;
@@ -513,6 +523,7 @@
       </div>
       <p class="message">${s.tally.again === 0 ? "Rodada limpa! Os intervalos aumentaram." : "Os cartões que você errou voltam logo para fixar."}</p>
       <div class="actions-3"><a class="btn btn-ink" href="${s.back}">Concluir</a><a class="btn" href="#revisoes">Ver agenda</a></div>
+      ${inviteHtml()}
     </div></section>`;
     view.onclick = null;
   }
@@ -557,15 +568,23 @@
     }
     return mediaCache.get(src);
   }
-  function playMp3(src) {
+  // tts: texto lido pela voz do aparelho se a gravação não puder ser baixada (sem internet, por exemplo)
+  function playMp3(src, { rate = 1, tts = "" } = {}) {
     stopMedia();
     const a = new Audio();
     media = a;
-    loadMedia(src).then(url => url, () => src).then(url => {
+    loadMedia(src).then(url => {
       if (media !== a) return;
       a.src = url;
+      a.playbackRate = rate;
       a.play().catch(() => toast("Toque de novo para ouvir o áudio"));
-    });
+    }, () => { if (media === a && !(tts && sayIt(tts, rate))) toast("Não deu para baixar o áudio. Confira a internet."); });
+  }
+  // Toca a gravação da questão; sem gravação, usa a voz do aparelho
+  function playItem(q, rate = 1) {
+    if (q.audio) { playMp3(q.audio, { rate, tts: q.tts }); return true; }
+    stopMedia();
+    return sayIt(q.tts, rate);
   }
 
   function optionsHtml(q, ans, interactive) {
@@ -579,13 +598,14 @@
     }).join("");
   }
 
+  const passageHtml = q => (q.passage ? `<blockquote class="ex-text" lang="${state.lang}">${esc(q.passage)}</blockquote>` : "");
   function questionBox(q, ans, n) {
     const label = q.type === "audio" ? "Ouça e responda" : q.type === "video" ? `Cena ${n}` : `Questão ${n}`;
     const listen = q.type === "audio"
       ? `<div class="listen"><button class="btn btn-ink" data-act="speak">${ICON.ear}Ouvir frase</button>
           <span class="speed" role="group" aria-label="Velocidade"><button data-rate="1" aria-pressed="${(state.session.rate || 1) === 1}">normal</button><button data-rate="0.7" aria-pressed="${state.session.rate === 0.7}">devagar</button></span></div>`
       : "";
-    const mp3 = q.audio ? `<button class="link-btn" data-act="mp3">${ICON.ear} ouvir</button>`
+    const mp3 = q.audio && q.type === "text" ? `<button class="link-btn" data-act="mp3">${ICON.ear} ouvir</button>`
       : (q.type === "text" && q.tts ? `<button class="link-btn" data-act="speak">${ICON.ear} ouvir</button>` : "");
     const fb = ans ? `<div class="explain ${ans.correct ? "good" : "bad"}">
         <strong>${ans.correct ? "Acertou!" : `Errou. A resposta certa é a ${q.answer}.`}</strong>
@@ -593,6 +613,7 @@
         ${q.transcript ? `<span class="transcript">Transcrição: ${esc(q.transcript)}</span>` : ""}</div>` : "";
     return `<div class="box q-box ${ans ? "" : "enter"}" style="--accent:${accentOf(q.themeId)}">
       <span class="face-label"><span>${label}</span>${mp3}</span>
+      ${passageHtml(q)}
       <p class="q-prompt">${esc(q.prompt)}</p>
       ${listen}
       <div class="options">${optionsHtml(q, ans, true)}</div>
@@ -649,15 +670,15 @@
       if (e.target.closest('[data-act="next"]')) return nextQuestion();
       if (e.target.closest('[data-act="mp3"]')) return playMp3(q.audio);
       if (e.target.closest('[data-act="speak"]')) {
-        if (!sayIt(q.tts, s.rate || 1)) toast("Seu navegador não tem voz nesta língua. A transcrição aparece após responder.");
+        if (!playItem(q, s.rate || 1)) toast("Seu navegador não tem voz nesta língua. A transcrição aparece após responder.");
         return;
       }
       const r = e.target.closest("[data-rate]");
-      if (r) { s.rate = +r.dataset.rate; $$(".speed button").forEach(b => b.setAttribute("aria-pressed", b === r)); sayIt(q.tts, s.rate); return; }
+      if (r) { s.rate = +r.dataset.rate; $$(".speed button").forEach(b => b.setAttribute("aria-pressed", b === r)); playItem(q, s.rate); return; }
       const o = e.target.closest("[data-opt]");
       if (o && !o.disabled) answer(o.dataset.opt);
     };
-    if (q.type === "audio" && !ans && !s.spoken) { s.spoken = true; sayIt(q.tts, s.rate || 1); }
+    if (q.type === "audio" && !ans && !s.spoken) { s.spoken = true; playItem(q, s.rate || 1); }
   }
 
   function setupVideo(src) {
@@ -808,6 +829,7 @@
         <button class="btn" data-act="redo">Refazer Quiz</button>
         <button class="btn" data-act="themes">Voltar aos Temas</button>
       </div>
+      ${inviteHtml()}
     </div></section>`;
     view.onclick = e => {
       const b = e.target.closest("[data-act]");
@@ -843,6 +865,7 @@
       </div>
       <div class="box q-box enter">
         <span class="face-label"><span>${esc(themeById(e.q.themeId).name)}</span></span>
+        ${passageHtml(e.q)}
         <p class="q-prompt">${esc(e.prompt)}</p>
         ${e.q.transcript ? `<span class="transcript">Áudio/cena: ${esc(e.q.transcript)}</span>` : e.q.expression ? `<span class="transcript">Expressão da cena: "${esc(e.q.expression)}"</span>` : ""}
         <div class="options">${optionsHtml(e.q, { choice: e.selected }, false)}</div>
@@ -1177,8 +1200,9 @@
     return { saved: "Tudo salvo na sua conta.", saving: "Salvando...", loading: "Carregando seu progresso...", error: "Sem conexão agora: o progresso está guardado neste navegador e vai ser enviado assim que der." }[LH.cloud.sync] || "";
   }
 
-  function closeAuth() {
+  function closeAuth(force) {
     const ov = $("#auth");
+    if (ov && ov.dataset.locked && force !== true) return toast("Guarde o código antes de continuar");
     if (ov) ov.remove();
     const p = store.load().prefs;
     if (!p.authPrompted) { p.authPrompted = true; store.save(); }
@@ -1187,7 +1211,7 @@
 
   function authOverlay() {
     let ov = $("#auth");
-    if (ov) return ov;
+    if (ov) { delete ov.dataset.locked; return ov; }
     ov = document.createElement("div");
     ov.id = "auth";
     ov.className = "overlay";
@@ -1197,6 +1221,7 @@
     document.body.appendChild(ov);
     ov.addEventListener("click", e => {
       if (e.target === ov) return closeAuth();
+      if (LH.conta.onClick(e)) return;
       const t = e.target.closest("[data-auth]");
       if (!t) return;
       const a = t.dataset.auth;
@@ -1212,6 +1237,7 @@
         input.focus();
       }
       if (a === "widgets") { closeAuth(); LH.widgets.open({ toast, esc, showAuth }); }
+      if (a === "ajustes") { closeAuth(); LH.ajustes.open({ toast }); }
       if (a === "logout") doLogout(t);
       if (a === "rename") doRename(t);
     });
@@ -1235,7 +1261,8 @@
           <p class="auth-error" id="auth-error" role="alert" hidden></p>
           <button class="btn" type="submit" data-auth="rename">Salvar nome</button>
         </form>
-        <button class="btn" type="button" data-auth="widgets">Widgets</button>
+        <div class="wd-row"><button class="btn" type="button" data-auth="widgets">Widgets</button><button class="btn" type="button" data-auth="ajustes">Ajustes</button></div>
+        ${LH.conta.menuHtml(u)}
         <div class="tut-actions">
           <button class="link-btn" type="button" data-auth="logout">Sair da conta</button>
           <button class="btn btn-ink" type="button" data-auth="close">Fechar</button>
@@ -1267,7 +1294,7 @@
         <button class="link-btn" type="button" data-auth="${reg ? "login" : "register"}">${reg ? "Já tenho conta" : "Ainda não tenho conta"}</button>
         <button class="link-btn" type="button" data-auth="close">Continuar sem conta</button>
       </div>
-      <p class="muted auth-small">Esqueceu a senha? Fale com a equipe do languageHub para redefinir.</p>
+      <p class="muted auth-small">${reg ? `Ao criar a conta, você concorda com o uso dos dados explicado em <a href="privacidade.html">Privacidade</a>.` : `<button class="link-btn" type="button" data-conta="reset">Esqueci a senha</button>`}</p>
     </div>`;
     $("#auth-form").addEventListener("submit", submitAuth);
     const first = reg ? $("#auth-name") : $("#auth-email");
@@ -1296,10 +1323,10 @@
     btn.textContent = reg ? "Criando..." : "Entrando...";
     authError("");
     try {
-      if (reg) await LH.cloud.register(name, email, pass);
-      else await LH.cloud.login(email, pass);
+      if (reg) return LH.conta.showCode(await LH.cloud.register(name, email, pass), "Conta criada!");
+      await LH.cloud.login(email, pass);
       closeAuth();
-      toast(reg ? `Conta criada! Bem-vindo, ${LH.cloud.user.name}` : `Oi de novo, ${LH.cloud.user.name}!`);
+      toast(`Oi de novo, ${LH.cloud.user.name}!`);
     } catch (err) {
       authError(err.message);
       btn.disabled = false;
@@ -1379,6 +1406,8 @@
     if (!p.tutorialDone) { p.tutorialDone = true; store.save(); }
   }
 
+  $("#btn-prefs").addEventListener("click", () => LH.ajustes.open({ toast }));
+  LH.conta.init({ authOverlay, authError, closeAuth, showAuth, toast, esc });
   $("#btn-help").addEventListener("click", () => showTutorial(0));
 
   // ---------------- Atalhos de teclado ----------------
@@ -1407,7 +1436,7 @@
   // ---------------- Inicialização ----------------
   view.innerHTML = `<p class="empty">Abrindo o caderno...</p>`;
   if (window.speechSynthesis) { try { window.speechSynthesis.getVoices(); } catch (e) {} }
-  LH.exam.init({ state, view, render, updateChrome, startSession, exitSession, sessionTop, toast, plural, fmtTime, shuffle, esc, $, $$ });
+  LH.exam.init({ state, view, render, updateChrome, startSession, exitSession, sessionTop, toast, plural, fmtTime, shuffle, playItem, stopMedia, esc, $, $$ });
   // O widget e os atalhos abrem direto numa língua: /?lang=de
   const asked = new URLSearchParams(location.search).get("lang");
   if (asked) { store.load().prefs.lang = langs.valid(asked); store.save(); history.replaceState(null, "", location.pathname + location.hash); }
@@ -1430,12 +1459,8 @@
         if (lang !== state.lang) await useLang(lang).catch(() => {});
         render();
       });
-      LH.cloud.init().then(() => {
-        const c = LH.cloud;
-        // primeira visita com servidor e sem conta: oferece entrar antes do tutorial
-        if (c.status === "guest" && !store.load().prefs.authPrompted) showAuth("register");
-        else if (!store.load().prefs.tutorialDone) showTutorial(0);
-      });
+      if (!store.load().prefs.tutorialDone) showTutorial(0);
+      LH.cloud.init();
     })
     .catch(() => { view.innerHTML = `<p class="empty">Não foi possível carregar os conteúdos. Recarregue a página.</p>`; });
 })(window.LH);
