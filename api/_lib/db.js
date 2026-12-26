@@ -1,11 +1,11 @@
 // Conexão com o MongoDB Atlas, reaproveitada entre chamadas da mesma função na Vercel.
 //
 // Coleções:
-//   users        { _id, email (único), name, passHash, createdAt, lastLoginAt }
+//   users        { _id, email (único), name, passHash, recoveryHash (sha256 do código), sessionVersion, createdAt, lastLoginAt }
 //   progress     { _id: userId, data: UserProgress, updatedAt }
 //   leaderboard  { _id: userId, xpTotal, xpWeek, weekStart, streak, updatedAt }
 //   widgetTokens { _id: userId, hash (sha256 da chave), createdAt }
-//   loginAttempts{ _id: email, count, firstAt }   (expira sozinho, trava força bruta)
+//   loginAttempts{ _id: email | "codigo:"+email | "senha:"+userId, count, firstAt }   (expira sozinho, trava força bruta)
 import { MongoClient } from "mongodb";
 
 let clientPromise = globalThis.__lhMongo || null;

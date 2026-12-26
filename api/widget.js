@@ -2,7 +2,8 @@
 // POST   /api/widget  → cria a chave do widget (a anterior para de valer)
 // DELETE /api/widget  → desliga o widget
 import { getDb } from "./_lib/db.js";
-import { route, send, fail, requireSession } from "./_lib/http.js";
+import { route, send, fail } from "./_lib/http.js";
+import { requireUser } from "./_lib/conta.js";
 import { hashKey, newKey, periodFrom, readBearer, resumo } from "./_lib/widget.js";
 
 export default route(["GET", "POST", "DELETE"], async (req, res) => {
@@ -13,8 +14,8 @@ export default route(["GET", "POST", "DELETE"], async (req, res) => {
     if (!token) throw fail(401, "Este widget foi desligado. Crie um novo código na sua conta.");
     return send(res, 200, await summary(db, token._id, req));
   }
-  const { uid } = requireSession(req);
   const db = await getDb();
+  const uid = String((await requireUser(req, res, db))._id);
   const tokens = db.collection("widgetTokens");
   if (req.method === "POST") {
     const key = newKey();

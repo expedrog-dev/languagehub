@@ -64,8 +64,9 @@ function secret() {
 const b64 = buf => Buffer.from(buf).toString("base64url");
 const sign = data => crypto.createHmac("sha256", secret()).update(data).digest("base64url");
 
-export function createSession(res, userId) {
-  const payload = b64(JSON.stringify({ uid: String(userId), exp: Date.now() + SESSION_DAYS * 86400000 }));
+// v = sessionVersion do usuário no momento em que entrou
+export function createSession(res, userId, v = 0) {
+  const payload = b64(JSON.stringify({ uid: String(userId), v, exp: Date.now() + SESSION_DAYS * 86400000 }));
   const token = payload + "." + sign(payload);
   setCookie(res, token, SESSION_DAYS * 86400);
 }
@@ -119,4 +120,4 @@ export function cleanPassword(v, { checkStrength = false } = {}) {
   return p;
 }
 
-export const publicUser = u => ({ id: String(u._id), name: u.name, email: u.email, createdAt: u.createdAt });
+export const publicUser = u => ({ id: String(u._id), name: u.name, email: u.email, createdAt: u.createdAt, hasRecovery: !!u.recoveryHash });
